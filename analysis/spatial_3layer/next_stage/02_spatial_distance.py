@@ -9,6 +9,11 @@ from scipy.spatial import cKDTree
 DEFAULT=Path(__file__).resolve().parents[1]/"outputs"/"next_stage"
 
 def run(out):
+    # Keep previous runs intact and record strict-contact distances separately.
+    for name in ("state_distance_rings.csv", "anchors_with_noncontact.parquet",
+                 "strict_myeloid_contact_distances.csv"):
+        if (out / name).exists():
+            raise FileExistsError(out / name)
     m=pd.read_parquet(out/"cell_metadata.parquet")
     a=pd.read_parquet(out/"malignant_anchors.parquet")
     e=pd.read_parquet(out/"malignant_directed_contacts.parquet")
@@ -56,10 +61,23 @@ def run(out):
     df=pd.DataFrame(rows,columns=cols)
     df["mean_ring_count"]=df.n_pairs/df.n_anchors
     df["nearest_detected_fraction"]=df.n_nearest_detected/df.n_anchors
+    df["n_nearest_censored_at_50_um"] = df.n_anchors - df.n_nearest_detected
     df.to_csv(out/"state_distance_rings.csv",index=False)
     x=pd.DataFrame(anchor_rows,columns=["sample_id","cell_id","same_domain_noncontact_n","same_domain_noncontact_mye_n"])
     x["same_domain_noncontact_mye_fraction"]=x.same_domain_noncontact_mye_n/x.same_domain_noncontact_n.replace(0,np.nan)
     a.merge(x,on=["sample_id","cell_id"],validate="one_to_one",how="left").to_parquet(out/"anchors_with_noncontact.parquet",index=False)
+    coords = m[["sample_id", "cell_id", "x_um", "y_um"]]
+    strict = e.loc[e.final_lineage_b.eq("Myeloid")].copy()
+    for side in ("a", "b"):
+        strict = strict.merge(coords.rename(columns={"cell_id": f"cell_{side}",
+            "x_um": f"x_{side}", "y_um": f"y_{side}"}), on=["sample_id", f"cell_{side}"],
+            validate="many_to_one")
+    strict["centroid_distance_um"] = np.hypot(strict.x_a - strict.x_b, strict.y_a - strict.y_b)
+    strict["same_domain"] = strict.domain_a.eq(strict.domain_b)
+    strict.groupby(["section_id_a", "domain_a", "state_fine_a", "state_fine_b", "same_domain"],
+                   observed=True).agg(n_edges=("centroid_distance_um", "size"),
+                   median_distance_um=("centroid_distance_um", "median")).reset_index().to_csv(
+                       out / "strict_myeloid_contact_distances.csv", index=False)
     print("descriptive rings:",len(df),"; no significance tests")
 
 if __name__=="__main__":

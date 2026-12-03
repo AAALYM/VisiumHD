@@ -11,6 +11,12 @@ DEFAULT=Path(__file__).resolve().parents[1]/"outputs"/"next_stage"
 KEY=["sample_id","cell_id"]
 
 def run(a):
+    # Keep raw patient-level aggregate counts local and refuse to replace an earlier run.
+    for layer in ("L1", "L2"):
+        for suffix in ("_bulk_meta.csv", "_bulk_counts.csv.gz"):
+            path = a.out / (layer + suffix)
+            if path.exists():
+                raise FileExistsError(path)
     m=pd.read_parquet(a.out/"malignant_anchors.parquet")
     p=pd.read_csv(a.patient_map,dtype=str)
     if p.section_id.duplicated().any() or p[["section_id","patient_id"]].isna().any().any(): raise ValueError("bad patient map")

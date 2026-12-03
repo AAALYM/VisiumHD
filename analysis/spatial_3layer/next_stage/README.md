@@ -30,11 +30,14 @@ Baseline: main @ 0756daa481d10e671d4dfd2bd79152f4d1cf053e (2026-12-03). Additive
 python analysis/spatial_3layer/next_stage/01_build_anchor_table.py
 python analysis/spatial_3layer/next_stage/02_spatial_distance.py
 python analysis/spatial_3layer/next_stage/03_pseudobulk.py --h5ad /path/to/joint_cell_qc_preprocessed.h5ad --patient-map /path/to/section_patient.csv
-Rscript analysis/spatial_3layer/next_stage/05_paired_de.R /path/to/next_stage_output L2 D4_ProliferativeCore Proliferation Mal_only Mye_high
+Rscript analysis/spatial_3layer/next_stage/05_paired_de.R /path/to/next_stage_output L2 D4_ProliferativeCore Proliferation Mal_only Mye_high 30 --coverage-only
 python analysis/spatial_3layer/next_stage/04_interface_pilot.py --grid /path/to/bin_to_cell_grid_1_merged.parquet
+python analysis/spatial_3layer/next_stage/04_interface_pilot.py --grid /path/to/bin_to_cell_grid_2_merged.parquet
+python analysis/spatial_3layer/next_stage/06_coverage_summary.py --out /path/to/next_stage_output --public /path/to/new_aggregate_output
+Rscript analysis/spatial_3layer/next_stage/07_qc_figures.R /path/to/new_aggregate_output
 ```
 
-For L1 paired DE use arguments: output_dir L1 any state_name reference_domain target_domain. For L2 use actual domain/state names from the output tables (example above must be checked against data). Python dependencies: pandas, numpy, scipy, pyarrow, anndata, h5py; R: DESeq2. Defaults write to outputs/next_stage, never existing atlas files. For a new domain version use a new --out directory consistently in every step. All scripts are starters; full-data execution has not been performed by the author.
+For L1 paired DE use arguments: output_dir L1 any state_name reference_domain target_domain. For L2 use actual domain/state names from the output tables. The coverage-only mode reads the actual libraries and checks model rank without estimating differential expression. Python dependencies: pandas, numpy, scipy, pyarrow, anndata, h5py; R: DESeq2 and ggplot2. Use a fresh --out directory for each run. The cell, bin, patient map and raw pseudobulk tables stay local. The aggregate export and observed findings are in [the calculation report](RESULTS_06D441F.md).
 
 ## Release gates
 

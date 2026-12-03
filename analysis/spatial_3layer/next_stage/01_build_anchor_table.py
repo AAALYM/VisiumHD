@@ -14,8 +14,14 @@ def checked(df, name):
 
 def run(a):
     out = a.out
-    out.mkdir(parents=True, exist_ok=True)
-    meta = checked(pd.read_parquet(a.atlas, columns=KEY+["section_id","final_lineage","state_fine"]), "atlas")
+    out.mkdir(parents=True, exist_ok=False)
+    # Preserve the Part 1 state definitions and all continuous myeloid evidence.
+    import pyarrow.parquet as pq
+    atlas_cols = pq.ParquetFile(a.atlas).schema_arrow.names
+    scores = [name for name in atlas_cols if name.startswith("part1_mye_z_")]
+    meta = checked(pd.read_parquet(a.atlas, columns=KEY+[
+        "section_id", "final_lineage", "state_fine", "state_de"
+    ]+scores), "atlas")
     dom = checked(pd.read_parquet(a.domains, columns=KEY+["section_id","x_um","y_um",a.domain_col]), "domains")
     dom = dom.rename(columns={"section_id":"domain_section",a.domain_col:"domain"})
     m = meta.merge(dom,on=KEY,how="outer",validate="one_to_one",indicator=True)
