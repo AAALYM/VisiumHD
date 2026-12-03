@@ -1,0 +1,27 @@
+lineage,state,markers
+Malignant,Ambient_Astro_suspect,"AQP4, CLU, APOE, AQP1, ITM2C, CST3, GFAP, SERPINA3, ATP1A2, CPE, F3, GJA1"
+Malignant,Hypoxia_Stress,"SLC2A1, VEGFA, CEBPD, EGLN3, ENO2, HILPDA, IGFBP5, JUN, PDK1, VIM, ADM, AKAP12"
+Malignant,IFN_Response,"APOL6, CMPK2, CXCL10, IFI44, IFI44L, IFI6, IFIH1, IFIT1, IFIT2, IFIT3, ISG15, MX1"
+Malignant,Injury_Reactive,"EGR1, GADD45A, GAP43, TIMP1, TNFRSF12A, ADAMTS9, ANXA2, CD63, CHI3L1, CITED1, EMP1, F3"
+Malignant,OPC_AC_Progenitor,"ACAP3, AFAP1L1, CCND2, CD82, CSPG4, DENND2A, EGFR, EPN2, FXYD6, IGFBP2, IGFBP3, JAG1"
+Malignant,OPC_like,"BCAN, COL20A1, LINGO1, MYT1, PTPRZ1, TNR, TRAF4, ACAP3, ARC, CSPG5, DLL3, EGR1"
+Malignant,Proliferation,"ASPM, BUB1, CCNB1, CCNB2, CENPF, CKAP2L, ECT2, HJURP, KIF23, KIF2C, KIFC1, KNL1"
+Myeloid,LA_TAM,"CTSB, CTSZ, A2M, CD74, APOC1, CTSD, SPP1, MSR1, IFI30, SLC11A1, C3, FTL"
+Myeloid,Proinflammatory,"CD83, CCL4, OTUD1, CCL3L3, CCL4L2, EGR3, EGR2, CCL3, SGK1, NR4A1, NR4A2, FOSB"
+Myeloid,Proliferation,"CENPF, CCNB1, GTSE1, CDK1, TPX2, IQGAP3, TOP2A, TROAP, SHCBP1, ASPM, H2AX, RRM2"
+Vascular_Stromal,Endothelial_BBB_capillary_like,"CA4, MFSD2A, SLC2A1, TFRC, RGCC, EMCN"
+Vascular_Stromal,Endothelial_Arterial_like,"GJA4, HEY1, DLL4, SOX17, EFNB2"
+Vascular_Stromal,Endothelial_Venous_like,"ACKR1, SELP, NR2F2, VWF, CLDN5"
+Vascular_Stromal,Pericyte,"RGS5, PDGFRB, NOTCH3, KCNJ8, ABCC9"
+Vascular_Stromal,vSMC,"ACTA2, MYH11, TAGLN, CNN1, DES"
+Vascular_Stromal,Fibroblast_like,"DCN, LUM, COL1A1, COL3A1, FBLN1"
+Vascular_Stromal,Unresolved / Mixed,—（证据不足/多程序混合，不强行命名）
+Oligodendrocyte,Mature_OL_like,"MBP, PLP1, MOG, CNP, MOBP, MAG"
+Oligodendrocyte,OPC_like,"PDGFRA, CSPG4, OLIG1, OLIG2, PTPRZ1, BCAN"
+Oligodendrocyte,Unresolved / Mixed,—（证据不足/多程序混合，不强行命名）
+Astrocyte,Homeostatic_astrocyte_like,"AQP4, GJA1, SLC1A2, ALDH1L1, SLC6A11, KCNJ10"
+Astrocyte,Reactive_astrocyte_like,"GFAP, SERPINA3, CHI3L1, VIM, CD44, TNC"
+Astrocyte,Unresolved / Mixed,—（证据不足/多程序混合，不强行命名）
+Neuron,Excitatory_like,"SLC17A7, SATB2, TBR1, CAMK2A, GRIN1, NEFL"
+Neuron,Inhibitory_like,"GAD1, GAD2, SLC32A1, DLX1, DLX2, PVALB"
+Neuron,Unresolved / Mixed,—（证据不足/多程序混合，不强行命名）
