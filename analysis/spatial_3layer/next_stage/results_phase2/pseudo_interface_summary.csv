@@ -1,0 +1,11 @@
+section_id,domain,gene_overlap,internal_paired_anchors,spearman_with_adjusted
+1A,D4_ProliferativeCore,12956,328,-0.00987074752139951
+1A,D6_FibroticECM,6710,29,0.008988417279301579
+1B,D4_ProliferativeCore,56,1,
+1C,D4_ProliferativeCore,155,1,0.07425202257578668
+1C,D6_FibroticECM,828,5,0.005316594086515221
+2A,D4_ProliferativeCore,11606,70,0.005902951336439187
+2A,D6_FibroticECM,13700,200,0.008317980164312212
+2B,D4_ProliferativeCore,141,1,
+2C,D4_ProliferativeCore,8951,28,0.022802388274307098
+2C,D6_FibroticECM,8672,34,-0.0035389410586438353

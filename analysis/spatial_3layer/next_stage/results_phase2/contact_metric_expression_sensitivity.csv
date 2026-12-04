@@ -1,0 +1,12 @@
+domain,section_id,metric,n_shared_genes,spearman,direction_agreement
+D4_ProliferativeCore,1A,frac_shared_length,15294,0.8577791845349001,0.8458218909376226
+D4_ProliferativeCore,1A,frac_total_perimeter,15276,0.7313573918406681,0.7751374705420268
+D4_ProliferativeCore,2A,frac_shared_length,14178,0.9035879524608512,0.8779799689660037
+D4_ProliferativeCore,2A,frac_total_perimeter,14102,0.8057646925725094,0.82038008793079
+D4_ProliferativeCore,2C,frac_shared_length,13072,0.9033968049745829,0.8718635250917993
+D4_ProliferativeCore,2C,frac_total_perimeter,12916,0.7468407803101064,0.803422112109012
+D6_FibroticECM,1A,frac_shared_length,12999,0.8990500636265377,0.8299869220709285
+D6_FibroticECM,2A,frac_shared_length,14923,0.9211561012935784,0.8872210681498358
+D6_FibroticECM,2A,frac_total_perimeter,14880,0.8844724057848299,0.8655913978494624
+D6_FibroticECM,2C,frac_shared_length,12465,0.9613602923229932,0.9137585238668271
+D6_FibroticECM,2C,frac_total_perimeter,12361,0.9304415886049756,0.8919181296011649

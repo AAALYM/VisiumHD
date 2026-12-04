@@ -1,0 +1,3 @@
+sample_id,n_bins,matched_raw_barcodes,unmatched_positive_grid,discordant_bins,native_total,raw_matrix_total,raw_larger_bins,raw_smaller_bins
+1_merged,2021032,2021032,0,640650,64198594,65060422,640650,0
+2_merged,2080047,2080047,0,911645,106728084,108219986,911645,0

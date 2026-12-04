@@ -1,0 +1,12 @@
+section_id,domain,L1_cells,L2_cells,L3_cells,L1_L2,L1_L3,L2_L3,all_three
+1A,D4_ProliferativeCore,4411,3781,648,3781,648,581,581
+1A,D6_FibroticECM,213,154,41,154,41,40,40
+1B,D4_ProliferativeCore,0,0,0,0,0,0,0
+1B,D6_FibroticECM,0,0,0,0,0,0,0
+1C,D4_ProliferativeCore,0,0,1,0,0,0,0
+1C,D6_FibroticECM,0,0,5,0,0,0,0
+2A,D4_ProliferativeCore,756,512,189,512,189,167,167
+2A,D6_FibroticECM,1770,1410,709,1410,709,618,618
+2B,D4_ProliferativeCore,0,0,0,0,0,0,0
+2C,D4_ProliferativeCore,216,160,67,160,67,61,61
+2C,D6_FibroticECM,134,84,54,84,54,47,47
