@@ -18,6 +18,10 @@ def run(a):
     if a.response: outcomes=[a.response]
     if not outcomes: raise ValueError("no score outcomes")
     f=f.drop(columns=outcomes,errors="ignore").merge(s[KEY+outcomes],on=KEY,validate="one_to_one")
+    if a.domain: f=f[f.domain.eq(a.domain)].copy()
+    if a.state: f=f[f.state_fine.eq(a.state)].copy()
+    if any(k.startswith("MP_") for k in outcomes) and not a.holdout:
+        raise ValueError("MP model requires a single outer training fold with --holdout; do not concatenate fold-specific scores")
     f["log_umi"]=np.log1p(f.umi);f["log_area"]=np.log1p(f.cell_area)
     tech=["log_umi","log_area","noncontact_n","n_strict"]
     regional=["noncontact_total"]+["noncontact_"+x for x in STATES[:-1]] # leave one reference + Other
@@ -43,7 +47,7 @@ def run(a):
         allnum=stages[-1][1]; allcat=stages[-1][2]
         d=d.dropna(subset=allnum+allcat+[outcome,"x_um","y_um"])
         d=d[np.isfinite(d[allnum+[outcome]]).all(1)]
-        for sec in sorted(d.section_id.unique()):
+        for sec in ([a.holdout] if a.holdout else sorted(d.section_id.unique())):
             tr=d[d.section_id.ne(sec)];te=d[d.section_id.eq(sec)]
             if len(tr)<100 or len(te)<30: continue
             # Main evaluation on train-supported joint domain/state levels, fixed across stages.
@@ -71,7 +75,7 @@ def run(a):
             near=cKDTree(z[["x_um","y_um"]]).query(z[["x_um","y_um"]],k=2)[1][:,1]
             rho=np.corrcoef(fit.resid,np.asarray(fit.resid)[near])[0,1]
             for width in [50,100]:
-                block=pd.factorize(list(zip(np.floor(z.x_um/width),np.floor(z.y_um/width))))[0]
+                block=pd.factorize(pd.MultiIndex.from_arrays([np.floor(z.x_um/width),np.floor(z.y_um/width)]))[0]
                 nb=len(np.unique(block));cond=np.linalg.cond(X)
                 diagnostics.append((outcome,cohort,state_adjust,sec,width,len(z),nb,cond,rho,"exploratory" if nb>=10 else "too_few_blocks"))
                 if nb<10: continue
@@ -87,5 +91,5 @@ def run(a):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     for k in ["features","scores","out"]:p.add_argument("--"+k,type=Path,required=True)
-    p.add_argument("--response")
+    p.add_argument("--response");p.add_argument("--holdout");p.add_argument("--domain");p.add_argument("--state")
     run(p.parse_args())

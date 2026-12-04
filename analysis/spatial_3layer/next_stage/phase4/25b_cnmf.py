@@ -46,15 +46,17 @@ def run(a):
     mu=np.asarray(trX.mean(0)).ravel();sd=np.sqrt(np.maximum(np.asarray(trX.power(2).mean(0)).ravel()-mu**2,0))
     sd=np.where(sd>0,sd,1.)
     A=(W/sd).T
-    testX=x[test][:,obj.var_names.get_indexer(common)]
-    dep=np.asarray(x[test].sum(1)).ravel()
+    project=np.concatenate([train,test])
+    testX=x[project][:,obj.var_names.get_indexer(common)]
+    dep=np.asarray(x[project].sum(1)).ravel()
     rows=[]
-    for i in range(len(test)):
+    for i in range(len(project)):
         y=testX[i].toarray().ravel()*1e6/dep[i]/sd
         u,err=nnls(A,y,maxiter=1000);rows.append(u/u.sum() if u.sum()>0 else np.full(len(u),np.nan))
-    m=obj.obs.iloc[test][["sample_id","cell_id","section_id"]].copy()
+    m=obj.obs.iloc[project][["sample_id","cell_id","section_id"]].copy()
     for j,p in enumerate(spectra.index):m[f"MP_{p}"]=np.asarray(rows)[:,j]
-    m.to_parquet(a.out/f"{name}_k{a.k}_heldout_usage.local.parquet",index=False)
+    m.to_parquet(a.out/f"{name}_k{a.k}_fold_usage.local.parquet",index=False)
+    pd.DataFrame({"gene":common,"training_sd":sd}).to_csv(a.out/f"{name}_k{a.k}_projection_scale.csv",index=False)
     spectra.to_csv(a.out/f"{name}_k{a.k}_spectra.csv")
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("action",choices=["fit","consensus"])

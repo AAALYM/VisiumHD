@@ -12,3 +12,5 @@ P0: 22 matrix audit -> 23 canonical programs -> 24 incremental prediction + pati
 
 ## Deliverable contract
 Report 22–28 statuses, input/QC coverage, actual patient effects (not just significance), sensitivity, key genes/programs, literature evidence and limitations. A failed gate blocks mechanistic interpretation, not reporting. Do not publish patient-level raw matrices, coordinates or donor map. Existing repository is public. Figures use ggplot2 or reproducible equivalent, no simulated data presented as real. Local Codex must inspect all code and execute tests before claiming DONE.
+
+Fold-specific cNMF projection: use one fixed training basis for both train and test in each outer fold, model with --holdout only; no cross-fold outcome mixing. For DE/NicheNet, require the frozen-scoring flag. Keep separate unadjusted and state-adjusted analyses and report support in each fixed stratum.

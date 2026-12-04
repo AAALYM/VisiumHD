@@ -2,7 +2,7 @@
 suppressPackageStartupMessages(library(nichenetr))
 a<-commandArgs(TRUE);stopifnot(length(a)==4)
 lr<-read.csv(a[1],stringsAsFactors=FALSE);de<-read.csv(a[2],stringsAsFactors=FALSE)
-stopifnot(all(c("ligand","n_patients")%in%names(lr)),all(c("gene","padj","log2FoldChange","baseMean","direction_agreement")%in%names(de)))
+stopifnot(all(c("ligand","n_patients")%in%names(lr)),all(c("gene","padj","pvalue","log2FoldChange","baseMean","direction_agreement","frozen_scoring_gene")%in%names(de)))
 stopifnot(!anyDuplicated(de$gene))
 if("contrast"%in%names(de))stopifnot(length(unique(de$contrast))==1)
 lt<-readRDS(a[3])

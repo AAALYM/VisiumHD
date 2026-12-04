@@ -22,16 +22,20 @@ python 23_program_scores.py --matrix /local/phase4/mal/retain_any_2.h5ad --progr
 python 24_contact_features.py --baseline /local/next_stage_06d441f_release --base /local/spatial_3layer/outputs --matrix /local/phase4/mal/retain_any_2.h5ad --out /local/phase4/features
 python 24b_state_models.py --features /local/phase4/features/contact_features.local.parquet --scores /local/phase4/mal_scores/scores.local.parquet --out /local/phase4/models
 python 25_pseudobulk.py --matrix /local/phase4/mal/retain_any_2.h5ad --features /local/phase4/features/contact_features.local.parquet --out /local/phase4/bulk
-Rscript 25a_paired_de.R /local/phase4/bulk /local/phase4/de 30
+Rscript 25a_paired_de.R /local/phase4/bulk /local/phase4/de 30 /local/frozen_genes.txt
 python 25b_cnmf.py fit --matrix /local/phase4/mal/retain_any_2.h5ad --out /local/phase4/cnmf --holdout 1A
 # inspect training k selection plot, choose K without holdout; example K=10 only illustrative
 python 25b_cnmf.py consensus --matrix /local/phase4/mal/retain_any_2.h5ad --out /local/phase4/cnmf --holdout 1A --k 10
+python 24b_state_models.py --features /local/phase4/features/contact_features.local.parquet --scores /local/phase4/cnmf/holdout_1A_seed_20261204_k10_fold_usage.local.parquet --holdout 1A --out /local/phase4/models_mp_1A
 python 26_spatial_lr.py --baseline /local/next_stage_06d441f_release --mal /local/phase4/mal/retain_any_2.h5ad --mye /local/phase4/mye/retain_any_2.h5ad --lr /local/human_lr.csv --out /local/phase4/lr
 Rscript 26b_nichenet.R /local/selected_lr.csv /local/selected_de.csv /local/ligand_target_matrix.rds /local/nichenet
 python 27_prioritize.py --evidence /local/reviewed_evidence.csv --out /local/phase4/candidates.csv
 ```
 
 Python dependencies: pandas,numpy,scipy,pyarrow,anndata,h5py,scikit-learn,statsmodels,cnmf; R DESeq2,nichenetr. Record actual versions, random seeds, paths, input hashes, baseline SHA, run manifest. Scripts intentionally fail on missing/mismatched inputs; inspect local path schema and smoke-test small synthetic inputs before full runs. No full-data execution has been performed by the author. 26 is spatially gated LR scoring, not a reimplementation of CellChat/CellPhoneDB; if running native packages, separately export and compare results. 28 requires independent data and is not claimed complete.
+
+## Fold-safe program association
+For each outer fold, project both training and held-out cells on that fold’s fixed training spectra. Run 24b with --holdout for that fold only; never concatenate usage from other folds as a common training response. Align spectra across folds for interpretation, not for reselecting K on held-out data. Optional --domain/--state restricts analysis to a frozen stratum. 25a requires the frozen-gene list so NicheNet can exclude prior markers from targets. Repeat 30/50/100 thresholds and run separate compartment outputs. The score preparation helper 23b accepts actual GMT or weight tables with explicit provenance.
 
 ## Publication
 

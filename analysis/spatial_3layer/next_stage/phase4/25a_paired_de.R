@@ -1,7 +1,8 @@
 # Statistical unit = independent patient pseudobulk, not cells.
 suppressPackageStartupMessages(library(DESeq2))
 args <- commandArgs(TRUE)
-stopifnot(length(args)>=3)
+stopifnot(length(args)>=4)
+frozen <- unique(c(scan(args[4],what=character(),quiet=TRUE),"FCGBP","CD74"))
 dir.create(args[2], recursive=TRUE, showWarnings=FALSE)
 threshold <- as.integer(args[3])
 m <- read.csv(file.path(args[1],"libraries.local.csv"), stringsAsFactors=FALSE)
@@ -24,7 +25,7 @@ for (k in unique(paste(m$contrast,m$domain,m$state_fine,sep="|"))) {
   d<-tryCatch(fit(y,z),error=function(e){message(k,": ",e$message);NULL})
   if(is.null(d)) {qc[[length(qc)]]$status<-"FAILED";next}
   r<-as.data.frame(results(d,contrast=c("group",target,ref)))
-  r$gene<-rownames(r);r$contrast<-k;r$n_pairs<-length(pairs);r$min_cells<-threshold
+  r$gene<-rownames(r);r$frozen_scoring_gene<-r$gene%in%frozen;r$contrast<-k;r$n_pairs<-length(pairs);r$min_cells<-threshold
   r$ci_low<-r$log2FoldChange-1.96*r$lfcSE;r$ci_high<-r$log2FoldChange+1.96*r$lfcSE
   n<-counts(d,normalized=TRUE)
   delta<-sapply(pairs,function(p) log2(n[,z$section_id==p & z$group==target]+.5)-log2(n[,z$section_id==p & z$group==ref]+.5))
