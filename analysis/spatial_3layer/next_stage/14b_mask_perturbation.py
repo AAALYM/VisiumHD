@@ -31,7 +31,8 @@ def run(a):
             columns=["array_row","array_col","cell_id"])
         r,c=grid.array_row.to_numpy(),grid.array_col.to_numpy()
         image=np.zeros((r.max()+2,c.max()+2),np.int32)
-        image[r,c]=grid.cell_id
+        # The grid encodes unowned native bins as -1, while the mask uses zero.
+        image[r,c]=grid.cell_id.clip(lower=0)
         allowed=np.zeros(image.shape,bool)
         allowed[r,c]=True
         size=int(max(image.max(),m.cell_id.max()))+1

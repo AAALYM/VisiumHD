@@ -1,0 +1,297 @@
+source,lineage,state,author_program,exclude_frozen_markers,n_sections,median_reference_rho,median_measured_genes
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Complement_Immunosuppressive,False,6,0.06307319025013355,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Complement_Immunosuppressive,True,6,0.060651804076357285,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,G1_S,False,6,-0.0034337051691068184,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,G1_S,True,6,-0.007707136145795499,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,G2_M,False,6,-0.050111602798425726,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,G2_M,True,6,-0.04103852086011041,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,HS_UPR,False,6,0.02491956111064985,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,HS_UPR,True,6,0.025125839037365115,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Hypoxia,False,6,0.05082946639208481,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Hypoxia,True,6,0.04240933028073837,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,IFN_Response,False,6,0.0503523743419723,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,IFN_Response,True,6,0.03874102548765432,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,IL1B_CD83_TNF_Inflammatory,False,6,-0.004904925451007113,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,IL1B_CD83_TNF_Inflammatory,True,6,-0.0031866699113710464,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Inflammatory_microglia,False,6,0.19338598643736718,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Inflammatory_microglia,True,6,0.18287495126951075,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Macrophage,False,6,0.02054930926798601,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Macrophage,True,6,0.012211024313923811,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Microglia,False,6,0.2441111544970295,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Microglia,True,6,0.24265836974755783,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Monocyte,False,6,-0.008704660011466215,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Monocyte,True,6,-0.012051331551189492,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Neutrophil,False,6,-0.0029511837657490393,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Neutrophil,True,6,-0.011631645886485593,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Scavenger_Immunosuppressive,False,6,0.015032602051036606,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,Scavenger_Immunosuppressive,True,6,0.021600105235856027,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,cDC,False,6,-0.011792981528124906,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Homeostatic_microglia,cDC,True,6,-0.014479390767531228,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Complement_Immunosuppressive,False,5,0.056821274791362925,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Complement_Immunosuppressive,True,5,0.0550189211770489,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,G1_S,False,5,0.0264013364726163,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,G1_S,True,5,0.020648518843222895,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,G2_M,False,5,-0.03759216968550487,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,G2_M,True,5,-0.03145927727565273,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,HS_UPR,False,5,0.08599876237896498,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,HS_UPR,True,5,0.09277539348854363,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Hypoxia,False,5,0.20767855394818274,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Hypoxia,True,5,0.17989253355464332,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,IFN_Response,False,5,-0.010378548644728506,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,IFN_Response,True,5,-0.0037660575667370836,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,IL1B_CD83_TNF_Inflammatory,False,5,0.05828005971561889,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,IL1B_CD83_TNF_Inflammatory,True,5,0.05491383438671746,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Inflammatory_microglia,False,5,0.024670056455499093,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Inflammatory_microglia,True,5,0.0394712343983,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Macrophage,False,5,0.11992244941598516,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Macrophage,True,5,0.11482805293733162,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Microglia,False,5,0.0036893853614259698,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Microglia,True,5,0.0016936962797890688,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Monocyte,False,5,0.17644294068831257,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Monocyte,True,5,0.15584317201234996,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Neutrophil,False,5,0.07966803425812691,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Neutrophil,True,5,0.05918619121541758,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Scavenger_Immunosuppressive,False,5,0.13940740009603236,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,Scavenger_Immunosuppressive,True,5,0.13697947947216682,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,cDC,False,5,0.068365301016555,1893.0
+Miller_2025_author_consensus_weights,Myeloid,Hypoxia,cDC,True,5,0.05134853503669465,1801.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Complement_Immunosuppressive,False,3,0.021820788120175193,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Complement_Immunosuppressive,True,3,0.023987968030487333,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,G1_S,False,3,-0.00011934168523295056,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,G1_S,True,3,0.0014219222027616123,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,G2_M,False,3,-0.035549467261737355,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,G2_M,True,3,-0.02785016614602554,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,HS_UPR,False,3,0.06410485948802794,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,HS_UPR,True,3,0.06699097955277543,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Hypoxia,False,3,0.11075079741220985,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Hypoxia,True,3,0.11205395569898836,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,IFN_Response,False,3,0.19231070158707203,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,IFN_Response,True,3,0.15610475215574968,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,IL1B_CD83_TNF_Inflammatory,False,3,0.025942515829220095,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,IL1B_CD83_TNF_Inflammatory,True,3,0.03219861324125431,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Inflammatory_microglia,False,3,0.01651108333487968,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Inflammatory_microglia,True,3,0.014995195043598857,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Macrophage,False,3,0.026702874719980178,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Macrophage,True,3,0.012929172446147032,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Microglia,False,3,0.041491239642793935,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Microglia,True,3,0.03770730317201369,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Monocyte,False,3,0.1413038936696569,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Monocyte,True,3,0.13752360264093724,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Neutrophil,False,3,0.04806480346639116,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Neutrophil,True,3,0.03565213939735343,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Scavenger_Immunosuppressive,False,3,0.015115264248641992,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,Scavenger_Immunosuppressive,True,3,0.016668128385857496,1804.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,cDC,False,3,0.12574554272144156,1896.0
+Miller_2025_author_consensus_weights,Myeloid,IFN,cDC,True,3,0.12394602417049679,1804.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Complement_Immunosuppressive,False,5,0.25760132029186056,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Complement_Immunosuppressive,True,5,0.24628890394508668,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,G1_S,False,5,-0.11076805151219188,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,G1_S,True,5,-0.12584355675720096,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,G2_M,False,5,-0.0934537832620484,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,G2_M,True,5,-0.0984088753845065,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,HS_UPR,False,5,0.009248543302473282,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,HS_UPR,True,5,0.018863353078353,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Hypoxia,False,5,0.08250145826325961,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Hypoxia,True,5,0.08634883751402331,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,IFN_Response,False,5,0.1776632778972502,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,IFN_Response,True,5,0.19379093603552774,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,IL1B_CD83_TNF_Inflammatory,False,5,0.11058092189434197,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,IL1B_CD83_TNF_Inflammatory,True,5,0.09814045642028509,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Inflammatory_microglia,False,5,0.08244591339905383,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Inflammatory_microglia,True,5,0.09483727300523662,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Macrophage,False,5,0.29387327174779193,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Macrophage,True,5,0.2763279896446834,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Microglia,False,5,0.28612458174084127,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Microglia,True,5,0.27640608108674014,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Monocyte,False,5,0.0813518622785016,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Monocyte,True,5,0.07107414468535102,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Neutrophil,False,5,0.013878407307960508,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Neutrophil,True,5,0.01070864067036474,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Scavenger_Immunosuppressive,False,5,0.16613282136100746,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,Scavenger_Immunosuppressive,True,5,0.16165398171105338,1801.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,cDC,False,5,0.02504676320386641,1893.0
+Miller_2025_author_consensus_weights,Myeloid,LA_TAM,cDC,True,5,0.024592420232896334,1801.0
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Complement_Immunosuppressive,False,4,0.09314340202899474,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Complement_Immunosuppressive,True,4,0.08866425285895518,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,G1_S,False,4,0.012692901494845666,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,G1_S,True,4,0.009702924362862906,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,G2_M,False,4,-0.018050135373646102,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,G2_M,True,4,-0.015473230990754969,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,HS_UPR,False,4,0.04940497605196544,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,HS_UPR,True,4,0.049997150578123345,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Hypoxia,False,4,0.08899226681699318,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Hypoxia,True,4,0.07970810113494053,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,IFN_Response,False,4,-0.033897884682101954,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,IFN_Response,True,4,-0.023823080881852955,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,IL1B_CD83_TNF_Inflammatory,False,4,0.02023671917808284,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,IL1B_CD83_TNF_Inflammatory,True,4,0.020193737064511438,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Inflammatory_microglia,False,4,0.01039930460784362,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Inflammatory_microglia,True,4,0.014176927886867925,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Macrophage,False,4,0.052241611879450575,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Macrophage,True,4,0.045141130069691546,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Microglia,False,4,0.003891173289448706,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Microglia,True,4,-0.0009662453270097363,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Monocyte,False,4,0.1575995406550221,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Monocyte,True,4,0.13706560064082046,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Neutrophil,False,4,0.11912984223398025,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Neutrophil,True,4,0.11115780037753567,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Scavenger_Immunosuppressive,False,4,0.08640446700104348,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,Scavenger_Immunosuppressive,True,4,0.08103065355907403,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,cDC,False,4,0.0593222326632158,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Monocyte,cDC,True,4,0.052718410903777185,1802.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,Complement_Immunosuppressive,False,6,0.17905671326387018,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,Complement_Immunosuppressive,True,6,0.17182378053214756,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,G1_S,False,6,0.03395657694755151,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,G1_S,True,6,0.03231027673729834,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,G2_M,False,6,0.028677260990911797,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,G2_M,True,6,0.025260884542505618,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,HS_UPR,False,6,0.054601102362557344,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,HS_UPR,True,6,0.05460990137162108,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,Hypoxia,False,6,0.05652814980263399,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,Hypoxia,True,6,0.060414386738309955,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,IFN_Response,False,6,0.030381022712185755,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,IFN_Response,True,6,0.03615833641401357,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,IL1B_CD83_TNF_Inflammatory,False,6,0.02992101298537305,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,IL1B_CD83_TNF_Inflammatory,True,6,0.03570660437648017,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,Inflammatory_microglia,False,6,0.07393581676803046,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,Inflammatory_microglia,True,6,0.0745415211569194,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,Macrophage,False,6,0.1279103851708188,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,Macrophage,True,6,0.11963482245430965,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,Microglia,False,6,0.06547485640702266,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,Microglia,True,6,0.07243108238198206,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,Monocyte,False,6,0.060144923545524254,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,Monocyte,True,6,0.05502136887373177,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,Neutrophil,False,6,0.014374847492601171,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,Neutrophil,True,6,0.01780460458297239,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,Scavenger_Immunosuppressive,False,6,0.18226133233155495,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,Scavenger_Immunosuppressive,True,6,0.17293524275459832,1773.0
+Miller_2025_author_consensus_weights,Myeloid,PVM,cDC,False,6,0.02988389714090399,1864.5
+Miller_2025_author_consensus_weights,Myeloid,PVM,cDC,True,6,0.03289932660070025,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Complement_Immunosuppressive,False,6,0.07587121251285228,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Complement_Immunosuppressive,True,6,0.06756272713241773,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,G1_S,False,6,-0.12812417151227512,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,G1_S,True,6,-0.12533587982900893,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,G2_M,False,6,-0.1127418955978658,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,G2_M,True,6,-0.10651918570718763,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,HS_UPR,False,6,0.11588729772679421,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,HS_UPR,True,6,0.10591791720011082,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Hypoxia,False,6,0.06084047014906919,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Hypoxia,True,6,0.06148941556591678,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,IFN_Response,False,6,-0.0007665104999478589,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,IFN_Response,True,6,0.008387431754908165,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,IL1B_CD83_TNF_Inflammatory,False,6,0.27308321839396604,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,IL1B_CD83_TNF_Inflammatory,True,6,0.26518149496567056,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Inflammatory_microglia,False,6,0.1613988328774647,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Inflammatory_microglia,True,6,0.15185227729838963,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Macrophage,False,6,-0.006201519083166624,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Macrophage,True,6,-0.010959458050970382,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Microglia,False,6,0.0857210442390883,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Microglia,True,6,0.07504931867074699,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Monocyte,False,6,0.0963953608175206,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Monocyte,True,6,0.10205544818536283,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Neutrophil,False,6,0.08715522803471729,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Neutrophil,True,6,0.09245838437990009,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Scavenger_Immunosuppressive,False,6,0.049230645717514426,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,Scavenger_Immunosuppressive,True,6,0.04310670424091388,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,cDC,False,6,0.04902056192996639,1864.5
+Miller_2025_author_consensus_weights,Myeloid,Proinflammatory,cDC,True,6,0.046394966524999776,1773.0
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Complement_Immunosuppressive,False,4,-0.10125581529519175,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Complement_Immunosuppressive,True,4,-0.09703612117289825,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,G1_S,False,4,0.39564390555200524,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,G1_S,True,4,0.3945006906601337,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,G2_M,False,4,0.3757355528219293,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,G2_M,True,4,0.36667601498789026,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,HS_UPR,False,4,-0.047507317219447086,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,HS_UPR,True,4,-0.0465292475925677,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Hypoxia,False,4,-0.03932950807566664,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Hypoxia,True,4,-0.04722211063211869,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,IFN_Response,False,4,-0.08567565065372823,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,IFN_Response,True,4,-0.08951943801169612,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,IL1B_CD83_TNF_Inflammatory,False,4,-0.17022744439642135,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,IL1B_CD83_TNF_Inflammatory,True,4,-0.1650736862280283,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Inflammatory_microglia,False,4,-0.0937548062625306,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Inflammatory_microglia,True,4,-0.08157932099846849,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Macrophage,False,4,-0.06557062748310111,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Macrophage,True,4,-0.0669785938092503,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Microglia,False,4,-0.11007071270397062,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Microglia,True,4,-0.09814480733258367,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Monocyte,False,4,-0.11341590393999115,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Monocyte,True,4,-0.12266451439927953,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Neutrophil,False,4,-0.08551931811132935,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Neutrophil,True,4,-0.09068899432825822,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Scavenger_Immunosuppressive,False,4,-0.018966832674564147,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,Scavenger_Immunosuppressive,True,4,-0.014340499177437717,1802.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,cDC,False,4,-0.020831502545258333,1894.5
+Miller_2025_author_consensus_weights,Myeloid,Proliferation,cDC,True,4,-0.03239625614149462,1802.5
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,AC progenitor-like 1,False,4,-0.5497198879551821,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,AC progenitor-like 1,True,4,-0.48,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,AC progenitor-like 2,False,4,-0.10364145658263307,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,AC progenitor-like 2,True,4,-0.05884615384615385,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,AC-gliosis-like 1,False,4,-0.19103641456582635,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,AC-gliosis-like 1,True,4,-0.21153846153846154,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,Gliosis-like,False,4,0.4436974789915966,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,Gliosis-like,True,4,0.3638461538461538,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,Hypoxic 1,False,4,0.5585434173669468,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,Hypoxic 1,True,4,0.5323076923076923,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,OPC-NPC-like 1,False,4,-0.0988795518207283,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Hypoxia_Stress,OPC-NPC-like 1,True,4,-0.14807692307692308,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,AC progenitor-like 1,False,6,0.16470588235294117,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,AC progenitor-like 1,True,6,0.08692307692307692,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,AC progenitor-like 2,False,6,0.34817927170868346,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,AC progenitor-like 2,True,6,0.18692307692307691,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,AC-gliosis-like 1,False,6,-0.050560224089635855,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,AC-gliosis-like 1,True,6,0.03769230769230769,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,Gliosis-like,False,6,0.06008403361344538,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,Gliosis-like,True,6,0.2519230769230769,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,Hypoxic 1,False,6,-0.07913165266106444,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,Hypoxic 1,True,6,0.12615384615384614,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,OPC-NPC-like 1,False,6,-0.28795518207282916,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,IFN_Response,OPC-NPC-like 1,True,6,-0.3269230769230769,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,AC progenitor-like 1,False,4,0.09201680672268908,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,AC progenitor-like 1,True,4,0.11346153846153846,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,AC progenitor-like 2,False,4,-0.045238095238095244,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,AC progenitor-like 2,True,4,-0.155,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,AC-gliosis-like 1,False,4,0.28165266106442577,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,AC-gliosis-like 1,True,4,0.1776923076923077,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,Gliosis-like,False,4,0.2994397759103642,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,Gliosis-like,True,4,0.3292307692307692,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,Hypoxic 1,False,4,-0.06638655462184874,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,Hypoxic 1,True,4,0.0296153846153846,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,OPC-NPC-like 1,False,4,-0.36232492997198884,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Injury_Reactive,OPC-NPC-like 1,True,4,-0.3023076923076923,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,AC progenitor-like 1,False,6,0.3249299719887956,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,AC progenitor-like 1,True,6,0.2369230769230769,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,AC progenitor-like 2,False,6,-0.014285714285714285,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,AC progenitor-like 2,True,6,0.029230769230769234,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,AC-gliosis-like 1,False,6,0.02450980392156863,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,AC-gliosis-like 1,True,6,0.03576923076923076,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,Gliosis-like,False,6,-0.33907563025210086,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,Gliosis-like,True,6,-0.32346153846153847,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,Hypoxic 1,False,6,-0.22408963585434177,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,Hypoxic 1,True,6,-0.21846153846153843,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,OPC-NPC-like 1,False,6,0.19943977591036416,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_AC_Progenitor,OPC-NPC-like 1,True,6,0.2073076923076923,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,AC progenitor-like 1,False,6,0.19467787114845939,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,AC progenitor-like 1,True,6,0.27192307692307693,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,AC progenitor-like 2,False,6,0.018207282913165267,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,AC progenitor-like 2,True,6,0.01846153846153846,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,AC-gliosis-like 1,False,6,-0.030392156862745098,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,AC-gliosis-like 1,True,6,0.021153846153846155,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,Gliosis-like,False,6,-0.18067226890756305,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,Gliosis-like,True,6,-0.15923076923076923,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,Hypoxic 1,False,6,-0.19369747899159667,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,Hypoxic 1,True,6,-0.2326923076923077,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,OPC-NPC-like 1,False,6,0.07478991596638657,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,OPC_like,OPC-NPC-like 1,True,6,0.08807692307692308,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,AC progenitor-like 1,False,6,-0.07787114845938375,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,AC progenitor-like 1,True,6,-0.03730769230769231,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,AC progenitor-like 2,False,6,0.0642857142857143,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,AC progenitor-like 2,True,6,0.13115384615384615,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,AC-gliosis-like 1,False,6,-0.05322128851540617,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,AC-gliosis-like 1,True,6,-0.08038461538461539,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,Gliosis-like,False,6,-0.10560224089635856,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,Gliosis-like,True,6,-0.19807692307692307,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,Hypoxic 1,False,6,0.040336134453781515,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,Hypoxic 1,True,6,-0.05692307692307692,25.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,OPC-NPC-like 1,False,6,0.14397759103641455,35.0
+de_Jong_2026_Fig3a_author_source,Malignant,Proliferation,OPC-NPC-like 1,True,6,0.1930769230769231,25.0
