@@ -14,10 +14,14 @@ def run(a):
         patient_path=a.in_dir/"compartment_patient_effects.csv.xz"
     p=pd.read_csv(patient_path)
     old=pd.read_csv(a.phase2)
-    names={"FCGBP","CD74","SERPINE1","SPP1","ISG15"}|set(old.loc[old.candidate & old.min_cells.eq(30),"gene"])
+    prior=old.loc[old.candidate & old.min_cells.eq(30),["contrast","gene"]].copy()
+    prior["domain"]=prior.contrast.str.split("|",regex=False).str[1]
+    names={"FCGBP","CD74","SERPINE1","SPP1","ISG15"}|set(prior.gene)
     d=de[de.gene.isin(names)].copy()
     d["phase2_priority_gene"]=d.gene.isin(["FCGBP","CD74"])
     d["frozen_scoring_gene"]=d.gene.isin(pd.read_csv(a.panel).gene)
+    d["phase2_candidate_same_domain"]=pd.MultiIndex.from_frame(d[["domain","gene"]]).isin(
+        pd.MultiIndex.from_frame(prior[["domain","gene"]]))
     d.to_csv(a.out/"candidate_gene_audit.csv",index=False)
     key=["domain","target","min_cells","gene"]
     d=d[d.scope.eq("common")]

@@ -12,6 +12,8 @@
 
 `16c_continuous_contact.R` 把接触髓系细胞的总比例和其中处于增殖态的比例分别建模。它沿用冻结的 50 µm 空间半径及其直径作为空间分块尺度，用同一空间块内的联合波动估计标准误。
 
+`16d_patient_count_intervals.py` 按原始基因计数和组内总 RNA 分子数计算单患者的条件计数区间，以 [R 的精确 Poisson 检验](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/poisson.test.html) 的双样本条件二项式方法为依据。此处的区间只反映给定计数深度下的测量波动，患者间变异见配对分析。
+
 ## 距离和外部对照
 
 `17_plot_phase3.R` 对同时覆盖三个距离带的同一批细胞绘图，按权重方式分面。`18a_extract_published_programs.py`、`18_external_program_review.py` 核对 Greenwald 2024、Ravi 2022 的作者基因程序，以及其他文献的具名标记，并记录与冻结打分基因的重叠。`19_spatial_null_support.py` 计算保持局部空间结构的置换支持度。
