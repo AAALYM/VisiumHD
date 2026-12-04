@@ -11,6 +11,7 @@ p.add_argument("--domain");p.add_argument("--state");a=p.parse_args()
 key=["sample_id","cell_id"]
 d=pd.read_parquet(a.spatial);f=pd.read_parquet(a.features)
 controls=["total_contact","noncontact_total","cell_area","umi","n_strict","noncontact_n"]
+d=d.rename(columns={"noncontact_n":"noncontact_sender_n"})
 d=d.merge(f[key+controls],on=key,validate="one_to_one")
 if a.domain:d=d[d.domain.eq(a.domain)]
 if a.state:d=d[d.state_fine.eq(a.state)]

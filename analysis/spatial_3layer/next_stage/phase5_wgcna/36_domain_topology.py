@@ -1,4 +1,4 @@
-"""Exploratory matched per-patient domain module connectivity comparison, not a pooled test."""
+"""Exploratory matched per-patient domain module connectivity comparison using signed Pearson adjacency; not a pooled test."""
 import argparse
 from pathlib import Path
 import numpy as np
