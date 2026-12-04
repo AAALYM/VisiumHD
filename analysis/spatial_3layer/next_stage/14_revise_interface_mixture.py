@@ -131,6 +131,8 @@ def run(a):
     rank=pd.factorize(genes.gene.where(bits))[0]
     marker=bits&(rank%2==0)
     held=bits&~marker
+    if a.alternate_markers:
+        marker,held=held,marker
     core=meta.loc[meta.interface_type.eq("Internal")&meta.raw_matrix_umi.gt(0)]
     refs={}; qc=[]
     keys=["section_id","layer1_domain","anchor_state","anchor_lineage"]
@@ -178,9 +180,10 @@ def run(a):
             if not np.isclose(corrected.sum(),0,atol=1e-6):
                 raise ValueError("Corrected composition difference does not close")
             keep=~bits & ((obs[MYE]+obs[MAL])>0)
-            effects.append(pd.DataFrame(dict(section_id=sec,domain=dom,state=state,band=band,
-                weighting=scheme,gene_id=genes.gene_id[keep],gene=genes.gene[keep],
-                observed_CPM=observed[keep],old_formula_CPM=old[keep],residual_CPM=corrected[keep])))
+            if not a.qc_only:
+                effects.append(pd.DataFrame(dict(section_id=sec,domain=dom,state=state,band=band,
+                    weighting=scheme,gene_id=genes.gene_id[keep],gene=genes.gene[keep],
+                    observed_CPM=observed[keep],old_formula_CPM=old[keep],residual_CPM=corrected[keep])))
             delta.append((*key,scheme,a1-a0,float(old.sum()),float(corrected.sum()),
                 np.corrcoef(old[keep],corrected[keep])[0,1]))
     q=pd.DataFrame(rows,columns=["section_id","domain","state","band","weighting","face","alpha","alpha_lo",
@@ -205,4 +208,6 @@ if __name__=="__main__":
         p.add_argument("--"+name,type=Path,required=True)
     p.add_argument("--common-bands",action="store_true")
     p.add_argument("--match",choices=["original","area","depth"],default="original")
+    p.add_argument("--alternate-markers",action="store_true",help="Fit on the held-out marker half.")
+    p.add_argument("--qc-only",action="store_true",help="Report calibration without duplicating gene-level output.")
     run(p.parse_args())

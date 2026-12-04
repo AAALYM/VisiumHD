@@ -25,6 +25,14 @@ for (section in unique(data$section_id)) for (kind in c("total", "composition"))
     if (!nrow(x)) next
     fields <- fields[vapply(x[fields], function(v) length(unique(v)) > 1L, logical(1))]
     if (!all(exposure %in% fields) || nrow(x) <= length(fields)) next
+    overlap <- vapply(controls, function(field) {
+      a <- x[x$contact_group == "Mal_only", field, drop = TRUE]
+      b <- x[x$contact_group == "Mye_high", field, drop = TRUE]
+      if (!length(a) || !length(b)) return(NA_real_)
+      width <- diff(range(c(a, b)))
+      if (width == 0) return(1)
+      max(0, min(max(a), max(b)) - max(min(a), min(b))) / width
+    }, numeric(1))
     numeric_fields <- fields[vapply(x[fields], is.numeric, logical(1))]
     x[numeric_fields] <- lapply(x[numeric_fields], function(v) as.numeric(scale(v)))
     model <- lm(reformulate(fields, response), x)
@@ -40,7 +48,10 @@ for (section in unique(data$section_id)) for (kind in c("total", "composition"))
         blocks = nlevels(block), condition_number = kappa(matrix, exact = TRUE),
         rank = model$rank, terms = ncol(matrix), residual_nearest_rho = rho,
         low_exposure = min(original$mye_neighbor_fraction, na.rm = TRUE),
-        high_exposure = max(original$mye_neighbor_fraction, na.rm = TRUE))
+        high_exposure = max(original$mye_neighbor_fraction, na.rm = TRUE),
+        n_malignant_only = sum(x$contact_group == "Mal_only"),
+        n_myeloid_high = sum(x$contact_group == "Mye_high"),
+        as.list(setNames(overlap, paste0("overlap_", names(overlap)))))
       if (nlevels(block) <= 1L) next
       v <- tryCatch(vcovCL(model, cluster = block, type = "HC1"), error = function(e) NULL)
       if (is.null(v)) next
