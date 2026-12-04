@@ -1,0 +1,2 @@
+lineage,pyucell_version,max_rank,ties_method,missing_genes,chunk_size,n_jobs,device
+Malignant,0.8.0,1500,average,skip,500,-1,cpu

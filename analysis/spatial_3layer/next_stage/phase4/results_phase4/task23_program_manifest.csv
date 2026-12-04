@@ -1,0 +1,36 @@
+program,source,lineage,genes,selection
+Greenwald2024::AC (malig.),Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,42,author Table S2
+Greenwald2024::Chromatin.reg (malig.),Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,47,author Table S2
+Greenwald2024::MES (malig.),Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,50,author Table S2
+Greenwald2024::MES.Ast (malig.),Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,50,author Table S2
+Greenwald2024::MES.Hyp (malig.),Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,49,author Table S2
+Greenwald2024::NPC (malig.),Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,49,author Table S2
+Greenwald2024::OPC (malig.),Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,48,author Table S2
+Greenwald2024::Prolif.Metab (malig.),Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,49,author Table S2
+Greenwald2024::InflammatoryMac,Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Myeloid,50,author Table S2
+Greenwald2024::Mac,Greenwald et al. Cell 2024 DOI:10.1016/j.cell.2024.03.029; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Myeloid,50,author Table S2
+Ravi2022::Radial.Glia,Ravi et al. Cancer Cell 2022 DOI:10.1016/j.ccell.2022.05.009; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,61,author Table S2
+Ravi2022::Reactive.Hypoxia,Ravi et al. Cancer Cell 2022 DOI:10.1016/j.ccell.2022.05.009; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,76,author Table S2
+Ravi2022::Reactive.Immune,Ravi et al. Cancer Cell 2022 DOI:10.1016/j.ccell.2022.05.009; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,21,author Table S2
+Ravi2022::Regional.NPC,Ravi et al. Cancer Cell 2022 DOI:10.1016/j.ccell.2022.05.009; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,44,author Table S2
+Ravi2022::Regional.OPC,Ravi et al. Cancer Cell 2022 DOI:10.1016/j.ccell.2022.05.009; source table checked in at af2f8af239d8a578d9797ab9acd33a85aa2b67f5,Malignant,24,author Table S2
+Miller2025::Microglia,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::Complement_Immunosuppressive,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::Neutrophil,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::Scavenger_Immunosuppressive,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::G2_M,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::IFN_Response,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::IL1B_CD83_TNF_Inflammatory,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::cDC,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::G1_S,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::Hypoxia,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::Inflammatory_microglia,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::HS_UPR,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::Macrophage,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+Miller2025::Monocyte,Miller et al. Nature 2025; BernsteinLab/Calculate_Myeloid_cNMF_Usage@75d8fef333d10c970718a5dc33cecb943520efd7:Myeloid_NMF_Average_Gene_Spectra.txt,Myeloid,30,top 30 positive author weights
+deJong2026_Fig3a::AC progenitor-like 1,de Jong et al. Nature 2026 DOI:10.1038/s41586-026-11234-8; BayraktarLab/GBM_space_paper@75049439e7ee24ab4c10e5a807a3cadb5bddade0:Fig3a1.csv,Malignant,35,"top 35 centered plotted means, not full author signature"
+deJong2026_Fig3a::AC progenitor-like 2,de Jong et al. Nature 2026 DOI:10.1038/s41586-026-11234-8; BayraktarLab/GBM_space_paper@75049439e7ee24ab4c10e5a807a3cadb5bddade0:Fig3a1.csv,Malignant,35,"top 35 centered plotted means, not full author signature"
+deJong2026_Fig3a::AC-gliosis-like 1,de Jong et al. Nature 2026 DOI:10.1038/s41586-026-11234-8; BayraktarLab/GBM_space_paper@75049439e7ee24ab4c10e5a807a3cadb5bddade0:Fig3a1.csv,Malignant,35,"top 35 centered plotted means, not full author signature"
+deJong2026_Fig3a::Gliosis-like,de Jong et al. Nature 2026 DOI:10.1038/s41586-026-11234-8; BayraktarLab/GBM_space_paper@75049439e7ee24ab4c10e5a807a3cadb5bddade0:Fig3a1.csv,Malignant,35,"top 35 centered plotted means, not full author signature"
+deJong2026_Fig3a::Hypoxic 1,de Jong et al. Nature 2026 DOI:10.1038/s41586-026-11234-8; BayraktarLab/GBM_space_paper@75049439e7ee24ab4c10e5a807a3cadb5bddade0:Fig3a1.csv,Malignant,35,"top 35 centered plotted means, not full author signature"
+deJong2026_Fig3a::OPC-NPC-like 1,de Jong et al. Nature 2026 DOI:10.1038/s41586-026-11234-8; BayraktarLab/GBM_space_paper@75049439e7ee24ab4c10e5a807a3cadb5bddade0:Fig3a1.csv,Malignant,35,"top 35 centered plotted means, not full author signature"

@@ -13,6 +13,7 @@ import statsmodels.api as sm
 KEY=["sample_id","cell_id"]
 STATES=["LA_TAM","Proinflammatory","Proliferation","Hypoxia","IFN","PVM","Monocyte","Homeostatic_microglia"]
 def run(a):
+    # ---- Join one held-out fold of expression scores to the frozen features ----
     f=pd.read_parquet(a.features); s=pd.read_parquet(a.scores)
     outcomes=[k for k in s if "__" in k or k.startswith("MP_")]
     if a.response: outcomes=[a.response]
@@ -23,10 +24,13 @@ def run(a):
     if any(k.startswith("MP_") for k in outcomes) and not a.holdout:
         raise ValueError("MP model requires a single outer training fold with --holdout; do not concatenate fold-specific scores")
     f["log_umi"]=np.log1p(f.umi);f["log_area"]=np.log1p(f.cell_area)
+    # Adjust for the selected on-disk distance to the nearest Hypoxia anchor.
+    f["log_hypoxia_distance"]=np.log1p(f.nearest_hypoxia_um)
     tech=["log_umi","log_area","noncontact_n","n_strict"]
-    regional=["noncontact_total"]+["noncontact_"+x for x in STATES[:-1]] # leave one reference + Other
+    regional=["log_hypoxia_distance","noncontact_total"]+["noncontact_"+x for x in STATES[:-1]] # leave one reference + Other
     composition=["share_"+x for x in STATES] # Other omitted
     records=[]; effects=[]; diagnostics=[]
+    # ---- Compare M0-M4 on identical cells with patient-balanced training ----
     for outcome in outcomes:
       for cohort in ["total","composition"]:
        for state_adjust in [True,False]:
@@ -84,6 +88,7 @@ def run(a):
                     if k in X:
                         i=X.columns.get_loc(k);lo,hi=res.conf_int()[i]
                         effects.append((outcome,cohort,state_adjust,sec,width,k,res.params[i],res.bse[i],lo,hi))
+    # ---- Save held-out prediction, within-patient effects, and diagnostics ----
     a.out.mkdir(parents=True,exist_ok=False)
     pd.DataFrame(records,columns=["outcome","cohort","state_adjust","heldout","model","n_train","n_test","r2","delta_r2"]).to_csv(a.out/"heldout_prediction.csv",index=False)
     pd.DataFrame(effects,columns=["outcome","cohort","state_adjust","section_id","width","exposure","beta","se","lo","hi"]).to_csv(a.out/"patient_effects.csv",index=False)

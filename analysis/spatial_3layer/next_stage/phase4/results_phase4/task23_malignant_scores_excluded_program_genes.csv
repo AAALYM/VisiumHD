@@ -1,0 +1,172 @@
+lineage,program,mode,gene,reason
+Malignant,Greenwald2024::AC (malig.),heldout,AQP1,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,AQP4,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,ATP1A2,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,BCAN,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,CSPG5,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,CST3,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,GFAP,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,GJA1,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,ITM2C,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,MBP,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,PLP1,frozen_marker_or_reference
+Malignant,Greenwald2024::AC (malig.),heldout,SLC1A2,frozen_marker_or_reference
+Malignant,Greenwald2024::Chromatin.reg (malig.),heldout,VCAN,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,AQP1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,C3,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,CD44,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,CHI3L1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,CLU,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,EMP1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,F3,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,GAP43,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,GJA1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,TNC,frozen_marker_or_reference
+Malignant,Greenwald2024::MES (malig.),heldout,VIM,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,CHI3L1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,EMP1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,F3,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,GADD45A,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,GAP43,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,IGFBP2,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,IGFBP3,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,JAG1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,SLC6A11,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Ast (malig.),heldout,TNFRSF12A,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),full,BNIP3,known_probe_blind_spot
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,ADM,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,AKAP12,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,BNIP3,known_probe_blind_spot
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,CA9,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,ENO2,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,HILPDA,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,IGFBP2,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,IGFBP3,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,IGFBP5,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,NDRG1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,PGK1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,SLC2A1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,SPP1,frozen_marker_or_reference
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,VEGFA,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,BCAN,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,CNP,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,CSPG5,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,DLL3,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,FXYD6,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,MAG,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,MBP,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,OLIG1,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,OLIG2,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,PLP1,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,PTPRZ1,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,TNR,frozen_marker_or_reference
+Malignant,Greenwald2024::OPC (malig.),heldout,VCAN,frozen_marker_or_reference
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,F3,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,ANXA2,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,CD63,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,CXCL10,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,EGFR,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,GAP43,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,ISG15,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,PTPRZ1,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,S100A8,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,SPP1,frozen_marker_or_reference
+Malignant,Ravi2022::Radial.Glia,heldout,TFRC,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,full,BNIP3,known_probe_blind_spot
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,ADAMTS9,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,ADM,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,AKAP12,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,BNIP3,known_probe_blind_spot
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,CEBPD,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,ENO2,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,HILPDA,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,IGFBP2,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,IGFBP5,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,NDRG1,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,PGK1,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,SLC2A1,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,VEGFA,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,VIM,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Immune,full,HLA-DPA1,known_probe_blind_spot
+Malignant,Ravi2022::Reactive.Immune,full,HLA-DRA,known_probe_blind_spot
+Malignant,Ravi2022::Reactive.Immune,full,HLA-DRB1,known_probe_blind_spot
+Malignant,Ravi2022::Reactive.Immune,heldout,C3,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Immune,heldout,CCL3,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Immune,heldout,CCL4,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Immune,heldout,CCL4L2,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Immune,heldout,CD74,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Immune,heldout,FTL,frozen_marker_or_reference
+Malignant,Ravi2022::Reactive.Immune,heldout,HLA-DPA1,known_probe_blind_spot
+Malignant,Ravi2022::Reactive.Immune,heldout,HLA-DRA,known_probe_blind_spot
+Malignant,Ravi2022::Reactive.Immune,heldout,HLA-DRB1,known_probe_blind_spot
+Malignant,Ravi2022::Regional.OPC,heldout,CNP,frozen_marker_or_reference
+Malignant,Ravi2022::Regional.OPC,heldout,FXYD6,frozen_marker_or_reference
+Malignant,Ravi2022::Regional.OPC,heldout,MBP,frozen_marker_or_reference
+Malignant,Ravi2022::Regional.OPC,heldout,OLIG1,frozen_marker_or_reference
+Malignant,Ravi2022::Regional.OPC,heldout,PLP1,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,AKAP12,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,ALDH1L1,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,ANXA2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,AQP4,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,EGFR,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,GAP43,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,GFAP,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,HILPDA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,SLC1A2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,VEGFA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 1,heldout,VIM,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,AKAP12,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,ALDH1L1,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,ANXA2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,AQP4,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,EGFR,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,GAP43,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,GFAP,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,HILPDA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,SLC1A2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,VEGFA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC progenitor-like 2,heldout,VIM,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,AKAP12,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,ALDH1L1,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,ANXA2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,AQP4,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,EGFR,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,GAP43,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,GFAP,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,HILPDA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,SLC1A2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,VEGFA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::AC-gliosis-like 1,heldout,VIM,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,AKAP12,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,ALDH1L1,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,ANXA2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,AQP4,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,EGFR,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,GAP43,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,GFAP,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,HILPDA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,SLC1A2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,VEGFA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Gliosis-like,heldout,VIM,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,AKAP12,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,ALDH1L1,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,ANXA2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,AQP4,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,EGFR,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,GAP43,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,GFAP,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,HILPDA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,SLC1A2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,VEGFA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::Hypoxic 1,heldout,VIM,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,AKAP12,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,ALDH1L1,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,ANXA2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,AQP4,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,EGFR,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,GAP43,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,GFAP,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,HILPDA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,SLC1A2,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,VEGFA,frozen_marker_or_reference
+Malignant,deJong2026_Fig3a::OPC-NPC-like 1,heldout,VIM,frozen_marker_or_reference

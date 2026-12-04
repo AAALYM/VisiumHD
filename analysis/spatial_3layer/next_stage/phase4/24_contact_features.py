@@ -8,6 +8,7 @@ from scipy.spatial import cKDTree
 KEY=["sample_id","cell_id"]
 STATES=["LA_TAM","Proinflammatory","Proliferation","Hypoxia","IFN","PVM","Monocyte","Homeostatic_microglia","Other"]
 def run(a):
+    # ---- Load frozen metadata, anchors, and exact directed contact geometry ----
     m=pd.read_parquet(a.baseline/"cell_metadata.parquet")
     anchors=pd.read_parquet(a.baseline/"malignant_anchors.parquet")
     if m.duplicated(KEY).any() or anchors.duplicated(KEY).any(): raise ValueError("duplicate keys")
@@ -31,6 +32,19 @@ def run(a):
         t["length_"+st]=q.shared_border_um.sum()
     t=t.fillna(0).reset_index()
     f=anchors.merge(t,on=KEY,how="left",validate="one_to_one")
+    # ---- Add the selected nearest-Hypoxia spatial distance covariate ----
+    # Use the selected on-disk definition: Euclidean distance to the nearest
+    # malignant Hypoxia_Stress anchor within the same section; retain NA if none exist.
+    hypoxia_distance=[]
+    for sec,z in f.groupby("section_id",observed=True,sort=False):
+        hyp=z[z.state_fine.eq("Hypoxia_Stress")][["x_um","y_um"]].to_numpy(float)
+        query=z[["x_um","y_um"]].to_numpy(float)
+        if len(hyp):
+            distance=cKDTree(hyp).query(query,k=1)[0]
+        else:
+            distance=np.full(len(z),np.nan)
+        hypoxia_distance.append(z[KEY].assign(nearest_hypoxia_um=distance))
+    f=f.merge(pd.concat(hypoxia_distance,ignore_index=True),on=KEY,validate="one_to_one")
     ncols=["n_strict","n_mye","shared_um"]+["count_"+s for s in STATES]+["length_"+s for s in STATES]
     f[ncols]=f[ncols].fillna(0)
     if not np.array_equal(f.n_strict.to_numpy(),f.n_neighbors.to_numpy()) or not np.array_equal(f.n_mye.to_numpy(),f.n_Myeloid.to_numpy()): raise ValueError("frozen contact counts mismatch")
@@ -41,6 +55,7 @@ def run(a):
         f["all_neighbor_"+st]=f["count_"+st]/f.n_strict.replace(0,np.nan)
         f["shared_fraction_"+st]=f["length_"+st]/f.shared_um.replace(0,np.nan)
         f["perimeter_fraction_"+st]=f["length_"+st]/f.perimeter_um.replace(0,np.nan)
+    # ---- Count same-section noncontact neighbors within the selected radius ----
     strict={}
     for s,u,v in e[KEY+["neighbor"]].itertuples(index=False,name=None): strict.setdefault((s,u),set()).add((s,v))
     rows=[]
@@ -59,6 +74,7 @@ def run(a):
     f=f.merge(n,on=KEY,validate="one_to_one")
     for st in STATES: f["noncontact_"+st]=f["noncontact_count_"+st]/f.noncontact_n.replace(0,np.nan)
     f["noncontact_total"]=f.noncontact_mye_n/f.noncontact_n.replace(0,np.nan)
+    # ---- Join depth, tissue area, and write coverage summaries ----
     obj=ad.read_h5ad(a.matrix,backed="r")
     obs=obj.obs[KEY+["umi","n_bins"]].reset_index(drop=True);obj.file.close()
     f=f.merge(obs,on=KEY,validate="one_to_one")

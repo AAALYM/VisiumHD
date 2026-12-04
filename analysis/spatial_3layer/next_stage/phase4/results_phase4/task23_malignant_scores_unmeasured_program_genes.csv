@@ -1,0 +1,78 @@
+lineage,program,mode,gene,reason
+Malignant,Greenwald2024::AC (malig.),full,C1orf61,absent_from_gene_axis
+Malignant,Greenwald2024::AC (malig.),full,LINC00844,all_zero_in_matrix
+Malignant,Greenwald2024::AC (malig.),heldout,C1orf61,absent_from_gene_axis
+Malignant,Greenwald2024::AC (malig.),heldout,LINC00844,all_zero_in_matrix
+Malignant,Greenwald2024::Chromatin.reg (malig.),full,GOLGA4,all_zero_in_matrix
+Malignant,Greenwald2024::Chromatin.reg (malig.),full,HIST1H4C,absent_from_gene_axis
+Malignant,Greenwald2024::Chromatin.reg (malig.),full,MTRNR2L12,absent_from_gene_axis
+Malignant,Greenwald2024::Chromatin.reg (malig.),full,MTRNR2L8,absent_from_gene_axis
+Malignant,Greenwald2024::Chromatin.reg (malig.),full,NEAT1,all_zero_in_matrix
+Malignant,Greenwald2024::Chromatin.reg (malig.),heldout,GOLGA4,all_zero_in_matrix
+Malignant,Greenwald2024::Chromatin.reg (malig.),heldout,HIST1H4C,absent_from_gene_axis
+Malignant,Greenwald2024::Chromatin.reg (malig.),heldout,MTRNR2L12,absent_from_gene_axis
+Malignant,Greenwald2024::Chromatin.reg (malig.),heldout,MTRNR2L8,absent_from_gene_axis
+Malignant,Greenwald2024::Chromatin.reg (malig.),heldout,NEAT1,all_zero_in_matrix
+Malignant,Greenwald2024::MES (malig.),full,AL049839.2,absent_from_gene_axis
+Malignant,Greenwald2024::MES (malig.),heldout,AL049839.2,absent_from_gene_axis
+Malignant,Greenwald2024::MES.Hyp (malig.),full,GAPDH,all_zero_in_matrix
+Malignant,Greenwald2024::MES.Hyp (malig.),full,LDHA,all_zero_in_matrix
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,GAPDH,all_zero_in_matrix
+Malignant,Greenwald2024::MES.Hyp (malig.),heldout,LDHA,all_zero_in_matrix
+Malignant,Greenwald2024::NPC (malig.),full,MARCH4,absent_from_gene_axis
+Malignant,Greenwald2024::NPC (malig.),full,SEPT3,absent_from_gene_axis
+Malignant,Greenwald2024::NPC (malig.),heldout,MARCH4,absent_from_gene_axis
+Malignant,Greenwald2024::NPC (malig.),heldout,SEPT3,absent_from_gene_axis
+Malignant,Greenwald2024::OPC (malig.),full,AC008080.4,absent_from_gene_axis
+Malignant,Greenwald2024::OPC (malig.),full,AC009041.2,absent_from_gene_axis
+Malignant,Greenwald2024::OPC (malig.),full,BCAS1,all_zero_in_matrix
+Malignant,Greenwald2024::OPC (malig.),full,MAG,all_zero_in_matrix
+Malignant,Greenwald2024::OPC (malig.),full,SCRG1,all_zero_in_matrix
+Malignant,Greenwald2024::OPC (malig.),heldout,AC008080.4,absent_from_gene_axis
+Malignant,Greenwald2024::OPC (malig.),heldout,AC009041.2,absent_from_gene_axis
+Malignant,Greenwald2024::OPC (malig.),heldout,BCAS1,all_zero_in_matrix
+Malignant,Greenwald2024::OPC (malig.),heldout,SCRG1,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),full,AC009133.1,absent_from_gene_axis
+Malignant,Greenwald2024::Prolif.Metab (malig.),full,AC011603.2,absent_from_gene_axis
+Malignant,Greenwald2024::Prolif.Metab (malig.),full,AC018557.1,absent_from_gene_axis
+Malignant,Greenwald2024::Prolif.Metab (malig.),full,AC092069.1,absent_from_gene_axis
+Malignant,Greenwald2024::Prolif.Metab (malig.),full,CTBP1,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),full,EIF5A,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),full,FGD5-AS1,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),full,HNRNPH1,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),full,RPL23,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,AC009133.1,absent_from_gene_axis
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,AC011603.2,absent_from_gene_axis
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,AC018557.1,absent_from_gene_axis
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,AC092069.1,absent_from_gene_axis
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,CTBP1,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,EIF5A,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,FGD5-AS1,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,HNRNPH1,all_zero_in_matrix
+Malignant,Greenwald2024::Prolif.Metab (malig.),heldout,RPL23,all_zero_in_matrix
+Malignant,Ravi2022::Radial.Glia,full,H3F3B,absent_from_gene_axis
+Malignant,Ravi2022::Radial.Glia,full,HLA-B,all_zero_in_matrix
+Malignant,Ravi2022::Radial.Glia,full,HLA-C,all_zero_in_matrix
+Malignant,Ravi2022::Radial.Glia,full,HLA-E,all_zero_in_matrix
+Malignant,Ravi2022::Radial.Glia,full,MEG3,all_zero_in_matrix
+Malignant,Ravi2022::Radial.Glia,full,RARRES3,absent_from_gene_axis
+Malignant,Ravi2022::Radial.Glia,heldout,H3F3B,absent_from_gene_axis
+Malignant,Ravi2022::Radial.Glia,heldout,HLA-B,all_zero_in_matrix
+Malignant,Ravi2022::Radial.Glia,heldout,HLA-C,all_zero_in_matrix
+Malignant,Ravi2022::Radial.Glia,heldout,HLA-E,all_zero_in_matrix
+Malignant,Ravi2022::Radial.Glia,heldout,MEG3,all_zero_in_matrix
+Malignant,Ravi2022::Radial.Glia,heldout,RARRES3,absent_from_gene_axis
+Malignant,Ravi2022::Reactive.Hypoxia,full,ATP5MD,absent_from_gene_axis
+Malignant,Ravi2022::Reactive.Hypoxia,full,GAPDH,all_zero_in_matrix
+Malignant,Ravi2022::Reactive.Hypoxia,full,LDHA,all_zero_in_matrix
+Malignant,Ravi2022::Reactive.Hypoxia,full,TPI1,all_zero_in_matrix
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,ATP5MD,absent_from_gene_axis
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,GAPDH,all_zero_in_matrix
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,LDHA,all_zero_in_matrix
+Malignant,Ravi2022::Reactive.Hypoxia,heldout,TPI1,all_zero_in_matrix
+Malignant,Ravi2022::Reactive.Immune,full,MARCH6,absent_from_gene_axis
+Malignant,Ravi2022::Reactive.Immune,heldout,MARCH6,absent_from_gene_axis
+Malignant,Ravi2022::Regional.OPC,full,HLA-A,all_zero_in_matrix
+Malignant,Ravi2022::Regional.OPC,full,SNHG12,all_zero_in_matrix
+Malignant,Ravi2022::Regional.OPC,heldout,HLA-A,all_zero_in_matrix
+Malignant,Ravi2022::Regional.OPC,heldout,SNHG12,all_zero_in_matrix

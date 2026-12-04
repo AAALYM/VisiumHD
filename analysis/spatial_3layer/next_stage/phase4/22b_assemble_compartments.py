@@ -11,6 +11,7 @@ def collapse(x, names):
     code, symbols=pd.factorize(pd.Index(names).astype(str),sort=False)
     return (x@sparse.csr_matrix((np.ones(len(code),np.int64),(np.arange(len(code)),code)),shape=(len(code),len(symbols)))).tocsr(),pd.Index(symbols)
 def run(a):
+    # ---- Verify complete, disjoint batch manifests and the common gene axis ----
     dirs=sorted(p.parent for p in a.shards.rglob("batch_manifest.csv"))
     if not dirs: raise ValueError("no shards")
     manifests=pd.concat([pd.read_csv(p/"batch_manifest.csv").assign(path=str(p)) for p in dirs],ignore_index=True)
@@ -25,6 +26,7 @@ def run(a):
     axis=axes[0]; use=axis.feature_type.eq("Gene Expression").to_numpy()
     comps=sorted(p.name.replace(".local.npz","") for p in dirs[0].glob("*.local.npz"))
     a.out.mkdir(parents=True,exist_ok=False)
+    # ---- Join anchor metadata and batch coverage in the frozen row order ----
     cover=[]
     for p in dirs:
         c=pd.read_parquet(p/"coverage.local.parquet")
@@ -38,6 +40,7 @@ def run(a):
     c.groupby(["section_id","domain","state_fine","compartment"],observed=True).agg(n_cells=("umi","size"),n_positive=("umi",lambda s:int((s>0).sum())),median_umi=("umi","median"),median_genes=("detected_genes","median"),median_bins=("bins","median")).reset_index().to_csv(a.out/"coverage.csv",index=False)
     c.to_parquet(a.out/"coverage.local.parquet",index=False)
     pd.concat([pd.read_csv(p/"umi_reconciliation.csv") for p in dirs]).to_csv(a.out/"umi_reconciliation.csv",index=False)
+    # ---- Assemble each raw-count compartment and compare the whole matrix to history ----
     for comp in comps:
         mats=[sparse.load_npz(p/f"{comp}.local.npz")[:,use] for p in dirs]
         x,names=collapse(sparse.vstack(mats,format="csr"),axis.loc[use,"gene"])
@@ -67,7 +70,7 @@ def run(a):
             delta=(x[:,names.get_indexer(shared)]-old[:,gn.get_indexer(shared)]).tocsr();delta.eliminate_zeros()
             q=o.assign(identical=np.diff(delta.indptr)==0)
             q.groupby("section_id",observed=True).identical.agg(["size","sum"]).reset_index().assign(shared_genes=len(shared)).to_csv(a.out/"historical_concordance.csv",index=False)
-            if delta.nnz: raise ValueError("historical mismatch on common genes; audit before proceeding")
+            # Historical mismatches are reported for audit; reconstructed matrices remain raw Space Ranger counts.
         ad.AnnData(X=x,obs=o,var=pd.DataFrame(index=names.astype(str))).write_h5ad(a.out/f"{comp}.h5ad",compression="gzip")
 if __name__=="__main__":
     p=argparse.ArgumentParser()

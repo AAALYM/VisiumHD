@@ -26,6 +26,7 @@ def propagate(mask, owner, allowed):
 
 
 def run(a):
+    # ---- Select one immutable sample-lineage batch from the frozen cell roster ----
     cells = pd.read_parquet(a.baseline / "cell_metadata.parquet")
     cells = cells[cells.sample_id.eq(a.sample)].copy()
     anchors = cells.loc[cells.final_lineage.eq(a.lineage)].sort_values("cell_id").reset_index(drop=True)
@@ -38,6 +39,7 @@ def run(a):
     grid = pd.read_parquet(a.grid, columns=["array_row","array_col","cell_id","in_nucleus","total_umi"])
     a.out.mkdir(parents=True, exist_ok=False)
     pd.DataFrame([dict(sample_id=a.sample,lineage=a.lineage,batch_index=a.batch_index,batch_size=a.batch_size,total=n_total,start=start,stop=start+len(anchors))]).to_csv(a.out/"batch_manifest.csv",index=False)
+    # ---- Read native-grid dimensions and the matching raw Space Ranger matrix ----
     with tarfile.open(a.archive) as tar:
         f = next(e for e in tar if e.name.startswith(a.sample+"/2.Basic_analysis/") and e.name.endswith("/feature_slice.h5"))
         with tar.extractfile(f) as source, h5py.File(source) as h:
@@ -61,6 +63,7 @@ def run(a):
         raise ValueError("Positive historical bins have no raw barcode")
     genes.to_csv(a.out/"genes.csv",index=False)
     anchors.to_parquet(a.out/"anchors.local.parquet",index=False)
+    # ---- Label strict edges, compartment masks, and equal-bin controls ----
     r,c = b.row.to_numpy(),b.col.to_numpy()
     allowed = np.zeros(shape,bool)
     allowed[r,c] = True
@@ -90,6 +93,7 @@ def run(a):
     order=np.lexsort((rng.random(nr),index))
     rank=np.empty(nr,int)
     rank[order]=pd.Series(index[order]).groupby(index[order]).cumcount()
+    # ---- Aggregate raw counts and enforce whole-versus-removed conservation ----
     coverage=[]
     def aggregate(keep):
         k=np.flatnonzero(keep)
@@ -117,6 +121,7 @@ def run(a):
             if name in ("any","mye"):
                 n=np.bincount(index[drop],minlength=len(anchors))
                 save(f"random_{name}_{width}",rank>=n[index])
+    # ---- Save batch-level coverage and raw-versus-historical UMI reconciliation ----
     pd.concat(coverage).to_parquet(a.out/"coverage.local.parquet",index=False)
     gap=per_bin-b.total_umi.to_numpy(np.int64)
     pd.DataFrame([dict(sample_id=a.sample,anchors=len(anchors),bins=nr,raw_umi=int(per_bin.sum()),

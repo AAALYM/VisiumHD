@@ -1,0 +1,4 @@
+"condition","n_fold_projection_rows","n_finite_projection_rows","fraction_finite","median_abs_usage_sum_error"
+"2um_primary","929628","928685","0.998985615751677","0.0"
+"2um_seed2","929628","928578","0.9988705159483148","0.0"
+"4um_common_keys","494454","493891","0.9988613703195849","0.0"

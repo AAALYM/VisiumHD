@@ -1,0 +1,305 @@
+outcome,cohort,state_adjust,width,status,n_sections,median_n,median_blocks,median_condition,median_residual_rho
+Greenwald2024::AC (malig.)__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.17848106176951894
+Greenwald2024::AC (malig.)__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.17848106176951894
+Greenwald2024::AC (malig.)__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.1746316971906854
+Greenwald2024::AC (malig.)__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.1746316971906854
+Greenwald2024::AC (malig.)__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.19939135500223104
+Greenwald2024::AC (malig.)__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.19939135500223104
+Greenwald2024::AC (malig.)__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.18101619022951435
+Greenwald2024::AC (malig.)__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.18101619022951435
+Greenwald2024::AC (malig.)__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.12359233285747875
+Greenwald2024::AC (malig.)__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.12359233285747875
+Greenwald2024::AC (malig.)__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.1106904117097327
+Greenwald2024::AC (malig.)__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.1106904117097327
+Greenwald2024::AC (malig.)__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.1409103303469482
+Greenwald2024::AC (malig.)__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.1409103303469482
+Greenwald2024::AC (malig.)__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.1305270873558311
+Greenwald2024::AC (malig.)__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.1305270873558311
+Greenwald2024::Chromatin.reg (malig.)__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.031069997188669398
+Greenwald2024::Chromatin.reg (malig.)__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.031069997188669398
+Greenwald2024::Chromatin.reg (malig.)__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0301440405337083
+Greenwald2024::Chromatin.reg (malig.)__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0301440405337083
+Greenwald2024::Chromatin.reg (malig.)__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0368298020670018
+Greenwald2024::Chromatin.reg (malig.)__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0368298020670018
+Greenwald2024::Chromatin.reg (malig.)__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0354730994362967
+Greenwald2024::Chromatin.reg (malig.)__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0354730994362967
+Greenwald2024::Chromatin.reg (malig.)__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.0325488018301255
+Greenwald2024::Chromatin.reg (malig.)__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.0325488018301255
+Greenwald2024::Chromatin.reg (malig.)__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.028932394764664852
+Greenwald2024::Chromatin.reg (malig.)__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.028932394764664852
+Greenwald2024::Chromatin.reg (malig.)__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.03805296550958555
+Greenwald2024::Chromatin.reg (malig.)__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.03805296550958555
+Greenwald2024::Chromatin.reg (malig.)__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0365063948295987
+Greenwald2024::Chromatin.reg (malig.)__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0365063948295987
+Greenwald2024::MES (malig.)__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.20429976634181118
+Greenwald2024::MES (malig.)__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.20429976634181118
+Greenwald2024::MES (malig.)__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.1646551954542336
+Greenwald2024::MES (malig.)__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.1646551954542336
+Greenwald2024::MES (malig.)__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.2588938366375174
+Greenwald2024::MES (malig.)__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.2588938366375174
+Greenwald2024::MES (malig.)__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.2017889001554019
+Greenwald2024::MES (malig.)__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.2017889001554019
+Greenwald2024::MES (malig.)__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.12519488382086114
+Greenwald2024::MES (malig.)__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.12519488382086114
+Greenwald2024::MES (malig.)__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.09732310341022016
+Greenwald2024::MES (malig.)__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.09732310341022016
+Greenwald2024::MES (malig.)__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.18007693469051905
+Greenwald2024::MES (malig.)__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.18007693469051905
+Greenwald2024::MES (malig.)__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.1371395931690165
+Greenwald2024::MES (malig.)__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.1371395931690165
+Greenwald2024::MES.Ast (malig.)__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.1427553647464384
+Greenwald2024::MES.Ast (malig.)__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.1427553647464384
+Greenwald2024::MES.Ast (malig.)__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.123233641316545
+Greenwald2024::MES.Ast (malig.)__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.123233641316545
+Greenwald2024::MES.Ast (malig.)__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.1463799955671958
+Greenwald2024::MES.Ast (malig.)__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.1463799955671958
+Greenwald2024::MES.Ast (malig.)__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.11204487073895264
+Greenwald2024::MES.Ast (malig.)__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.11204487073895264
+Greenwald2024::MES.Ast (malig.)__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.07205939346363045
+Greenwald2024::MES.Ast (malig.)__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.07205939346363045
+Greenwald2024::MES.Ast (malig.)__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.06064530346273745
+Greenwald2024::MES.Ast (malig.)__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.06064530346273745
+Greenwald2024::MES.Ast (malig.)__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.09115972299577871
+Greenwald2024::MES.Ast (malig.)__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.09115972299577871
+Greenwald2024::MES.Ast (malig.)__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0718548775888125
+Greenwald2024::MES.Ast (malig.)__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0718548775888125
+Greenwald2024::MES.Hyp (malig.)__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.0860353518407342
+Greenwald2024::MES.Hyp (malig.)__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.0860353518407342
+Greenwald2024::MES.Hyp (malig.)__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0779206300885937
+Greenwald2024::MES.Hyp (malig.)__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0779206300885937
+Greenwald2024::MES.Hyp (malig.)__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.10896264112370135
+Greenwald2024::MES.Hyp (malig.)__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.10896264112370135
+Greenwald2024::MES.Hyp (malig.)__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0847121798625329
+Greenwald2024::MES.Hyp (malig.)__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0847121798625329
+Greenwald2024::MES.Hyp (malig.)__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.06911441228103554
+Greenwald2024::MES.Hyp (malig.)__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.06911441228103554
+Greenwald2024::MES.Hyp (malig.)__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.06366906880562445
+Greenwald2024::MES.Hyp (malig.)__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.06366906880562445
+Greenwald2024::MES.Hyp (malig.)__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.08143379567397545
+Greenwald2024::MES.Hyp (malig.)__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.08143379567397545
+Greenwald2024::MES.Hyp (malig.)__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0725149520081774
+Greenwald2024::MES.Hyp (malig.)__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0725149520081774
+Greenwald2024::NPC (malig.)__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.054662945806272345
+Greenwald2024::NPC (malig.)__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.054662945806272345
+Greenwald2024::NPC (malig.)__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0489110860486585
+Greenwald2024::NPC (malig.)__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0489110860486585
+Greenwald2024::NPC (malig.)__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.090350008560418
+Greenwald2024::NPC (malig.)__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.090350008560418
+Greenwald2024::NPC (malig.)__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0691017865874447
+Greenwald2024::NPC (malig.)__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0691017865874447
+Greenwald2024::NPC (malig.)__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.054662945806272345
+Greenwald2024::NPC (malig.)__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.054662945806272345
+Greenwald2024::NPC (malig.)__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0489110860486585
+Greenwald2024::NPC (malig.)__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0489110860486585
+Greenwald2024::NPC (malig.)__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.090350008560418
+Greenwald2024::NPC (malig.)__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.090350008560418
+Greenwald2024::NPC (malig.)__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0691017865874447
+Greenwald2024::NPC (malig.)__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0691017865874447
+Greenwald2024::OPC (malig.)__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.08851372909807186
+Greenwald2024::OPC (malig.)__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.08851372909807186
+Greenwald2024::OPC (malig.)__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.08139255851817664
+Greenwald2024::OPC (malig.)__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.08139255851817664
+Greenwald2024::OPC (malig.)__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.11993366078230865
+Greenwald2024::OPC (malig.)__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.11993366078230865
+Greenwald2024::OPC (malig.)__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.11554330448955255
+Greenwald2024::OPC (malig.)__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.11554330448955255
+Greenwald2024::OPC (malig.)__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.04711868132742225
+Greenwald2024::OPC (malig.)__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.04711868132742225
+Greenwald2024::OPC (malig.)__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.03830465730199225
+Greenwald2024::OPC (malig.)__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.03830465730199225
+Greenwald2024::OPC (malig.)__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.05885180624672185
+Greenwald2024::OPC (malig.)__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.05885180624672185
+Greenwald2024::OPC (malig.)__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.05412325925394
+Greenwald2024::OPC (malig.)__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.05412325925394
+Greenwald2024::Prolif.Metab (malig.)__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.022650534222676898
+Greenwald2024::Prolif.Metab (malig.)__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.022650534222676898
+Greenwald2024::Prolif.Metab (malig.)__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.02215932280816335
+Greenwald2024::Prolif.Metab (malig.)__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.02215932280816335
+Greenwald2024::Prolif.Metab (malig.)__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.02018655888414445
+Greenwald2024::Prolif.Metab (malig.)__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.02018655888414445
+Greenwald2024::Prolif.Metab (malig.)__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0191620944389648
+Greenwald2024::Prolif.Metab (malig.)__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0191620944389648
+Greenwald2024::Prolif.Metab (malig.)__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.0250252629744767
+Greenwald2024::Prolif.Metab (malig.)__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.0250252629744767
+Greenwald2024::Prolif.Metab (malig.)__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.02404210824346855
+Greenwald2024::Prolif.Metab (malig.)__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.02404210824346855
+Greenwald2024::Prolif.Metab (malig.)__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.01754146588859585
+Greenwald2024::Prolif.Metab (malig.)__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.01754146588859585
+Greenwald2024::Prolif.Metab (malig.)__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.017129553094803948
+Greenwald2024::Prolif.Metab (malig.)__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.017129553094803948
+Ravi2022::Radial.Glia__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.0816635482815102
+Ravi2022::Radial.Glia__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.0816635482815102
+Ravi2022::Radial.Glia__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.07652651750927185
+Ravi2022::Radial.Glia__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.07652651750927185
+Ravi2022::Radial.Glia__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0892609997637081
+Ravi2022::Radial.Glia__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0892609997637081
+Ravi2022::Radial.Glia__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0817187381206987
+Ravi2022::Radial.Glia__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0817187381206987
+Ravi2022::Radial.Glia__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.06855283366879925
+Ravi2022::Radial.Glia__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.06855283366879925
+Ravi2022::Radial.Glia__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0637142384893803
+Ravi2022::Radial.Glia__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0637142384893803
+Ravi2022::Radial.Glia__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.064114613007897
+Ravi2022::Radial.Glia__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.064114613007897
+Ravi2022::Radial.Glia__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0591528359083167
+Ravi2022::Radial.Glia__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0591528359083167
+Ravi2022::Reactive.Hypoxia__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.04801036025039705
+Ravi2022::Reactive.Hypoxia__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.04801036025039705
+Ravi2022::Reactive.Hypoxia__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0437076391744877
+Ravi2022::Reactive.Hypoxia__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0437076391744877
+Ravi2022::Reactive.Hypoxia__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.06164621212461055
+Ravi2022::Reactive.Hypoxia__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.06164621212461055
+Ravi2022::Reactive.Hypoxia__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.05271057266393315
+Ravi2022::Reactive.Hypoxia__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.05271057266393315
+Ravi2022::Reactive.Hypoxia__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.021397072617047
+Ravi2022::Reactive.Hypoxia__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.021397072617047
+Ravi2022::Reactive.Hypoxia__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.019764884164551202
+Ravi2022::Reactive.Hypoxia__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.019764884164551202
+Ravi2022::Reactive.Hypoxia__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.04974419194474215
+Ravi2022::Reactive.Hypoxia__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.04974419194474215
+Ravi2022::Reactive.Hypoxia__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0455039701472575
+Ravi2022::Reactive.Hypoxia__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0455039701472575
+Ravi2022::Reactive.Immune__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.089632795703352
+Ravi2022::Reactive.Immune__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.089632795703352
+Ravi2022::Reactive.Immune__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.08607599830842319
+Ravi2022::Reactive.Immune__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.08607599830842319
+Ravi2022::Reactive.Immune__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.14578605871602418
+Ravi2022::Reactive.Immune__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.14578605871602418
+Ravi2022::Reactive.Immune__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.13184602492655562
+Ravi2022::Reactive.Immune__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.13184602492655562
+Ravi2022::Reactive.Immune__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.0809288672268175
+Ravi2022::Reactive.Immune__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.0809288672268175
+Ravi2022::Reactive.Immune__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0814934359344541
+Ravi2022::Reactive.Immune__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0814934359344541
+Ravi2022::Reactive.Immune__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.12117134467032525
+Ravi2022::Reactive.Immune__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.12117134467032525
+Ravi2022::Reactive.Immune__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.1089650461932753
+Ravi2022::Reactive.Immune__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.1089650461932753
+Ravi2022::Regional.NPC__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.061675527229344704
+Ravi2022::Regional.NPC__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.061675527229344704
+Ravi2022::Regional.NPC__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.05235595025732285
+Ravi2022::Regional.NPC__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.05235595025732285
+Ravi2022::Regional.NPC__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0595583000357889
+Ravi2022::Regional.NPC__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0595583000357889
+Ravi2022::Regional.NPC__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0520616887972185
+Ravi2022::Regional.NPC__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0520616887972185
+Ravi2022::Regional.NPC__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.061675527229344704
+Ravi2022::Regional.NPC__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.061675527229344704
+Ravi2022::Regional.NPC__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.05235595025732285
+Ravi2022::Regional.NPC__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.05235595025732285
+Ravi2022::Regional.NPC__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0595583000357889
+Ravi2022::Regional.NPC__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0595583000357889
+Ravi2022::Regional.NPC__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0520616887972185
+Ravi2022::Regional.NPC__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0520616887972185
+Ravi2022::Regional.OPC__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.1118746603592097
+Ravi2022::Regional.OPC__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.1118746603592097
+Ravi2022::Regional.OPC__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.1109043439505342
+Ravi2022::Regional.OPC__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.1109043439505342
+Ravi2022::Regional.OPC__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.09801586792013464
+Ravi2022::Regional.OPC__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.09801586792013464
+Ravi2022::Regional.OPC__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.09752324014756625
+Ravi2022::Regional.OPC__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.09752324014756625
+Ravi2022::Regional.OPC__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.043754630343114095
+Ravi2022::Regional.OPC__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.043754630343114095
+Ravi2022::Regional.OPC__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.043400538480099254
+Ravi2022::Regional.OPC__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.043400538480099254
+Ravi2022::Regional.OPC__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.06024820005857615
+Ravi2022::Regional.OPC__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.06024820005857615
+Ravi2022::Regional.OPC__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.0575824935840581
+Ravi2022::Regional.OPC__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.0575824935840581
+deJong2026_Fig3a::AC progenitor-like 1__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::AC progenitor-like 1__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::AC progenitor-like 1__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::AC progenitor-like 1__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::AC progenitor-like 1__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::AC progenitor-like 1__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::AC progenitor-like 1__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::AC progenitor-like 1__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::AC progenitor-like 1__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::AC progenitor-like 1__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::AC progenitor-like 1__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::AC progenitor-like 1__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::AC progenitor-like 1__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::AC progenitor-like 1__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::AC progenitor-like 1__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::AC progenitor-like 1__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::AC progenitor-like 2__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::AC progenitor-like 2__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::AC progenitor-like 2__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::AC progenitor-like 2__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::AC progenitor-like 2__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::AC progenitor-like 2__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::AC progenitor-like 2__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::AC progenitor-like 2__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::AC progenitor-like 2__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::AC progenitor-like 2__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::AC progenitor-like 2__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::AC progenitor-like 2__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::AC progenitor-like 2__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::AC progenitor-like 2__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::AC progenitor-like 2__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::AC progenitor-like 2__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::AC-gliosis-like 1__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::AC-gliosis-like 1__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::AC-gliosis-like 1__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::AC-gliosis-like 1__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::AC-gliosis-like 1__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::AC-gliosis-like 1__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::AC-gliosis-like 1__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::AC-gliosis-like 1__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::AC-gliosis-like 1__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::AC-gliosis-like 1__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::AC-gliosis-like 1__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::AC-gliosis-like 1__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::AC-gliosis-like 1__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::AC-gliosis-like 1__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::AC-gliosis-like 1__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::AC-gliosis-like 1__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::Gliosis-like__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::Gliosis-like__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::Gliosis-like__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::Gliosis-like__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::Gliosis-like__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::Gliosis-like__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::Gliosis-like__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::Gliosis-like__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::Gliosis-like__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::Gliosis-like__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::Gliosis-like__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::Gliosis-like__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::Gliosis-like__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::Gliosis-like__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::Gliosis-like__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::Gliosis-like__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::Hypoxic 1__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::Hypoxic 1__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::Hypoxic 1__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::Hypoxic 1__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::Hypoxic 1__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::Hypoxic 1__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::Hypoxic 1__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::Hypoxic 1__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::Hypoxic 1__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::Hypoxic 1__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::Hypoxic 1__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::Hypoxic 1__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::Hypoxic 1__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::Hypoxic 1__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::Hypoxic 1__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::Hypoxic 1__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::OPC-NPC-like 1__full_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::OPC-NPC-like 1__full_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.07659540383174519
+deJong2026_Fig3a::OPC-NPC-like 1__full_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::OPC-NPC-like 1__full_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.0656167705515226
+deJong2026_Fig3a::OPC-NPC-like 1__full_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::OPC-NPC-like 1__full_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.07205798778735845
+deJong2026_Fig3a::OPC-NPC-like 1__full_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::OPC-NPC-like 1__full_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.06116711347565415
+deJong2026_Fig3a::OPC-NPC-like 1__heldout_UCell,composition,False,50,exploratory,6,6623.0,2538.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::OPC-NPC-like 1__heldout_UCell,composition,False,100,exploratory,6,6623.0,1191.0,52.49476676730598,0.04184546181181125
+deJong2026_Fig3a::OPC-NPC-like 1__heldout_UCell,composition,True,50,exploratory,6,6623.0,2538.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::OPC-NPC-like 1__heldout_UCell,composition,True,100,exploratory,6,6623.0,1191.0,68.81342357055951,0.02994008853791695
+deJong2026_Fig3a::OPC-NPC-like 1__heldout_UCell,total,False,50,exploratory,6,21305.0,5634.0,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::OPC-NPC-like 1__heldout_UCell,total,False,100,exploratory,6,21305.0,2087.5,58.26511105335984,0.0349898512104282
+deJong2026_Fig3a::OPC-NPC-like 1__heldout_UCell,total,True,50,exploratory,6,21305.0,5634.0,67.46160298104508,0.028008079141067947
+deJong2026_Fig3a::OPC-NPC-like 1__heldout_UCell,total,True,100,exploratory,6,21305.0,2087.5,67.46160298104508,0.028008079141067947

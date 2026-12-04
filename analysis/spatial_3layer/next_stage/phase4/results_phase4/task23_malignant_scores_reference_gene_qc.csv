@@ -1,0 +1,3 @@
+lineage,gene,measured,n_positive_cells
+Malignant,FCGBP,True,28013
+Malignant,CD74,True,50268
