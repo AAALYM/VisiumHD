@@ -1,0 +1,13 @@
+section_id,domain,myeloid_total,myeloid_interior,matched_tiles,matched_myeloid,potentially_mobile_myeloid,valid_randomizations,status
+1A,D4_ProliferativeCore,1120,185,0,0,0,0,BLOCKED
+1A,D6_FibroticECM,617,56,2,2,2,0,BLOCKED
+1B,D4_ProliferativeCore,4,0,0,0,0,0,BLOCKED
+1B,D6_FibroticECM,162,0,0,0,0,0,BLOCKED
+1C,D4_ProliferativeCore,34,0,0,0,0,0,BLOCKED
+1C,D6_FibroticECM,349,14,0,0,0,0,BLOCKED
+2A,D4_ProliferativeCore,820,52,0,0,0,0,BLOCKED
+2A,D6_FibroticECM,5475,1671,0,0,0,0,BLOCKED
+2B,D4_ProliferativeCore,42,0,0,0,0,0,BLOCKED
+2B,D6_FibroticECM,1,0,0,0,0,0,BLOCKED
+2C,D4_ProliferativeCore,486,0,0,0,0,0,BLOCKED
+2C,D6_FibroticECM,778,1,0,0,0,0,BLOCKED

@@ -1,0 +1,915 @@
+study,doi,source,program,gene,frozen_marker_overlap
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),ADCYAP1R1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),ADGRG1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),AGT,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),ALDOC,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),AQP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),AQP4,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),ATP1A2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),BCAN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),C1orf61,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),CKB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),CRISPLD1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),CSPG5,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),CST3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),DDR1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),EDNRB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),ENHO,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),FADS2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),FAM107A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),FAM181B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),GATM,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),GFAP,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),GJA1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),GPR37L1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),HEPACAM,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),HES6,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),HOPX,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),ID3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),ITM2C,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),LINC00844,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),MBP,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),METTL7A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),MLC1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),MYBPC1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),NDRG2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),PLP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),PTN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),RGMA,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),S100B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),SLC1A2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),SLC1A3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),TSC22D4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,AC (malig.),TTYH1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),AKAP9,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),ANKRD12,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),APC,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),ARHGAP5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),ATRX,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),BPTF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),BRD4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),CCDC88A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),CCNI,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),DST,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),EEA1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),EIF5B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),ELAVL3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),GOLGA4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),GOLGB1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),HBA1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),HBA2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),HBB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),HIST1H4C,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),KMT2E,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),KTN1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),MAN1A2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),MAP4K4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),MTRNR2L12,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),MTRNR2L8,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),NCOR1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),NEAT1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),NFIA,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),NFIB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),NFIC,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),NFIX,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),PCDH9,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),PLCG2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),PLEKHA4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),PPIG,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),PRRC2C,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),RSF1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),SLPI,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),SOX4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),SPECC1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),TCAF1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),TCF4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),TTC3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),VCAN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),ZBTB20,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),ZC3H13,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Chromatin.reg (malig.),ZNF91,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,AHRR,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,APLNR,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,ATF3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,AZGP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,BTG2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CCDC127,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CCL2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CCL3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CCL3L1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CCL4,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CCL4L2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CD14,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CD83,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CH25H,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CLPTM1L,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CXCL10,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,CYR61,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,DNAJB1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,DUSP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,EGR1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,EGR3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,EXOC3-AS1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,FOS,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,G0S2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,GADD45B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,GBP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,GPX3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,HSPA1A,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,HSPA1B,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,HSPA6,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,HSPH1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,IER2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,IER5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,IGFBP3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,IL1B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,IRF1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,JUN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,JUNB,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,NR4A1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,PLAUR,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,RGS1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,ROPN1L,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,SERPINE1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,SEZ6L,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,SLPI,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,STAT1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,TAP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,VGF,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,WARS,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,InflammatoryMac,ZFP36,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),ACTN1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),AL049839.2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),ANXA1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),AQP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),ATP1B2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),C1R,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),C1S,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),C3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),CCL2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),CD44,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),CHI3L1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),CHI3L2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),CLU,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),CP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),EFEMP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),EMP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),F3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),FOS,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),GAP43,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),GJA1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),ID3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),IGFBP7,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),KCNN3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),LRIG1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),LTF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),MAN1C1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),MAOB,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),MAPK4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),MGST1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),NAMPT,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),NNMT,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),NTRK2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),PDPN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),RCAN1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),S100A10,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),S100A6,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),SCARA3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),SERPING1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),SOCS3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),SOD2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),TNC,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),TRIM47,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),VIM,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),WLS,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES (malig.),ZFP36,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),AGT,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),CCL2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),CHI3L1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),CHPF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),COL9A3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),CXCL14,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),DNAJB1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),ELOVL2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),EMP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),F3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),FABP5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),FABP7,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),FJX1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),GADD45A,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),GAP43,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),GDF15,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),GPC1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),HMGA1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),HOPX,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),IGFBP2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),IGFBP3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),JAG1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),KCNF1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),KLHDC8A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),LGALS3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),LMO2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),LPL,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),LZTS1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),METTL7B,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),MOXD1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),MT2A,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),MT3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),NAMPT,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),PDLIM4,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),PDPN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),PLA2G5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),POSTN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),PTN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),RAMP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),RCAN1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),S100A16,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),SCG2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),SERPINE1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),SLC6A11,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),SLN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),SPOCD1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),TMEM158,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),TNFRSF12A,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),TTYH3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Ast (malig.),ZYX,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),ADM,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),AKAP12,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),ANGPTL4,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),ARL4C,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),ARRDC3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),BHLHE40,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),BNIP3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),BNIP3L,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),CA12,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),CA9,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),CAV1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),CHPF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),CXCL8,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),DDIT4,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),DNAJB1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),ENO1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),ENO2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),ERO1A,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),FAM162A,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),GAPDH,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),GLUL,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),HILPDA,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),HK2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),HMOX1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),HSPA1A,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),HSPA1B,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),HSPA5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),IGFBP2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),IGFBP3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),IGFBP5,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),LDHA,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),LGALS3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),LOX,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),MT1X,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),MT2A,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),NDRG1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),NRN1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),NUPR1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),PGK1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),PLIN2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),PLOD2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),S100A10,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),SERPINE1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),SLC2A1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),SLC2A3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),SPP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),UPP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),VEGFA,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,MES.Hyp (malig.),ZNF395,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,A2M,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,AIF1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,ALOX5AP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,APOC1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,C1QA,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,C1QB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,C1QC,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,C3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,CD14,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,CD163,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,CD53,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,CD68,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,CD74,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,CHI3L1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,CSF1R,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,CTSC,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,CTSS,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,EFEMP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,FCER1G,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,FCGBP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,FCGR3A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,GPNMB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,HAMP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,HLA-DMB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,HLA-DPA1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,HLA-DPB1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,HLA-DQA1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,HLA-DQB1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,HLA-DRA,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,HLA-DRB1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,HLA-DRB5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,IBSP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,ITGB2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,LAPTM5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,LILRB4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,MS4A6A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,RGS1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,RNASET2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,S100A11,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,S100A8,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,S100A9,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,SLC2A5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,SLCO2B1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,SPP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,SRGN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,STAB1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,TREM2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,TYROBP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,VAMP8,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Mac,VSIG4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),ATP1A3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),BASP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),BCL11A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),BHLHE22,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),CAMK2B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),CAMKV,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),CD24,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),CDK5R1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),CDKN2D,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),CXADR,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),DCX,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),DPYSL3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),ENC1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),EPHA4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),EPHA5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),GNAO1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),INA,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),JPT1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),KIF21B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),LY6H,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),MARCH4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),MLLT11,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),MPPED1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),NELL2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),NEUROD2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),NREP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),NSG1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),NSG2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),OLFM1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),PCP4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),RAB3A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),REEP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),RPRM,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),RUNX1T1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),SCN3B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),SEPT3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),SNAP25,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),STMN1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),STMN2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),STMN4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),STX1A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),SYT1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),SYT4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),TMEM35A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),TUBB2A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),TUBB3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),TUBB4A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),UCHL1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,NPC (malig.),ZBTB18,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,AK5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,ATP1A3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,ATP1B1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,ATP6V1G2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,BASP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,BEX1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,CALM3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,CCK,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,CHGA,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,CHN1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,CRYM,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,DNM1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,ENC1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,ENO2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,GNG3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,HPCA,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,IDS,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,LY6H,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,MEG3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,NAPB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,NCDN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,NEFL,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,NELL2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,NPTXR,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,NRGN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,NSF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,OLFM1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,PHYHIP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,PRKAR1B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,RTN1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,SERPINI1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,SLC17A7,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,SNAP25,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,SNCA,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,SNCB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,STMN2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,STXBP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,SYN1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,SYN2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,SYP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,SYT1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,TAGLN3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,THY1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,TMEM130,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,TMEM59L,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,TSPAN7,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,TUBB2A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,UCHL1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,VSNL1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Neuron,YWHAH,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),AC008080.4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),AC009041.2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),ANP32B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),BCAN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),BCAS1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),CADM2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),CLDN11,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),CNP,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),CNTN1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),CSPG5,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),DBI,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),DLL3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),ERBB3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),ETV1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),FIBIN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),FXYD6,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),GNB4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),GPR17,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),HES6,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),HMGB2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),MAG,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),MARCKSL1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),MBP,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),MYRF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),OLIG1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),OLIG2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),PLP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),PLPPR1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),PTN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),PTPRZ1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),S100B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),SCD5,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),SCRG1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),SIRT2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),SLC44A1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),SMOC1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),SNX22,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),SOX10,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),SOX8,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),TCF12,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),TNR,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),TNS3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),TSC22D4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),TSPAN7,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),TTYH1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),TUBB4A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),UGT8,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,OPC (malig.),VCAN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,ABCA2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,AMER2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,ANLN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,APLP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,APOD,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,BCAS1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,CARNS1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,CLDN11,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,CLDND1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,CNDP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,CNP,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,CNTN2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,CSRP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,EDIL3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,ELOVL1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,ENPP2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,ERMN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,EVI2A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,GSN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,HHIP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,HSPA2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,KLK6,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,LHPP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,LINC00844,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,MAG,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,MAL,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,MBP,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,MOBP,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,MOG,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,MYRF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,NKX6-2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,OPALIN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,PIP4K2A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,PLA2G16,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,PLEKHH1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,PLLP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,PLP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,PPP1R14A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,PTGDS,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,QDPR,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,RNASE1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,SCD,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,SELENOP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,SEPT4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,SLAIN1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,SLC44A1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,SPP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,TF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,TMEM144,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Oligo,UGT8,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),AC009133.1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),AC011603.2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),AC018557.1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),AC092069.1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),ACOT13,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),ARGLU1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),ARPC4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),ATP1B1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),BEST1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),C1orf56,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),CCDC152,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),CDC42SE1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),CNTD1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),CTBP1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),CTNNB1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),EIF2S3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),EIF5A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),F3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),FGD5-AS1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),GATC,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),GGCX,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),GOLIM4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),HEPN1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),HNRNPH1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),IQCK,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),KIF21A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),LIG3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),LRRC75A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),MAP3K12,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),MARCKS,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),MMACHC,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),MSH6,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),NME7,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),PAQR3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),PDGFA,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),PHKG1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),PPP1CB,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),RAB6A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),RPL23,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),SLC16A1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),SOX9,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),SPTBN1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),STARD7,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),SUMF2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),SYNC,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),TP53,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),TRA2A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),YWHAG,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Prolif.Metab (malig.),ZBTB18,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,ADIRF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,AGT,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,AHCYL1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,AL078639.1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,AQP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,AQP4,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,ATP1A2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,ATP1B2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,CD44,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,CD74,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,CHI3L1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,CLU,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,CPE,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,CSRP1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,DTNA,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,ECEL1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,FAM107A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,FXYD1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,GFAP,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,GJA1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,GSN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,HLA-DPB1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,HLA-DRA,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,HLA-DRB1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,IFITM2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,IFITM3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,LGALS3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,LINC00844,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,MBP,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,METTL7A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,MGST1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,MT1E,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,MT1F,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,MT1G,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,MT1M,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,MYBPC1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,NTRK2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,PLPP3,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,PTGDS,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,S100A1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,S100A10,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,S100A13,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,S100A6,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,SEC62,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,SLC1A2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,SLC1A3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Reactive.Ast,SPARC,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,A2M,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,ACTA2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,AGRN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,ANGPT2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,APOLD1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,BGN,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,CD248,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,CD93,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,CLDN5,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,COL18A1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,COL1A1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,COL1A2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,COL3A1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,COL4A1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,COL4A2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,CTGF,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,CYTOR,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,DCN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,EGFL7,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,ENG,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,EPAS1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,ESAM,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,FN1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,FSTL1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,GNG11,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,HIGD1B,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,HSPG2,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,IFI27,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,IGFBP4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,IGFBP7,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,ITGA1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,ITGB1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,ITM2A,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,LAMA4,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,MCAM,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,MGP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,MIR4435-2HG,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,MYH9,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,MYL9,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,NDUFA4L2,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,NID1,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,NOTCH3,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,PDGFRB,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,PECAM1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,PLVAP,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,RGS5,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,SERPINH1,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,SPARC,False
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,TAGLN,True
+Greenwald 2024,10.1016/j.cell.2024.03.029,Table S2 GBM_MPs,Vasc,VWF,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,ACSS3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,ANXA2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,AP2M1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,B2M,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,BST2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,C1QB,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,CD151,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,CD63,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,CHGA,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,CLPTM1L,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,COX7A1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,CXCL10,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,DAG1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,DNAJC6,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,EGFR,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,EIF1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,FBXL16,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,GAP43,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,GBP1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,GLDC,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,GNG5,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,H3F3B,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,HAMP,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,HINT1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,HLA-B,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,HLA-C,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,HLA-E,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,HOPX,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,HTRA1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,ID3,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,IFI27,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,IFITM3,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,IL1RAP,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,ISG15,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,ITGAV,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,KCNIP1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,LANCL2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,LOXL2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,LPL,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,MDK,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,MEG3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,METRN,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,OXTR,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,PGAM1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,PSPH,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,PTN,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,PTPRZ1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,RARRES3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,S100A10,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,S100A16,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,S100A8,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,SELENON,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,SERPING1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,SPP1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,SPRED1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,SRGN,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,TAP1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,TFRC,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,TUBB2B,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,TUBB6,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Radial.Glia,TXNIP,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ADAMTS9,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ADM,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,AK5,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,AKAP12,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ANK2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ARL4C,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ARRDC3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ATP5MD,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ATP6V1E1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,BEX3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,BNIP3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,CA12,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,CALR,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,CCL2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,CD9,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,CEBPD,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,CHPF,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,DDIT4,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ECE1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ENO2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,EPAS1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,FAIM2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,FAM162A,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,FAM20C,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,GADD45B,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,GAPDH,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,HILPDA,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,HMOX1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,HSP90B1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,HSPA1B,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,HSPA8,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,HSPB1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,HSPH1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,IGFBP2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,IGFBP5,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,LDHA,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,LGALS3,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,LGALS3BP,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,LOX,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,LY6E,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,MDH1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,MLLT11,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,MT1X,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,MT3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,MXRA7,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,NDRG1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,NDUFA4,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,NUPR1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,OAZ1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,OLFM1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,P4HA1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,PFKP,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,PGK1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,PHYHIP,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,PKM,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,PLOD2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,PPDPF,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,PRDX2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,PXYLP1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,PYGL,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,RAB13,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,RAMP1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,SH3BGRL3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,SLC2A1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,SLC2A3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,SLC3A2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,SLC6A6,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,SMIM3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,STMN1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,SULF2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,TPI1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,TRIM9,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,TUBB4A,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,VEGFA,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,VIM,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Hypoxia,ZNF395,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,APLNR,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,AZGP1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,C3,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,CCDC127,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,CCL3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,CCL4,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,CCL4L2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,CD74,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,CRYAB,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,EFEMP1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,FTL,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,HLA-DPA1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,HLA-DRA,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,HLA-DRB1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,HSPA6,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,IGFBP7,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,MARCH6,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,PDCD6,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,PTGDS,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,SDHA,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Reactive.Immune,THY1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,ARPP19,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,ATP1A3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,ATP1B1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,ATP6V1A,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,ATP6V1G2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,BASP1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,BEX1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,BEX2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,CHGB,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,CRYM,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,ENC1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,HPCA,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,KCNK1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,KLC1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,LY6H,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,MAP2K1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,MOAP1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,NDRG4,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,NELL2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,NPTN,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,NSF,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,NSG2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,PLD3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,PREPL,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,PTPRN,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,RTN1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,SERINC1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,SNAP25,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,SNCA,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,SNCG,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,STMN2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,STXBP1,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,SYN1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,SYN2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,SYT1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,TMEM130,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,TMEM59L,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,TUBB2A,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,UCHL1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,VAMP2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,VSNL1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,YWHAG,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,YWHAH,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.NPC,YWHAZ,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,ANXA5,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,ATP1B2,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,CNP,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,FABP7,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,FXYD6,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,G0S2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,HLA-A,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,JUNB,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,MBP,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,MEST,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,MRC2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,MT2A,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,NAPB,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,NCAN,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,OLIG1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,PFN2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,PLIN2,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,PLP1,True
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,PPP3CA,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,SCD,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,SDC3,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,SELENOP,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,SNHG12,False
+Ravi 2022,10.1016/j.ccell.2022.05.009,Table S2,Regional.OPC,TF,False
+Haley 2024,10.1126/sciadv.adj3301,Article marker example,Hypoxia,HIF1A,False
+Nature 2025,10.1038/s41586-025-08633-8,Article marker examples,Resident traits,P2RY12,True
+Nature 2025,10.1038/s41586-025-08633-8,Article marker examples,Resident traits,TMEM119,True
+Nature 2026,10.1038/s41586-026-11234-8,Article marker examples,Resident,CX3CR1,True
+Nature 2026,10.1038/s41586-026-11234-8,Article marker examples,Resident,P2RY12,True
+Nature 2026,10.1038/s41586-026-11234-8,Article marker examples,Infiltrating,CD14,True
+Nature 2026,10.1038/s41586-026-11234-8,Article marker examples,Infiltrating,CD163,True
+Nature 2026,10.1038/s41586-026-11234-8,Article marker examples,Infiltrating,STAB1,True
+Nature 2026,10.1038/s41586-026-11234-8,Article marker examples,Stress and angiogenic,GPNMB,False
+Nature 2026,10.1038/s41586-026-11234-8,Article marker examples,Stress and angiogenic,PLIN2,False
+Nature 2026,10.1038/s41586-026-11234-8,Article marker examples,Stress and angiogenic,VCAN,True
+Nature 2026,10.1038/s41586-026-11234-8,Article marker examples,Stress and angiogenic,VEGFA,True

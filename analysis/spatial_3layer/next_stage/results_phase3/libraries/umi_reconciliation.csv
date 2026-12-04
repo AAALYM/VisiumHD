@@ -1,0 +1,3 @@
+sample_id,anchors,bins,raw_umi,historical_umi,raw_larger,raw_smaller,discordant,matched_barcodes
+1_merged,3955,207477,9909921,9776003,90456,0,90456,207477
+2_merged,2172,79948,6116142,6027507,48041,0,48041,79948

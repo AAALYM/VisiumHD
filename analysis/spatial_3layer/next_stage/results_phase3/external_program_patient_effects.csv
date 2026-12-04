@@ -1,0 +1,676 @@
+study,source,program,contrast,exclude_frozen,patient_alias,median_patient_log2ratio,n_patients,descriptive_sign_p,overlap_genes,panel_size
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.0707298948034838,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.016969214209676252,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,0.11195290775402156,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,-0.0081326149149294,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.016969214209676252,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,0.1488970452635825,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.1482954925539895,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.522234913168712,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.03165186338630075,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.1278328492826095,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.36229403620934897,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,-0.052809702502917895,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.22375377495322302,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.34844421145770454,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,-0.129990237453835,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.1438360068197575,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.33338510879000904,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,-0.129990237453835,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.0801892623719973,3,0.25,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.11970359702327399,3,0.25,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.10160221156173821,3,0.25,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.05353391299237395,3,0.25,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.099973237409783,3,0.25,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.151189682073438,3,0.25,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.46649260249199653,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,-0.07804891747820175,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,-0.0998076891664341,3,1.0,21,42
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.37261807069061503,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.09745080361280735,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,AC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.0998076891664341,3,1.0,21,21
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.0551068084945161,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,0.017062139805157348,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.09745695970342474,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.0530444665262699,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,0.02739101124165,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.100473533775245,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,-0.0970367989687288,3,0.25,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.08114717198422915,3,0.25,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.0914510858427242,3,0.25,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,-0.0855451928587936,3,0.25,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.0696867986629552,3,0.25,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,-0.0977602896563585,3,0.25,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.126647693447311,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.0709357204262266,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.0478528229066892,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.121114637414014,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.06800590386628745,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.04773929377624685,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.00994389528292315,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.01654166126487635,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.0998435363865624,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0035616933713331,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,-0.0180859362741135,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,-0.0935853804213718,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,-0.025278380884448552,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,-0.042115643761818,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.0592033483644161,3,1.0,1,47
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,-0.034642919876859,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.0402776761468129,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,Chromatin.reg (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.0310358844752781,3,1.0,1,46
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.46758771178480496,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.376046577040724,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.438316756535411,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,-0.2280720313594905,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.0835505473218469,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.322648731657164,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,-0.012568030665256899,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.5304371788683195,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.2868346448692405,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.143504650926247,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.388385053116824,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.0524350168989143,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.4505119978643145,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.01192906261925095,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.1291835956642295,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.39088347762244646,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.01347093066485815,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.28894685270263054,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.1724133304309705,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.0164416234351199,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.06562428877866269,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.14718902582120186,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.34580460041996,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.15678057515125915,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.1748713622956525,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.203931701665919,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.3392079972348825,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.17149931875481,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.285236546915916,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,InflammatoryMac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.379956738049393,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.4781321769456625,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.396272230895156,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.12209126519985,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,-0.610694677197633,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.545545048323312,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.110420438461121,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.272248179809693,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.0125736030592378,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.08275123792488334,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.16266510851053,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,0.0718906138582991,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.203569076021544,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.8245088254051824,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.571242912443015,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.1667074514251195,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.565286905101239,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.530928412056729,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.278800908864092,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.1920960637529675,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.03423730509474775,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.11293399366142,3,0.25,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.144642074248596,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.0570353195966309,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.103532582703624,3,0.25,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.6014905340488721,3,1.0,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.1310122518283645,3,1.0,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,-0.09207095429610075,3,1.0,25,45
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.569308591809877,3,1.0,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.128006553612213,3,1.0,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.103822244072744,3,1.0,25,20
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.07030205877901044,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.1134676249300365,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,0.01095539538289625,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.0614741144811628,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,0.1205555688696652,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,0.0399703829922382,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.146080927380807,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.360924396944203,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.135306092906821,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.0001684731783226,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,0.28521541191403,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.13270068977859,3,0.25,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.24798216412212148,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.602926287935449,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.0573969013725915,3,0.25,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.08253642889686845,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.410725099845645,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,-0.00805066952915115,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.0421672459219797,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.0968888916274917,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.0130480523073437,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0972693305303629,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,-0.0891404172016212,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.0191998581166022,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.155373169630506,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,-0.0032868654478228,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,-0.0414778414040393,3,1.0,25,50
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.00136378458950135,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.0067791164433689995,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Ast (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.2796510788116635,3,1.0,25,25
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.051414144949919,3,1.0,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.188554006014626,3,1.0,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,0.0282237532485041,3,1.0,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.0201379575033549,3,1.0,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.187203716223653,3,1.0,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,0.179933353610251,3,1.0,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,-0.00497509519085825,3,1.0,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.2786288452367265,3,1.0,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.1368562678166585,3,1.0,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.15564037147804,3,0.25,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,0.444213307208571,3,0.25,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.337080956598211,3,0.25,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.0200517816682431,3,0.25,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.355097395068412,3,0.25,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.139268661221014,3,0.25,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.16995095457754128,3,0.25,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.49174587643623746,3,0.25,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.0564446798656766,3,0.25,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.00788650583799735,3,1.0,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.0817196295751095,3,1.0,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.214305214416849,3,1.0,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0636276322958498,3,1.0,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,-0.0595658505695269,3,1.0,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.110526836391966,3,1.0,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,-0.0181691335559679,3,0.25,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,-0.048430956918286805,3,0.25,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,-0.04723209315762665,3,0.25,27,49
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.432781334325801,3,1.0,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.0309026943467265,3,1.0,27,22
+Greenwald 2024,Table S2 GBM_MPs,MES.Hyp (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.0845862787393985,3,1.0,27,22
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.1398207108063345,3,1.0,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,0.020429728914959103,3,1.0,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.27293142796408654,3,1.0,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,-0.137751413097221,3,1.0,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,0.051201127830168044,3,1.0,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.136896600862231,3,1.0,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.5937730759386399,3,1.0,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.6945069376227975,3,1.0,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.0358683836331797,3,1.0,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.528085367639429,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,0.647342454432441,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.17111021984764252,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.720800791366888,3,0.25,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.664151642713303,3,0.25,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.29912784665523,3,0.25,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.6953393119880005,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.6360774781998619,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.332135802784779,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,1.581136093882625,3,0.25,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,1.2564181216772101,3,0.25,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.661227168950137,3,0.25,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,1.63459422547177,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,1.1750211338977499,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.8157656222432155,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,1.136897851653855,3,0.25,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.9800504662625915,3,0.25,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.62565539114103,3,0.25,13,50
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,1.1563490679261301,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.9854107671670165,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,Mac,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.9201145789337365,3,0.25,13,37
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.0986228452092712,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.0275769688467271,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.0938447870817463,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.0854509786909485,3,1.0,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.0028170845617911996,3,1.0,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.06710959665865615,3,1.0,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,-0.123724165566982,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.389854182833259,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.0916601523092169,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,-0.17576659743915102,3,1.0,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.35257288179956703,3,1.0,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.16206841633372093,3,1.0,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.188579656680886,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.401144297859124,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.207007024225751,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.09329637657849696,3,0.25,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.311854410115354,3,0.25,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,-0.0335861443035874,3,0.25,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.0476456705375692,3,0.25,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.0822556761887224,3,0.25,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.0544666942971914,3,0.25,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0499309771900025,3,0.25,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.110073711416587,3,0.25,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.0228480233230952,3,0.25,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,-0.280172173178081,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.0223653038915685,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.0501241177607827,3,1.0,7,49
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,-0.290506723889003,3,1.0,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.033253428967027446,3,1.0,7,42
+Greenwald 2024,Table S2 GBM_MPs,NPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.11776718106757525,3,1.0,7,42
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.126367375398454,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.242239974086531,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.0887200091453639,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.126367375398454,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.19087861113252,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.0817900299375971,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,-0.0343869333758207,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.620306270060052,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.14528193903658,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,-0.0463061571606058,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.521707319937953,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.0961948824143208,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.173714279179203,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.435311206732585,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.234314908560814,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.173714279179203,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.394957417444578,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.193847567077221,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.04077833320243055,3,0.25,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.1164214717304115,3,0.25,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.1792493729962415,3,0.25,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0453603638851359,3,0.25,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.0867795118902155,3,0.25,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.205191915159139,3,0.25,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,-0.0944161498109404,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.003528757403048,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.413190482665795,3,1.0,15,50
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,-0.1159377524070487,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.0024750182839747377,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,Neuron,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.43384915648318,3,1.0,15,35
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.0473116903893658,3,1.0,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,0.149651169172746,3,1.0,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.0326336383300703,3,1.0,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.124442717100037,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,0.0982679573359828,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.185026605313206,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,-0.0264194183732194,3,0.25,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.472112845662833,3,0.25,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.0366350912009823,3,0.25,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.021072358482957347,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.212424973848897,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,-0.0895928008784668,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.07849575188413695,3,0.25,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.5901799135765611,3,0.25,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,-0.0038392954525425,3,0.25,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.1199933057885018,3,0.25,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.3613623231033265,3,0.25,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,-0.00545820043616355,3,0.25,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.0923582289263951,3,1.0,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.08333854389785154,3,1.0,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.14455209703696298,3,1.0,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0944098424427393,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.0595416299304912,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,-0.103718801758721,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.187084948337429,3,1.0,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,-0.105866764640591,3,1.0,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.0941108657619623,3,1.0,20,48
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,-0.173542629290927,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.112567285179035,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,OPC (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.105965663927993,3,1.0,20,28
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.00820004710809385,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.221878395029379,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.2329190761664895,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.033441438300707546,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.2070368040071825,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.134778905881681,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.0327366993177214,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.2927762532876075,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.08837481455603545,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.0311970126050181,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.19905671951775,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.0939802765800426,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.15082584012314,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.401199986662272,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.2443376191918285,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.16977930800453,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.377859138856564,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.262823534064088,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.398796641526942,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.0174874261731284,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.0283136774430304,3,1.0,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.217994715556658,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.0158728385154181,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,-0.2088103213304405,3,1.0,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.6534962739607191,3,0.25,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.0463251800269533,3,0.25,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.53399430618708,3,0.25,8,50
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.4780171212622565,3,0.25,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.1080877767284324,3,0.25,8,42
+Greenwald 2024,Table S2 GBM_MPs,Oligo,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.2721525159054085,3,0.25,8,42
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.0404379717159067,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,0.0282096341553695,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.0415767784210068,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.04237047189675635,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,0.01581805613843335,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.04932520397486595,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,-0.0541686043952279,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.0204764616703885,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.127796785705017,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,-0.06805255086825171,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,0.00999910139042505,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,-0.11482289504141001,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.0663086405535829,3,0.25,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.0180837544925865,3,0.25,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,-0.0557410763683652,3,0.25,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.07738519750984985,3,0.25,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.0202867947724821,3,0.25,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,-0.053717418795838245,3,0.25,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,-0.0111313419456529,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.0411261816798252,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.0433087121354303,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,-0.018062170868399,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.06072062880869836,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.0644627515422953,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,-0.11725837015349284,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.0162730135199025,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.042915618781450345,3,1.0,2,49
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,-0.19305130148771,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.0243436272409916,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Prolif.Metab (malig.),L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.0086415006977418,3,1.0,2,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.1820989459217695,3,0.25,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.3345477747701865,3,0.25,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.1267528655510255,3,0.25,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,-0.1825779443616995,3,0.25,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.348674226023778,3,0.25,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.1267528655510255,3,0.25,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.287291469484706,3,1.0,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.462471272223933,3,1.0,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.0451989608808638,3,1.0,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.179562482508199,3,1.0,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.289563608874393,3,1.0,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,-0.085016819749395,3,1.0,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.40463847639745554,3,1.0,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.052193514275404196,3,1.0,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.1083760128071855,3,1.0,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.263234094420039,3,1.0,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.10741883775782018,3,1.0,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,-0.00501765260457885,3,1.0,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.21433598098762902,3,0.25,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.00122879087219595,3,0.25,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.09790792183624575,3,0.25,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.13340096078262384,3,0.25,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.00122879087219595,3,0.25,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.08479082014540865,3,0.25,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.605486318020364,3,1.0,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.0567186908103263,3,1.0,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,-0.0702408406432884,3,1.0,21,47
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.401916686228806,3,1.0,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.116999000871309,3,1.0,21,26
+Greenwald 2024,Table S2 GBM_MPs,Reactive.Ast,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.0529058788786534,3,1.0,21,26
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.06654843096218865,3,0.25,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.369298467798866,3,0.25,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.02783843563420295,3,0.25,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,-0.04826797124556535,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.1875171046984145,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,0.050244299752872,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.103266459971491,3,1.0,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.0660051383946794,3,1.0,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.06383074009857514,3,1.0,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.00566587316476835,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.03681389526253035,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.145083928145287,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.0970478475858654,3,0.25,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.318097377482894,3,0.25,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.0199283382660678,3,0.25,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.0598013983130858,3,0.25,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.373807441666115,3,0.25,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.0199283382660678,3,0.25,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.054202787319673554,3,1.0,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.06470461409323615,3,1.0,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.09932833270997571,3,1.0,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0281184432759662,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,-0.0595658505695269,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,-0.265513665890266,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.04826872524486135,3,1.0,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.26362197251013153,3,1.0,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,-0.0618061560389375,3,1.0,16,50
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,-0.10084751751552985,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.1810630533182915,3,1.0,16,34
+Greenwald 2024,Table S2 GBM_MPs,Vasc,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.01657497560179435,3,1.0,16,34
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.00572768183963215,3,1.0,24,61
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.12555701206985348,3,1.0,24,61
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,0.04827263046563865,3,1.0,24,61
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.10932661203526,3,1.0,24,37
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.116057817291025,3,1.0,24,37
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,0.0580299752186839,3,1.0,24,37
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.08957248965170139,3,0.25,24,61
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.07478551906970266,3,0.25,24,61
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.013071158992024049,3,0.25,24,61
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.150528717731182,3,0.25,24,37
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,0.158983475288911,3,0.25,24,37
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.0469571608428492,3,0.25,24,37
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.1089010784602415,3,0.25,24,61
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.17176690028296498,3,0.25,24,61
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.02345825248677345,3,0.25,24,61
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.028997508474982947,3,0.25,24,37
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.162485738350577,3,0.25,24,37
+Ravi 2022,Table S2,Radial.Glia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.06062529101014125,3,0.25,24,37
+Ravi 2022,Table S2,Radial.Glia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.115336511936735,3,1.0,24,61
+Ravi 2022,Table S2,Radial.Glia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.0180770845813396,3,1.0,24,61
+Ravi 2022,Table S2,Radial.Glia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.04098613275668405,3,1.0,24,61
+Ravi 2022,Table S2,Radial.Glia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0987776953359196,3,1.0,24,37
+Ravi 2022,Table S2,Radial.Glia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,-0.0557963098050669,3,1.0,24,37
+Ravi 2022,Table S2,Radial.Glia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.0933082154989524,3,1.0,24,37
+Ravi 2022,Table S2,Radial.Glia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.183451926433158,3,1.0,24,61
+Ravi 2022,Table S2,Radial.Glia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,-0.0061872414709096,3,1.0,24,61
+Ravi 2022,Table S2,Radial.Glia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.0873708122535541,3,1.0,24,61
+Ravi 2022,Table S2,Radial.Glia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,-0.065850297929968,3,1.0,24,37
+Ravi 2022,Table S2,Radial.Glia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.05056770923312735,3,1.0,24,37
+Ravi 2022,Table S2,Radial.Glia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.09782237994441476,3,1.0,24,37
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.0424563028043696,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.146034691272417,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,0.01487296176638255,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.0702398469600989,3,1.0,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.128892377354067,3,1.0,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,0.08144547347161124,3,1.0,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.0481163035324421,3,0.25,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.208023727261134,3,0.25,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.0524350168989143,3,0.25,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.0809273312356638,3,0.25,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,0.31210063800723353,3,0.25,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.07778701841297114,3,0.25,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.00556988141923745,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.177228124381345,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.07738723445733164,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.03830815251283015,3,0.25,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.177228124381345,3,0.25,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.06597675508460554,3,0.25,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.0322755094349292,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.064169217914547,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.0515933312160084,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0365270611026354,3,1.0,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,-0.0003850372109113,3,1.0,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.0311542015304038,3,1.0,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.059863115486674445,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.028660948418743,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,-0.0674280321300005,3,1.0,25,76
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.06734147570047755,3,1.0,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.03651110445675075,3,1.0,25,51
+Ravi 2022,Table S2,Reactive.Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.0674280321300005,3,1.0,25,51
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.0825304268359996,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.187203716223653,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.0858725916925662,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.136840898855354,3,0.25,9,12
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,0.071499668093443,3,0.25,9,12
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,0.35766372430715,3,0.25,9,12
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.222670879455901,3,1.0,9,21
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.1261623031858465,3,1.0,9,21
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.0328534476728541,3,1.0,9,21
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.143504650926247,3,1.0,9,12
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.0475909273491721,3,1.0,9,12
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.260980433866199,3,1.0,9,12
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.193938414427302,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.220089708457786,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.10784103909222,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,0.126280700490836,3,1.0,9,12
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.0115331710438102,3,1.0,9,12
+Ravi 2022,Table S2,Reactive.Immune,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.10784103909222,3,1.0,9,12
+Ravi 2022,Table S2,Reactive.Immune,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.421318107646387,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.0121686399611347,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.208639769519348,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.04142153232892955,3,1.0,9,12
+Ravi 2022,Table S2,Reactive.Immune,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,-0.030839384254087502,3,1.0,9,12
+Ravi 2022,Table S2,Reactive.Immune,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,-0.12477493379527375,3,1.0,9,12
+Ravi 2022,Table S2,Reactive.Immune,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.646887406450399,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.21502900861662,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.370848240478712,3,0.25,9,21
+Ravi 2022,Table S2,Reactive.Immune,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.35877108558666787,3,0.25,9,12
+Ravi 2022,Table S2,Reactive.Immune,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.1180209214444975,3,0.25,9,12
+Ravi 2022,Table S2,Reactive.Immune,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,0.34780996206994597,3,0.25,9,12
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.034856770915472346,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.12405144646941149,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.07056995511005096,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.02040588701220435,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,-0.08362518631134225,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.07056995511005096,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,-0.060421236508724,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.442857212489378,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.0529177588831127,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,-0.06224127798989,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,-0.385323474888104,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.0271949284588811,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.1235410536210074,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.3042376303273755,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.13598826276825549,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.08383101736842491,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,-0.197366748743801,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.10609733195960566,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,-0.0337281555956004,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.120893987057125,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.405897366606829,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,-0.013950482491669199,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,0.115483849236856,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.39915296043943505,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,-0.19305130148771,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.113669839346829,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.00214908902747,3,1.0,8,44
+Ravi 2022,Table S2,Regional.NPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,-0.20221751609688499,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.10720410002207151,3,1.0,8,36
+Ravi 2022,Table S2,Regional.NPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.0007759708168299999,3,1.0,8,36
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.0471995725544474,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,0.0393741002667145,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.1590139455732955,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.0762778711804337,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,0.185142585636612,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,-0.154275852153589,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.0165431627349095,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.0726787503344073,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.0139232435190353,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.0006358354794731,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,0.284539247238285,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,-0.136167034410475,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.08383421075680544,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.20015874169904502,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.09665766850705626,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.208047592293148,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.176157220825729,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.0584456309749974,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.0625610921864248,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.060500523777384796,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.002915512084672195,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,0.0027557450384119,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,-0.0756123199052299,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,0.0689192861660839,3,1.0,9,15
+Ravi 2022,Table S2,Regional.OPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.0459935139607248,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,-0.05990140134977966,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.146760534264123,3,1.0,9,24
+Ravi 2022,Table S2,Regional.OPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,-0.182232612657131,3,0.25,9,15
+Ravi 2022,Table S2,Regional.OPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.0491684194794502,3,0.25,9,15
+Ravi 2022,Table S2,Regional.OPC,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.184362379389277,3,0.25,9,15
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,0.161663999749011,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,0.366938178121575,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,0.183920146502567,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,0.161663999749011,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,0.366938178121575,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,0.183920146502567,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.0126466715266345,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.579883578826819,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.265048960882943,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.0126466715266345,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,0.579883578826819,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,-0.265048960882943,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.14549029397727,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.214693525897567,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,-0.429516504107513,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,-0.14549029397727,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.214693525897567,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,-0.429516504107513,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,-0.0349167231167611,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,-0.0082737353210538,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.0902373471437148,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,-0.0349167231167611,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,-0.0082737353210538,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,-0.0902373471437148,3,0.25,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.699454858158559,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,0.435373361251568,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,-0.214986702227046,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,0.699454858158559,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,0.435373361251568,3,1.0,0,1
+Haley 2024,Article marker example,Hypoxia,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,-0.214986702227046,3,1.0,0,1
+Nature 2025,Article marker examples,Resident traits,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.16214246729033754,3,0.25,2,2
+Nature 2025,Article marker examples,Resident traits,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.5577391448738295,3,0.25,2,2
+Nature 2025,Article marker examples,Resident traits,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.2978702951757172,3,0.25,2,2
+Nature 2025,Article marker examples,Resident traits,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,1.61314321307321,3,1.0,2,2
+Nature 2025,Article marker examples,Resident traits,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.783732394865716,3,1.0,2,2
+Nature 2025,Article marker examples,Resident traits,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.3195731834566285,3,1.0,2,2
+Nature 2025,Article marker examples,Resident traits,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,1.8493768283896102,3,1.0,2,2
+Nature 2025,Article marker examples,Resident traits,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,-0.233848389170004,3,1.0,2,2
+Nature 2025,Article marker examples,Resident traits,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,-0.012498423384164514,3,1.0,2,2
+Nature 2025,Article marker examples,Resident traits,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,2.03385351494259,3,0.25,2,2
+Nature 2025,Article marker examples,Resident traits,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.9940876217061,3,0.25,2,2
+Nature 2025,Article marker examples,Resident traits,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,1.95332377261148,3,0.25,2,2
+Nature 2025,Article marker examples,Resident traits,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.773851516923717,3,0.25,2,2
+Nature 2025,Article marker examples,Resident traits,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,1.34198404278842,3,0.25,2,2
+Nature 2025,Article marker examples,Resident traits,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,1.27278486467746,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.482470443310799,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,-0.2892105649221925,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.15252839780059024,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.7910542254338999,3,1.0,2,2
+Nature 2026,Article marker examples,Resident,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,-0.14148276161286324,3,1.0,2,2
+Nature 2026,Article marker examples,Resident,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.1483228577405585,3,1.0,2,2
+Nature 2026,Article marker examples,Resident,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,1.3134573163713599,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.14784939080813697,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.323241732728363,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,1.786789024463285,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,1.21002874350943,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,1.6968373530552952,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.773851516923717,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,1.34198404278842,3,0.25,2,2
+Nature 2026,Article marker examples,Resident,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,1.27278486467746,3,0.25,2,2
+Nature 2026,Article marker examples,Infiltrating,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.102358635075505,3,1.0,3,3
+Nature 2026,Article marker examples,Infiltrating,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,0.194107962504781,3,1.0,3,3
+Nature 2026,Article marker examples,Infiltrating,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,-0.410902429656547,3,1.0,3,3
+Nature 2026,Article marker examples,Infiltrating,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,0.497638134157582,3,1.0,3,3
+Nature 2026,Article marker examples,Infiltrating,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.962168592084901,3,1.0,3,3
+Nature 2026,Article marker examples,Infiltrating,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,-0.509450035033935,3,1.0,3,3
+Nature 2026,Article marker examples,Infiltrating,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,0.577863173783061,3,0.25,3,3
+Nature 2026,Article marker examples,Infiltrating,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.861416072892311,3,0.25,3,3
+Nature 2026,Article marker examples,Infiltrating,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.0438189833415761,3,0.25,3,3
+Nature 2026,Article marker examples,Infiltrating,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,1.88081578497839,3,0.25,3,3
+Nature 2026,Article marker examples,Infiltrating,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,1.37392531990085,3,0.25,3,3
+Nature 2026,Article marker examples,Infiltrating,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,0.150004200851909,3,0.25,3,3
+Nature 2026,Article marker examples,Infiltrating,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.850966308889715,3,0.25,3,3
+Nature 2026,Article marker examples,Infiltrating,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,1.216491819527855,3,0.25,3,3
+Nature 2026,Article marker examples,Infiltrating,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.16769037532752198,3,0.25,3,3
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P01,-0.207779672279861,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P04,0.0067332683686647,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,False,P06,0.107790089976188,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P01,-0.464773316201132,3,1.0,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P04,3.78396265670923,3,1.0,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D4_ProliferativeCore,True,P06,0.326995278912669,3,1.0,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P01,-0.146535166419051,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P04,0.0375088709831939,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,False,P06,0.154844656196117,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P01,0.67671392517921,3,0.25,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P04,3.78833138930808,3,0.25,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D3_ReactiveIFN|D6_FibroticECM,True,P06,0.391810932035104,3,0.25,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P01,-0.176168532590261,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P04,0.184436611904875,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,False,P06,0.0871087329559472,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P01,1.14820546390277,3,0.25,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P04,0.527953806095286,3,0.25,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L1|Across_domains|Proliferation|D4_ProliferativeCore|D6_FibroticECM,True,P06,0.0871087329559472,3,0.25,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P01,0.129890708885229,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P04,0.142127645727186,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,False,P06,-0.0651814181092885,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P01,1.19221872362541,3,1.0,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P04,2.67134416795926,3,1.0,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D4_ProliferativeCore|Proliferation|Mal_only|Mye_high,True,P06,-0.0651814181092885,3,1.0,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P01,0.657607626112976,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P04,-0.083159536509406,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,False,P06,0.463348388336505,3,1.0,2,4
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P01,2.0544534116557,3,1.0,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P04,-0.0350731297261426,3,1.0,2,2
+Nature 2026,Article marker examples,Stress and angiogenic,L2|D6_FibroticECM|Proliferation|Mal_only|Mye_high,True,P06,1.04036903507663,3,1.0,2,2

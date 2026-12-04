@@ -1,0 +1,682 @@
+program,gene
+Neuron,SNAP25
+Neuron,SYT1
+Neuron,VSNL1
+Neuron,SLC17A7
+Neuron,RTN1
+Neuron,NRGN
+Neuron,TAGLN3
+Neuron,CCK
+Neuron,CHN1
+Neuron,ENC1
+Neuron,STMN2
+Neuron,DNM1
+Neuron,UCHL1
+Neuron,NEFL
+Neuron,OLFM1
+Neuron,SYN1
+Neuron,SYN2
+Neuron,CHGA
+Neuron,STXBP1
+Neuron,BASP1
+Neuron,GNG3
+Neuron,NAPB
+Neuron,YWHAH
+Neuron,SERPINI1
+Neuron,BEX1
+Neuron,SNCA
+Neuron,LY6H
+Neuron,PHYHIP
+Neuron,ATP1A3
+Neuron,ATP6V1G2
+Neuron,NSF
+Neuron,THY1
+Neuron,ATP1B1
+Neuron,SYP
+Neuron,TSPAN7
+Neuron,TUBB2A
+Neuron,PRKAR1B
+Neuron,TMEM59L
+Neuron,CALM3
+Neuron,NPTXR
+Neuron,TMEM130
+Neuron,MEG3
+Neuron,NELL2
+Neuron,HPCA
+Neuron,IDS
+Neuron,AK5
+Neuron,ENO2
+Neuron,NCDN
+Neuron,SNCB
+Neuron,CRYM
+Vasc,VWF
+Vasc,COL4A1
+Vasc,COL4A2
+Vasc,PDGFRB
+Vasc,COL1A2
+Vasc,ENG
+Vasc,FN1
+Vasc,RGS5
+Vasc,COL18A1
+Vasc,COL3A1
+Vasc,BGN
+Vasc,ITM2A
+Vasc,CLDN5
+Vasc,HSPG2
+Vasc,ESAM
+Vasc,MGP
+Vasc,MYL9
+Vasc,NDUFA4L2
+Vasc,DCN
+Vasc,IGFBP4
+Vasc,EGFL7
+Vasc,ITGA1
+Vasc,ANGPT2
+Vasc,GNG11
+Vasc,NOTCH3
+Vasc,COL1A1
+Vasc,CTGF
+Vasc,NID1
+Vasc,TAGLN
+Vasc,ACTA2
+Vasc,IGFBP7
+Vasc,PECAM1
+Vasc,PLVAP
+Vasc,AGRN
+Vasc,A2M
+Vasc,SERPINH1
+Vasc,CD93
+Vasc,ITGB1
+Vasc,MYH9
+Vasc,MCAM
+Vasc,APOLD1
+Vasc,HIGD1B
+Vasc,MIR4435-2HG
+Vasc,SPARC
+Vasc,EPAS1
+Vasc,LAMA4
+Vasc,IFI27
+Vasc,FSTL1
+Vasc,CYTOR
+Vasc,CD248
+MES.Hyp (malig.),VEGFA
+MES.Hyp (malig.),NDRG1
+MES.Hyp (malig.),ADM
+MES.Hyp (malig.),IGFBP5
+MES.Hyp (malig.),MT1X
+MES.Hyp (malig.),SLC2A1
+MES.Hyp (malig.),BNIP3
+MES.Hyp (malig.),PGK1
+MES.Hyp (malig.),ANGPTL4
+MES.Hyp (malig.),HILPDA
+MES.Hyp (malig.),ERO1A
+MES.Hyp (malig.),NRN1
+MES.Hyp (malig.),AKAP12
+MES.Hyp (malig.),LGALS3
+MES.Hyp (malig.),SLC2A3
+MES.Hyp (malig.),LDHA
+MES.Hyp (malig.),ENO2
+MES.Hyp (malig.),GAPDH
+MES.Hyp (malig.),FAM162A
+MES.Hyp (malig.),CA12
+MES.Hyp (malig.),DDIT4
+MES.Hyp (malig.),LOX
+MES.Hyp (malig.),IGFBP3
+MES.Hyp (malig.),S100A10
+MES.Hyp (malig.),SERPINE1
+MES.Hyp (malig.),IGFBP2
+MES.Hyp (malig.),NUPR1
+MES.Hyp (malig.),ENO1
+MES.Hyp (malig.),CAV1
+MES.Hyp (malig.),HSPA1B
+MES.Hyp (malig.),MT2A
+MES.Hyp (malig.),PLOD2
+MES.Hyp (malig.),BNIP3L
+MES.Hyp (malig.),CA9
+MES.Hyp (malig.),CXCL8
+MES.Hyp (malig.),DNAJB1
+MES.Hyp (malig.),BHLHE40
+MES.Hyp (malig.),PLIN2
+MES.Hyp (malig.),CHPF
+MES.Hyp (malig.),HMOX1
+MES.Hyp (malig.),HSPA1A
+MES.Hyp (malig.),ARRDC3
+MES.Hyp (malig.),HSPA5
+MES.Hyp (malig.),SPP1
+MES.Hyp (malig.),UPP1
+MES.Hyp (malig.),ZNF395
+MES.Hyp (malig.),ARL4C
+MES.Hyp (malig.),HK2
+MES.Hyp (malig.),GLUL
+Mac,C1QB
+Mac,C1QA
+Mac,FCER1G
+Mac,C1QC
+Mac,LAPTM5
+Mac,CD14
+Mac,CD74
+Mac,SRGN
+Mac,AIF1
+Mac,FCGR3A
+Mac,TYROBP
+Mac,HLA-DRB1
+Mac,CSF1R
+Mac,HLA-DRA
+Mac,TREM2
+Mac,APOC1
+Mac,C3
+Mac,HAMP
+Mac,ITGB2
+Mac,VSIG4
+Mac,ALOX5AP
+Mac,FCGBP
+Mac,SPP1
+Mac,CD163
+Mac,HLA-DPA1
+Mac,CD68
+Mac,S100A8
+Mac,HLA-DRB5
+Mac,MS4A6A
+Mac,RGS1
+Mac,RNASET2
+Mac,S100A9
+Mac,HLA-DPB1
+Mac,CTSS
+Mac,SLCO2B1
+Mac,CD53
+Mac,CTSC
+Mac,HLA-DMB
+Mac,CHI3L1
+Mac,HLA-DQB1
+Mac,S100A11
+Mac,SLC2A5
+Mac,A2M
+Mac,EFEMP1
+Mac,GPNMB
+Mac,HLA-DQA1
+Mac,LILRB4
+Mac,STAB1
+Mac,VAMP8
+Mac,IBSP
+Oligo,PLP1
+Oligo,MAG
+Oligo,CLDND1
+Oligo,TF
+Oligo,CLDN11
+Oligo,ENPP2
+Oligo,CNP
+Oligo,ERMN
+Oligo,PPP1R14A
+Oligo,TMEM144
+Oligo,MOG
+Oligo,RNASE1
+Oligo,SELENOP
+Oligo,CNTN2
+Oligo,MAL
+Oligo,MBP
+Oligo,PTGDS
+Oligo,MOBP
+Oligo,CARNS1
+Oligo,EVI2A
+Oligo,CNDP1
+Oligo,ANLN
+Oligo,EDIL3
+Oligo,LHPP
+Oligo,PIP4K2A
+Oligo,SEPT4
+Oligo,UGT8
+Oligo,APLP1
+Oligo,HSPA2
+Oligo,MYRF
+Oligo,GSN
+Oligo,QDPR
+Oligo,SLAIN1
+Oligo,KLK6
+Oligo,SCD
+Oligo,ABCA2
+Oligo,PLA2G16
+Oligo,APOD
+Oligo,PLLP
+Oligo,AMER2
+Oligo,ELOVL1
+Oligo,NKX6-2
+Oligo,PLEKHH1
+Oligo,OPALIN
+Oligo,SLC44A1
+Oligo,SPP1
+Oligo,BCAS1
+Oligo,CSRP1
+Oligo,HHIP
+Oligo,LINC00844
+MES (malig.),EFEMP1
+MES (malig.),CHI3L1
+MES (malig.),CD44
+MES (malig.),C1R
+MES (malig.),MGST1
+MES (malig.),LTF
+MES (malig.),ANXA1
+MES (malig.),C1S
+MES (malig.),CHI3L2
+MES (malig.),SOD2
+MES (malig.),AQP1
+MES (malig.),TNC
+MES (malig.),ID3
+MES (malig.),MAOB
+MES (malig.),CCL2
+MES (malig.),CP
+MES (malig.),F3
+MES (malig.),MAN1C1
+MES (malig.),NAMPT
+MES (malig.),S100A10
+MES (malig.),AL049839.2
+MES (malig.),ATP1B2
+MES (malig.),C3
+MES (malig.),CLU
+MES (malig.),GAP43
+MES (malig.),SERPING1
+MES (malig.),RCAN1
+MES (malig.),ZFP36
+MES (malig.),ACTN1
+MES (malig.),GJA1
+MES (malig.),IGFBP7
+MES (malig.),LRIG1
+MES (malig.),S100A6
+MES (malig.),NTRK2
+MES (malig.),SOCS3
+MES (malig.),WLS
+MES (malig.),FOS
+MES (malig.),EMP1
+MES (malig.),KCNN3
+MES (malig.),MAPK4
+MES (malig.),SCARA3
+MES (malig.),VIM
+MES (malig.),PDPN
+MES (malig.),NNMT
+MES (malig.),TRIM47
+MES (malig.),EFEMP1
+MES (malig.),CHI3L1
+MES (malig.),CD44
+MES (malig.),C1R
+MES (malig.),MGST1
+Prolif.Metab (malig.),GGCX
+Prolif.Metab (malig.),LRRC75A
+Prolif.Metab (malig.),IQCK
+Prolif.Metab (malig.),TRA2A
+Prolif.Metab (malig.),CTNNB1
+Prolif.Metab (malig.),HNRNPH1
+Prolif.Metab (malig.),SYNC
+Prolif.Metab (malig.),ATP1B1
+Prolif.Metab (malig.),C1orf56
+Prolif.Metab (malig.),GOLIM4
+Prolif.Metab (malig.),PHKG1
+Prolif.Metab (malig.),AC018557.1
+Prolif.Metab (malig.),ARGLU1
+Prolif.Metab (malig.),ACOT13
+Prolif.Metab (malig.),GATC
+Prolif.Metab (malig.),LIG3
+Prolif.Metab (malig.),CCDC152
+Prolif.Metab (malig.),NME7
+Prolif.Metab (malig.),STARD7
+Prolif.Metab (malig.),EIF2S3
+Prolif.Metab (malig.),EIF5A
+Prolif.Metab (malig.),KIF21A
+Prolif.Metab (malig.),MAP3K12
+Prolif.Metab (malig.),SLC16A1
+Prolif.Metab (malig.),SOX9
+Prolif.Metab (malig.),YWHAG
+Prolif.Metab (malig.),AC009133.1
+Prolif.Metab (malig.),CDC42SE1
+Prolif.Metab (malig.),F3
+Prolif.Metab (malig.),HEPN1
+Prolif.Metab (malig.),MMACHC
+Prolif.Metab (malig.),PPP1CB
+Prolif.Metab (malig.),SUMF2
+Prolif.Metab (malig.),TP53
+Prolif.Metab (malig.),AC011603.2
+Prolif.Metab (malig.),ARPC4
+Prolif.Metab (malig.),BEST1
+Prolif.Metab (malig.),CNTD1
+Prolif.Metab (malig.),CTBP1
+Prolif.Metab (malig.),FGD5-AS1
+Prolif.Metab (malig.),MARCKS
+Prolif.Metab (malig.),MSH6
+Prolif.Metab (malig.),PAQR3
+Prolif.Metab (malig.),PDGFA
+Prolif.Metab (malig.),RAB6A
+Prolif.Metab (malig.),RPL23
+Prolif.Metab (malig.),SPTBN1
+Prolif.Metab (malig.),ZBTB18
+Prolif.Metab (malig.),AC092069.1
+MES.Ast (malig.),METTL7B
+MES.Ast (malig.),GPC1
+MES.Ast (malig.),CXCL14
+MES.Ast (malig.),LPL
+MES.Ast (malig.),MOXD1
+MES.Ast (malig.),POSTN
+MES.Ast (malig.),RCAN1
+MES.Ast (malig.),TNFRSF12A
+MES.Ast (malig.),FABP5
+MES.Ast (malig.),FABP7
+MES.Ast (malig.),HOPX
+MES.Ast (malig.),MT2A
+MES.Ast (malig.),PDLIM4
+MES.Ast (malig.),PTN
+MES.Ast (malig.),F3
+MES.Ast (malig.),GAP43
+MES.Ast (malig.),KCNF1
+MES.Ast (malig.),KLHDC8A
+MES.Ast (malig.),LGALS3
+MES.Ast (malig.),PDPN
+MES.Ast (malig.),SERPINE1
+MES.Ast (malig.),FJX1
+MES.Ast (malig.),SCG2
+MES.Ast (malig.),SPOCD1
+MES.Ast (malig.),AGT
+MES.Ast (malig.),CHI3L1
+MES.Ast (malig.),CHPF
+MES.Ast (malig.),DNAJB1
+MES.Ast (malig.),ELOVL2
+MES.Ast (malig.),GADD45A
+MES.Ast (malig.),GDF15
+MES.Ast (malig.),IGFBP2
+MES.Ast (malig.),IGFBP3
+MES.Ast (malig.),LMO2
+MES.Ast (malig.),LZTS1
+MES.Ast (malig.),MT3
+MES.Ast (malig.),NAMPT
+MES.Ast (malig.),PLA2G5
+MES.Ast (malig.),RAMP1
+MES.Ast (malig.),S100A16
+MES.Ast (malig.),SLC6A11
+MES.Ast (malig.),SLN
+MES.Ast (malig.),TMEM158
+MES.Ast (malig.),TTYH3
+MES.Ast (malig.),EMP1
+MES.Ast (malig.),JAG1
+MES.Ast (malig.),HMGA1
+MES.Ast (malig.),CCL2
+MES.Ast (malig.),COL9A3
+MES.Ast (malig.),ZYX
+Reactive.Ast,MGST1
+Reactive.Ast,S100A13
+Reactive.Ast,FXYD1
+Reactive.Ast,MT1M
+Reactive.Ast,MT1E
+Reactive.Ast,S100A1
+Reactive.Ast,SLC1A2
+Reactive.Ast,ADIRF
+Reactive.Ast,AGT
+Reactive.Ast,CLU
+Reactive.Ast,DTNA
+Reactive.Ast,HLA-DRA
+Reactive.Ast,LINC00844
+Reactive.Ast,PTGDS
+Reactive.Ast,AHCYL1
+Reactive.Ast,AQP4
+Reactive.Ast,CSRP1
+Reactive.Ast,FAM107A
+Reactive.Ast,GJA1
+Reactive.Ast,GSN
+Reactive.Ast,HLA-DPB1
+Reactive.Ast,HLA-DRB1
+Reactive.Ast,IFITM3
+Reactive.Ast,METTL7A
+Reactive.Ast,MYBPC1
+Reactive.Ast,S100A10
+Reactive.Ast,AL078639.1
+Reactive.Ast,ATP1A2
+Reactive.Ast,ATP1B2
+Reactive.Ast,CD44
+Reactive.Ast,CD74
+Reactive.Ast,CPE
+Reactive.Ast,GFAP
+Reactive.Ast,IFITM2
+Reactive.Ast,LGALS3
+Reactive.Ast,MBP
+Reactive.Ast,MT1F
+Reactive.Ast,MT1G
+Reactive.Ast,NTRK2
+Reactive.Ast,PLPP3
+Reactive.Ast,S100A6
+Reactive.Ast,SEC62
+Reactive.Ast,SLC1A3
+Reactive.Ast,SPARC
+Reactive.Ast,ECEL1
+Reactive.Ast,CHI3L1
+Reactive.Ast,AQP1
+NPC (malig.),INA
+NPC (malig.),NELL2
+NPC (malig.),NEUROD2
+NPC (malig.),NSG2
+NPC (malig.),SYT4
+NPC (malig.),ZBTB18
+NPC (malig.),CDK5R1
+NPC (malig.),DCX
+NPC (malig.),NSG1
+NPC (malig.),RUNX1T1
+NPC (malig.),STMN2
+NPC (malig.),BASP1
+NPC (malig.),BHLHE22
+NPC (malig.),CAMK2B
+NPC (malig.),CXADR
+NPC (malig.),LY6H
+NPC (malig.),NREP
+NPC (malig.),RAB3A
+NPC (malig.),REEP1
+NPC (malig.),SNAP25
+NPC (malig.),SYT1
+NPC (malig.),TUBB4A
+NPC (malig.),UCHL1
+NPC (malig.),ATP1A3
+NPC (malig.),PCP4
+NPC (malig.),KIF21B
+NPC (malig.),EPHA5
+NPC (malig.),CAMKV
+NPC (malig.),RPRM
+NPC (malig.),CDKN2D
+NPC (malig.),MARCH4
+NPC (malig.),STX1A
+NPC (malig.),TUBB3
+NPC (malig.),MPPED1
+NPC (malig.),SCN3B
+NPC (malig.),TMEM35A
+NPC (malig.),BCL11A
+NPC (malig.),OLFM1
+NPC (malig.),EPHA4
+NPC (malig.),STMN4
+NPC (malig.),CD24
+NPC (malig.),GNAO1
+NPC (malig.),SEPT3
+NPC (malig.),TUBB2A
+NPC (malig.),MLLT11
+NPC (malig.),JPT1
+NPC (malig.),ENC1
+NPC (malig.),STMN1
+NPC (malig.),DPYSL3
+InflammatoryMac,CCL2
+InflammatoryMac,CCL3
+InflammatoryMac,CCL4
+InflammatoryMac,CCL4L2
+InflammatoryMac,DNAJB1
+InflammatoryMac,EGR1
+InflammatoryMac,IL1B
+InflammatoryMac,NR4A1
+InflammatoryMac,CD83
+InflammatoryMac,FOS
+InflammatoryMac,BTG2
+InflammatoryMac,CCL3L1
+InflammatoryMac,CH25H
+InflammatoryMac,CXCL10
+InflammatoryMac,CYR61
+InflammatoryMac,DUSP1
+InflammatoryMac,GBP1
+InflammatoryMac,HSPA1A
+InflammatoryMac,HSPA1B
+InflammatoryMac,HSPA6
+InflammatoryMac,HSPH1
+InflammatoryMac,IER2
+InflammatoryMac,IER5
+InflammatoryMac,IRF1
+InflammatoryMac,JUN
+InflammatoryMac,JUNB
+InflammatoryMac,RGS1
+InflammatoryMac,ZFP36
+InflammatoryMac,AHRR
+InflammatoryMac,EGR3
+InflammatoryMac,CLPTM1L
+InflammatoryMac,TAP1
+InflammatoryMac,STAT1
+InflammatoryMac,SERPINE1
+InflammatoryMac,EXOC3-AS1
+InflammatoryMac,GADD45B
+InflammatoryMac,SEZ6L
+InflammatoryMac,IGFBP3
+InflammatoryMac,ATF3
+InflammatoryMac,SLPI
+InflammatoryMac,ROPN1L
+InflammatoryMac,GPX3
+InflammatoryMac,AZGP1
+InflammatoryMac,WARS
+InflammatoryMac,CCDC127
+InflammatoryMac,G0S2
+InflammatoryMac,PLAUR
+InflammatoryMac,VGF
+InflammatoryMac,CD14
+InflammatoryMac,APLNR
+Chromatin.reg (malig.),ATRX
+Chromatin.reg (malig.),BPTF
+Chromatin.reg (malig.),ZBTB20
+Chromatin.reg (malig.),ANKRD12
+Chromatin.reg (malig.),CCDC88A
+Chromatin.reg (malig.),EIF5B
+Chromatin.reg (malig.),HBA2
+Chromatin.reg (malig.),MAN1A2
+Chromatin.reg (malig.),NFIX
+Chromatin.reg (malig.),DST
+Chromatin.reg (malig.),HBA1
+Chromatin.reg (malig.),HBB
+Chromatin.reg (malig.),NEAT1
+Chromatin.reg (malig.),NFIC
+Chromatin.reg (malig.),TTC3
+Chromatin.reg (malig.),ZC3H13
+Chromatin.reg (malig.),AKAP9
+Chromatin.reg (malig.),CCNI
+Chromatin.reg (malig.),GOLGA4
+Chromatin.reg (malig.),HIST1H4C
+Chromatin.reg (malig.),KMT2E
+Chromatin.reg (malig.),MTRNR2L12
+Chromatin.reg (malig.),MTRNR2L8
+Chromatin.reg (malig.),PPIG
+Chromatin.reg (malig.),PRRC2C
+Chromatin.reg (malig.),ELAVL3
+Chromatin.reg (malig.),MAP4K4
+Chromatin.reg (malig.),NFIB
+Chromatin.reg (malig.),PLCG2
+Chromatin.reg (malig.),PLEKHA4
+Chromatin.reg (malig.),RSF1
+Chromatin.reg (malig.),SPECC1
+Chromatin.reg (malig.),TCAF1
+Chromatin.reg (malig.),APC
+Chromatin.reg (malig.),ARHGAP5
+Chromatin.reg (malig.),BRD4
+Chromatin.reg (malig.),EEA1
+Chromatin.reg (malig.),GOLGB1
+Chromatin.reg (malig.),KTN1
+Chromatin.reg (malig.),NCOR1
+Chromatin.reg (malig.),NFIA
+Chromatin.reg (malig.),PCDH9
+Chromatin.reg (malig.),SLPI
+Chromatin.reg (malig.),SOX4
+Chromatin.reg (malig.),TCF4
+Chromatin.reg (malig.),VCAN
+Chromatin.reg (malig.),ZNF91
+OPC (malig.),SIRT2
+OPC (malig.),SOX10
+OPC (malig.),BCAN
+OPC (malig.),BCAS1
+OPC (malig.),GPR17
+OPC (malig.),PLP1
+OPC (malig.),MBP
+OPC (malig.),OLIG1
+OPC (malig.),OLIG2
+OPC (malig.),SCRG1
+OPC (malig.),SOX8
+OPC (malig.),CNP
+OPC (malig.),TUBB4A
+OPC (malig.),DLL3
+OPC (malig.),HES6
+OPC (malig.),MARCKSL1
+OPC (malig.),SLC44A1
+OPC (malig.),VCAN
+OPC (malig.),AC009041.2
+OPC (malig.),CLDN11
+OPC (malig.),DBI
+OPC (malig.),ERBB3
+OPC (malig.),FIBIN
+OPC (malig.),GNB4
+OPC (malig.),S100B
+OPC (malig.),SNX22
+OPC (malig.),TCF12
+OPC (malig.),TSC22D4
+OPC (malig.),TTYH1
+OPC (malig.),MYRF
+OPC (malig.),PLPPR1
+OPC (malig.),PTPRZ1
+OPC (malig.),SMOC1
+OPC (malig.),CADM2
+OPC (malig.),CNTN1
+OPC (malig.),CSPG5
+OPC (malig.),ETV1
+OPC (malig.),FXYD6
+OPC (malig.),HMGB2
+OPC (malig.),MAG
+OPC (malig.),PTN
+OPC (malig.),SCD5
+OPC (malig.),TNR
+OPC (malig.),TNS3
+OPC (malig.),TSPAN7
+OPC (malig.),UGT8
+OPC (malig.),AC008080.4
+OPC (malig.),ANP32B
+AC (malig.),BCAN
+AC (malig.),MYBPC1
+AC (malig.),S100B
+AC (malig.),ALDOC
+AC (malig.),AQP1
+AC (malig.),TTYH1
+AC (malig.),ATP1A2
+AC (malig.),AQP4
+AC (malig.),TSC22D4
+AC (malig.),GPR37L1
+AC (malig.),MLC1
+AC (malig.),C1orf61
+AC (malig.),CST3
+AC (malig.),NDRG2
+AC (malig.),LINC00844
+AC (malig.),PLP1
+AC (malig.),FADS2
+AC (malig.),HEPACAM
+AC (malig.),SLC1A2
+AC (malig.),FAM107A
+AC (malig.),GFAP
+AC (malig.),GJA1
+AC (malig.),HES6
+AC (malig.),ID3
+AC (malig.),METTL7A
+AC (malig.),DDR1
+AC (malig.),ADCYAP1R1
+AC (malig.),ADGRG1
+AC (malig.),AGT
+AC (malig.),FAM181B
+AC (malig.),HOPX
+AC (malig.),MBP
+AC (malig.),RGMA
+AC (malig.),CSPG5
+AC (malig.),ENHO
+AC (malig.),CKB
+AC (malig.),CRISPLD1
+AC (malig.),EDNRB
+AC (malig.),GATM
+AC (malig.),ITM2C
+AC (malig.),PTN
+AC (malig.),SLC1A3
