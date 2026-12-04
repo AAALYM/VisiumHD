@@ -1,0 +1,11 @@
+domain,state,weighting,paired_sections,positive_sections,nonzero_sections,median_far_minus_near,descriptive_sign_p
+D1_HypoxicCore,Hypoxia_Stress,UMI,3,0,3,-0.0878408164537004,0.25
+D1_HypoxicCore,Hypoxia_Stress,equal_anchor,3,1,3,-0.06684662088750021,1.0
+D3_ReactiveIFN,IFN_Response,UMI,4,1,4,-0.1748904433790731,0.625
+D3_ReactiveIFN,IFN_Response,equal_anchor,4,1,4,-0.09395670050788009,0.625
+D4_ProliferativeCore,Proliferation,UMI,3,0,3,-0.10426036763803478,0.25
+D4_ProliferativeCore,Proliferation,equal_anchor,3,0,3,-0.0698638106432827,0.25
+D6_FibroticECM,Injury_Reactive,UMI,4,1,4,-0.26171534094510496,0.625
+D6_FibroticECM,Injury_Reactive,equal_anchor,4,0,4,-0.28757813657254655,0.125
+D6_FibroticECM,Proliferation,UMI,4,0,3,-0.1677316533910971,0.25
+D6_FibroticECM,Proliferation,equal_anchor,4,1,3,-0.16324811396245045,1.0

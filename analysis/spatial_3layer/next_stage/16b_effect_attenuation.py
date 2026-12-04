@@ -7,8 +7,12 @@ from scipy.stats import t
 
 
 def run(a):
+    # The public archive uses XZ for the large patient-level table.
     de=pd.read_csv(a.in_dir/"compartment_de.csv.gz")
-    p=pd.read_csv(a.in_dir/"compartment_patient_effects.csv.gz")
+    patient_path=a.in_dir/"compartment_patient_effects.csv.gz"
+    if not patient_path.exists():
+        patient_path=a.in_dir/"compartment_patient_effects.csv.xz"
+    p=pd.read_csv(patient_path)
     old=pd.read_csv(a.phase2)
     names={"FCGBP","CD74","SERPINE1","SPP1","ISG15"}|set(old.loc[old.candidate & old.min_cells.eq(30),"gene"])
     d=de[de.gene.isin(names)].copy()

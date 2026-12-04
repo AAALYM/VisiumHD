@@ -1,0 +1,5 @@
+histology,reference,paired_tumors,exclude_frozen_markers,genes,spearman_rho
+CTmvp-reference-histology,CT-reference-histology,9,False,10796,0.1409933288845406
+CTmvp-reference-histology,CT-reference-histology,9,True,10460,0.13703901401203197
+CTpan-reference-histology,CT-reference-histology,8,False,10796,0.13599237616947474
+CTpan-reference-histology,CT-reference-histology,8,True,10460,0.13415817847552464

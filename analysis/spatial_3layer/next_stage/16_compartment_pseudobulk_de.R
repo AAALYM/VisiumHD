@@ -3,8 +3,13 @@
 suppressPackageStartupMessages(library(DESeq2))
 a <- commandArgs(trailingOnly=TRUE)
 o <- a[1]
-labels <- read.csv(file.path(o,"pseudobulk_libraries.local.csv"))
-x <- as.matrix(read.csv(gzfile(file.path(o,"pseudobulk_counts.local.csv.gz")),row.names=1,check.names=FALSE))
+# Read directly from either the local intermediate or the published aggregate.
+labels_file <- file.path(o, "pseudobulk_libraries.local.csv")
+counts_file <- file.path(o, "pseudobulk_counts.local.csv.gz")
+if (!file.exists(labels_file)) labels_file <- file.path(o, "pseudobulk_libraries.csv")
+if (!file.exists(counts_file)) counts_file <- file.path(o, "pseudobulk_counts.csv.gz")
+labels <- read.csv(labels_file)
+x <- as.matrix(read.csv(gzfile(counts_file),row.names=1,check.names=FALSE))
 excluded <- readLines("analysis/spatial_3layer/outputs/part1_cell_atlas/exclude_malignant_genes.txt")
 x <- x[!rownames(x) %in% excluded,,drop=FALSE]
 stopifnot(all(is.finite(x)),all(x>=0),all(x==floor(x)))

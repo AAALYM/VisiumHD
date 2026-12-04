@@ -10,6 +10,10 @@
 
 `15_build_compartment_counts.py` 从原始 2 µm 表达格重建全细胞、核内、剔除界面及随机剔除同格数的整数计数。`15b_compartment_libraries.py` 以共同基因核对历史 H5AD，并生成患者级合并计数。H5AD 是细胞表达矩阵的保存格式。`16_compartment_pseudobulk_de.R` 使用 DESeq2 做患者配对差异分析，沿用第二阶段的基因筛选及细胞数门槛。患者配对是在同一患者内先比较两组，再估计总体差异。`16b_effect_attenuation.py` 在同一批细胞和患者上比较剔除界面前后的效应。
 
+`16c_continuous_contact.R` 把接触髓系细胞的总比例和其中处于增殖态的比例分别建模。它沿用冻结的 50 µm 空间半径及其直径作为空间分块尺度，用同一空间块内的联合波动估计标准误。
+
 ## 距离和外部对照
 
 `17_plot_phase3.R` 对同时覆盖三个距离带的同一批细胞绘图，按权重方式分面。`18a_extract_published_programs.py`、`18_external_program_review.py` 核对 Greenwald 2024、Ravi 2022 的作者基因程序，以及其他文献的具名标记，并记录与冻结打分基因的重叠。`19_spatial_null_support.py` 计算保持局部空间结构的置换支持度。
+
+`17b_paired_distance_summary.py` 保留两面的独立拟合和条件区间，将每位患者的最远带减最靠近带，再以精确符号检验描述患者间方向一致性。该检验只用增减方向。`18b_ivygap_histology.py` 读取 [Ivy GAP GSE107559](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107559)，在同一肿瘤内对比微血管增殖区或坏死周缘组织与普通肿瘤细胞区，再比较基因效应排序。Ivy GAP 是公开的胶质母细胞瘤病理图谱。

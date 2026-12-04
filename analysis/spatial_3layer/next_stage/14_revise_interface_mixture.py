@@ -190,6 +190,9 @@ def run(a):
         a.out/"mixture_weight_sensitivity.csv")
     pd.DataFrame(delta,columns=["section_id","domain","state","band","weighting","delta_alpha","old_mass",
         "corrected_mass","old_corrected_cor"]).to_csv(a.out/"mixture_formula_comparison.csv",index=False)
+    # An exact depth match in all bands can leave no usable anchors.
+    if not effects:
+        return
     d=pd.concat(effects,ignore_index=True)
     d.to_csv(a.out/"patient_effects_v2.csv.gz",index=False)
     d.groupby(["domain","state","band","weighting","gene_id","gene"]).residual_CPM.agg(
