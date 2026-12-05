@@ -1,13 +1,22 @@
 param(
     [Parameter(Mandatory = $true)][string]$PrivateRoot,
     [Parameter(Mandatory = $true)][string]$RscriptExe,
-    [Parameter(Mandatory = $true)][string]$PreservationScript
+    [Parameter(Mandatory = $true)][string]$PreservationScript,
+    [string]$WaitForQc
 )
 
 # --- Resolve and validate the private Phase 5 input root ---
 $PrivateRoot = (Resolve-Path -LiteralPath $PrivateRoot).Path
 $PreservationScript = (Resolve-Path -LiteralPath $PreservationScript).Path
 if (-not (Test-Path -LiteralPath $RscriptExe -PathType Leaf)) { throw "Rscript executable not found." }
+
+# --- Optionally wait for an already-running preservation fold before starting the queue ---
+if ($WaitForQc) {
+    while (-not (Test-Path -LiteralPath $WaitForQc -PathType Leaf)) {
+        Start-Sleep -Seconds 15
+    }
+    Write-Output "The active fold has written its QC output; starting the remaining queue."
+}
 
 # --- Run each centered size-25 LOSO network once, in a single sequential queue ---
 $completed = 0
