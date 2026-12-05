@@ -23,6 +23,7 @@
 - 固定 Proliferation 状态完整 LOSO 支持不足，但已在 3 个达标训练切片上运行描述性网络（平衡后 255 个 metacell、3,739 个训练基因）。中心化拟合无非灰模块；不中心化 6 模块只记录为敏感性结果。留出切片只有 3 个 metacell，留出验证/模块保留度按任务门槛为 `BLOCKED`。基因筛选、软阈值选择和模块发现只使用训练切片，没有用留出患者训练。
 - Task32 的 Phase4 DE fold 不完整，髓系 cNMF usage 缺失；没有 NicheNet 输出。缺项均保留为缺失状态。
 - Task32 输入审计补充：对 Phase4 `cnmf_any4`、`cnmf_final`、`cnmf_seed2` 的 18 个 `fold_usage.local.parquet` 按 `(sample_id, cell_id)` 与恶性/髓系规范细胞表逐一核对；18 个文件均只匹配恶性细胞键，髓系匹配数为 0。不同文件纳入的恶性细胞数为 82,409 或 154,938。因此当前可用于样本内 usage–WGCNA 分数对照的是恶性谱系；不把髓系文献程序评分误称为髓系 cNMF usage。
+- 已公开恶性 Task32 的逐切片 Spearman 关联汇总：40 个模块–程序组合来自 5 个有模块的网络 fold；每个区段的相关单独计算后汇总，留出相关与训练切片中位相关分别报告。公开表不含 `section_id` 或 cell key，局部原始相关表保留在私有输出目录。
 - Task36 D4/D6 每域匹配 metacell 支持为零，六 fold 全部 `BLOCKED`。
 - Task33–35 是有限切片上的预测/关联汇总，不支持因果表述；公开结果不声称单细胞数量等于独立样本量。
 

@@ -20,7 +20,7 @@
 
 ## Task 32：交叉证据
 
-已将恶性 WGCNA 模块与同 fold cNMF、可用的留一 DE 以及核验过的文献程序库对照。恶性 cNMF 六 fold 均可用；Phase4 DE 仅覆盖部分训练/留出对照。髓系没有可与模块对应的 cNMF usage 矩阵，故记为缺失。可用资源的模块重叠统计见 [`task32_evidence_summary.csv`](results_phase5/task32_evidence_summary.csv)。这些来源存在基因选择和数据历史重叠，属于描述性互证，不是独立验证。未检测到 NicheNet 输出。
+已将恶性 WGCNA 模块与同 fold cNMF、可用的留一 DE 以及核验过的文献程序库对照。恶性 cNMF 六 fold 均可用；Phase4 DE 仅覆盖部分训练/留出对照。髓系没有可与模块对应的 cNMF usage 矩阵，故记为缺失。可用资源的模块重叠统计见 [`task32_evidence_summary.csv`](results_phase5/task32_evidence_summary.csv)。此外，5 个有恶性非灰模块的 fold 均有逐切片 cNMF usage–WGCNA 分数相关；按 40 个模块–程序组合汇总的 Spearman rho 中位数为：全部切片 0.015、留出切片 0.063、训练切片 0.024，整体相关较弱。相关先按切片计算再作汇总，没有把细胞合并后计算单一相关；结果见 [`task32_score_correlation_summary.csv`](results_phase5/task32_score_correlation_summary.csv)。这些来源存在基因选择和数据历史重叠，属于描述性互证，不是独立验证。未检测到 NicheNet 输出。
 
 ## Task 33：空间预测关联
 

@@ -12,6 +12,7 @@ These tables and PNGs are aggregate outputs made from the private Phase 4/5 work
 - `mode_alignment_summary.csv`: gene-set and fixed-score agreement between centered and uncentered networks.
 - `task31_compartment_summary.csv`: same-cell fixed-loading scores across retained/random, whole-cell, and nuclear matrices for all folds with non-grey modules: five malignant and six myeloid. Malignant Fold_01 has no non-grey module and is therefore not projected.
 - `task32_evidence_summary.csv`: cNMF, DE, and literature-resource availability with aggregate gene-overlap statistics.
+- `task32_score_correlation_summary.csv`: per-section cNMF usage–WGCNA score correlations summarized across anonymous sections, with held-out and training sections shown separately; only malignant cNMF usage was available.
 - `task33_spatial_model_summary.csv`: fold-specific M0–M4 held-out predictive metrics.
 - `task34_spatial_effects_summary.csv`: patient-level spatial block model coefficient summaries by fold.
 - `task35_interaction_summary.csv`: aggregate ligand–receptor, module membership, and paired-DE evidence.

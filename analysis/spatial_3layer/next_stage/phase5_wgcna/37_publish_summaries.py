@@ -166,6 +166,41 @@ def build_task32_summary(base: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def build_task32_score_correlation_summary(base: Path) -> pd.DataFrame:
+    """Summarize per-section cNMF-to-WGCNA correlations without section identifiers."""
+    rows = []
+    folders = list_folds(base, "malignant")
+    section_to_fold = {
+        folder.name.split("_")[1]: f"Fold_{fold_no:02d}"
+        for fold_no, folder in enumerate(folders, start=1)
+    }
+    for fold_no, folder in enumerate(folders, start=1):
+        corr = read_csv(folder / "task32_cross" / "score_correlation.csv")
+        if corr.empty:
+            continue
+
+        # The private table contains one cell-level Spearman result per section and program pair.
+        corr["section_fold"] = corr.section_id.astype(str).map(section_to_fold)
+        corr = corr.dropna(subset=["section_fold", "rho"])
+        holdout_fold = f"Fold_{fold_no:02d}"
+        for (module, program), group in corr.groupby(["module", "program"], dropna=False):
+            heldout = group.loc[group.section_fold.eq(holdout_fold), "rho"]
+            training = group.loc[~group.section_fold.eq(holdout_fold), "rho"]
+            rows.append({
+                "lineage": "malignant",
+                "wgcna_fold": holdout_fold,
+                "module": module,
+                "cnmf_program": program,
+                "sections_compared": int(group.section_fold.nunique()),
+                "median_rho_all_sections": float(group.rho.median()),
+                "heldout_rho": float(heldout.median()) if len(heldout) else np.nan,
+                "training_median_rho": float(training.median()) if len(training) else np.nan,
+                "positive_section_fraction": float((group.rho > 0).mean()),
+                "median_cells_per_section": float(group.n_cells.median()),
+            })
+    return pd.DataFrame(rows)
+
+
 def build_task33_summary(base: Path) -> pd.DataFrame:
     """Aggregate held-out prediction metrics by anonymous fold and model."""
     rows = []
@@ -445,6 +480,7 @@ def main():
         "metacell_summary.csv": build_metacell_summary(args.private_root),
         "mode_alignment_summary.csv": build_alignment_summary(args.private_root),
         "task32_evidence_summary.csv": build_task32_summary(args.private_root),
+        "task32_score_correlation_summary.csv": build_task32_score_correlation_summary(args.private_root),
         "task33_spatial_model_summary.csv": build_task33_summary(args.private_root),
         "task34_spatial_effects_summary.csv": build_task34_summary(args.private_root),
         "task35_interaction_summary.csv": build_task35_summary(args.private_root),
