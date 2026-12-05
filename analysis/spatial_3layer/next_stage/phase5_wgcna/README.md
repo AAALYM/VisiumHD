@@ -26,6 +26,8 @@ Rscript 30_wgcna.R /local/wgcna/mal_1A /local/wgcna/mal_1A/net diagnose
 Rscript 30_wgcna.R /local/wgcna/mal_1A /local/wgcna/mal_1A/net fit
 python 31_project_modules.py --matrix /local/phase4/mal/retain_any_2.h5ad --network /local/wgcna/mal_1A/net --out /local/wgcna/mal_1A/score
 Rscript 31b_preservation.R /local/wgcna/mal_1A /local/wgcna/mal_1A/net /local/wgcna/mal_1A/preserve
+# After all fold networks are available, run the centered size-25 preservation queue once:
+powershell -ExecutionPolicy Bypass -File .\31e_run_preservation_loso.ps1 -PrivateRoot /local/phase5/results -RscriptExe /path/to/Rscript -PreservationScript .\31b_preservation.R
 # 复用 Phase4 同折预测
 python 33_state_models.py --features /local/phase4/features/contact_features.local.parquet --scores /local/wgcna/mal_1A/score/scores.local.parquet --holdout 1A --out /local/wgcna/mal_1A/contact_models
 python 32_crossvalidate.py --network /local/wgcna/mal_1A/net --spectra /local/phase4/cnmf/holdout_1A_seed_20261204_k10_spectra.csv --out /local/wgcna/mal_1A/cross
