@@ -15,6 +15,7 @@ These tables and PNGs are aggregate outputs made from the private Phase 4/5 work
 - `task34_spatial_effects_summary.csv`: patient-level spatial block model coefficient summaries by fold.
 - `task35_interaction_summary.csv`: aggregate ligand–receptor, module membership, and paired-DE evidence.
 - `task36_domain_support_summary.csv`: D4/D6 domain-pure metacell support and blocked status.
+- `module_preservation_summary.csv`: WGCNA permutation-based module preservation Zsummary and medianRank, by anonymous lineage/fold/module; rows remain pending until their official run completes.
 - `network_module_counts.png`, `metacell_coverage.png`, `module_count_by_metacell_size.png`, `compartment_score_concordance.png`: native ggplot2 summaries. The compartment plot summarizes one anonymous fold only.
 
 Interpretation, limitations, and status of unfinished permutation calculations are documented in the repository-level `PHASE5_RESULTS.md` and `PHASE5_AUDIT.md`.

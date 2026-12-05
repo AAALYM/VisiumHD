@@ -5,6 +5,7 @@
 - R 4.5.3，WGCNA 1.74，ggplot2 4.0.5；使用本机已存在的 `nichede-official` R 环境。
 - Python 3.12，使用现有分析虚拟环境及已安装的 anndata、pandas、numpy、scipy、scikit-learn、pyarrow、statsmodels。
 - 正式数据计算前检查了脚本语法、依赖和关键输入形状，并运行小规模合成测试：metacell 计数守恒、构造的双表达程序能形成模块、投影方向和模块匹配均通过。合成测试不作为生物学结果。
+- 另用两个人工相关基因模块及灰背景，按同一 200 次置换表达矩阵流程验证 WGCNA preservation 返回 `Zsummary.pres` 与 `medianRank.pres` 所需表结构；该测试只验证代码接口，不作为生物学结果。
 - GPU 为 RTX 4060 Ti；官方 WGCNA 算法/当前 R 包没有对应 CUDA 执行路径。现有 Python GPU 环境也无可替代的同一算法实现，因此正式网络使用官方 CPU WGCNA，没有改成近似算法。
 
 ## 防止留出数据泄漏
@@ -18,7 +19,7 @@
 ## 计算状态与限制
 
 - Task29、Task30、Task31 中网络模式、metacell 大小、区室投影比较及 Task32–35 已产出结果。
-- WGCNA module preservation 使用官方 `modulePreservation` 及其原生并行选项、任务规定的 200 次置换；计算进入置换 Z 统计后超过 30 分钟没有进度或结果文件，为释放资源已停止。此项仍为 `PENDING`，公开结果中没有写入伪造/近似数值；需要另行完成后再补结果。
+- 官方文档指出大规模 module preservation 置换通常可需数小时。曾试过模块专属与邻接矩阵输入来解决长耗时，但前者对单一模块不适用，后者在本机 WGCNA 1.74 中触发包内 `weightsRef` 错误，均未作为结果。当前恢复完整表达矩阵接口、保留所有训练基因/灰背景，采用包原生并行并维持 200 次置换；WGCNA 并行模式按其自身规则生成置换随机种子，结果可复现但随机抽样序列不同于串行模式。真实结果未完成前状态仍为 `PENDING`。
 - 固定 Proliferation 状态的切片支持不足，无法形成合格 LOSO fold；按任务门槛标为 `BLOCKED`。
 - Task32 的 Phase4 DE fold 不完整，髓系 cNMF usage 缺失；没有 NicheNet 输出。缺项均保留为缺失状态。
 - Task36 D4/D6 每域匹配 metacell 支持为零，六 fold 全部 `BLOCKED`。

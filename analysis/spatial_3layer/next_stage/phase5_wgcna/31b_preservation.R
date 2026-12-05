@@ -23,11 +23,17 @@ x<-x[i,,drop=FALSE]
 if(tolower(as.character(d$patient_centered))=="true")x<-sweep(x,2,colMeans(x),"-")
 ok<-apply(x,2,sd)>1e-8 & apply(ref,2,sd)>1e-8
 x<-x[,ok,drop=FALSE];ref<-ref[,ok,drop=FALSE]
-g<-colnames(ref);cols<-cols[g]
+# Retain the full training-selected universe and grey background for the permutation null.
+module_ids<-unique(mem$module[!is.na(mem$module)&mem$module!=0])
+if(!length(module_ids)){
+  write.csv(data.frame(status="no_non_grey_modules",holdout=d$holdout,permutations=200),file.path(out,"preservation_qc.csv"),row.names=FALSE)
+  quit(save="no",status=0)
+}
+cols<-cols[colnames(ref)]
 set.seed(d$seed)
 multi<-list(training=list(data=ref),heldout=list(data=x))
-mp<-modulePreservation(multi,list(training=cols),referenceNetworks=1,nPermutations=200,networkType="signed",corFnc="bicor",corOptions="use='p', maxPOutliers=0.1",randomSeed=d$seed,verbose=2,parallelCalculation=TRUE)
+mp<-modulePreservation(multi,list(training=cols),dataIsExpr=TRUE,referenceNetworks=1,nPermutations=200,networkType="signed",corFnc="bicor",corOptions="use='p', maxPOutliers=0.1",randomSeed=d$seed,verbose=3,parallelCalculation=TRUE,savePermutedStatistics=FALSE,plotInterpolation=FALSE)
 z<-mp$preservation$Z[[1]][[2]]
 o<-mp$preservation$observed[[1]][[2]]
 write.csv(z,file.path(out,"preservation_Z.csv"));write.csv(o,file.path(out,"preservation_observed.csv"))
-write.csv(data.frame(holdout=d$holdout,n_reference=nrow(ref),n_test=nrow(x),genes=ncol(ref),permutations=200),file.path(out,"preservation_qc.csv"),row.names=FALSE)
+write.csv(data.frame(status="ok",holdout=d$holdout,n_reference=nrow(ref),n_test=nrow(x),genes=ncol(ref),non_grey_modules=length(module_ids),permutations=200,input="expression"),file.path(out,"preservation_qc.csv"),row.names=FALSE)

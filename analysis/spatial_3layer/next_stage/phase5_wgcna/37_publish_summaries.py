@@ -323,6 +323,49 @@ def build_fixed_state_support(matrix: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def build_preservation_summary(base: Path) -> pd.DataFrame:
+    """Publish WGCNA module-preservation metrics without local section identifiers."""
+    rows = []
+    for lineage in ("malignant", "myeloid"):
+        for fold_no, primary in enumerate(list_folds(base, lineage), start=1):
+            folder = primary / "preservation"
+            qc = read_csv(folder / "preservation_qc.csv")
+            fold = f"Fold_{fold_no:02d}"
+            if qc.empty:
+                rows.append({"lineage": lineage, "fold": fold, "module": "not_ready", "status": "PENDING"})
+                continue
+            status = str(qc.status.iloc[0])
+            if status != "ok":
+                rows.append({"lineage": lineage, "fold": fold, "module": "none", "status": status,
+                             "permutations": int(qc.permutations.iloc[0]) if "permutations" in qc else np.nan})
+                continue
+            z = read_csv(folder / "preservation_Z.csv")
+            observed = read_csv(folder / "preservation_observed.csv")
+            if z.empty or observed.empty:
+                rows.append({"lineage": lineage, "fold": fold, "module": "not_ready", "status": "PENDING"})
+                continue
+            # write.csv stores the WGCNA module color as the first unnamed column.
+            module_col = z.columns[0]
+            z = z.set_index(module_col)
+            observed = observed.set_index(observed.columns[0])
+            common = [m for m in z.index if m in observed.index and str(m).lower() not in ("grey", "gray", "gold")]
+            for module in common:
+                rows.append({
+                    "lineage": lineage,
+                    "fold": fold,
+                    "module": str(module),
+                    "module_size": float(z.loc[module, "moduleSize"]) if "moduleSize" in z else np.nan,
+                    "reference_metacells": int(qc.n_reference.iloc[0]),
+                    "heldout_metacells": int(qc.n_test.iloc[0]),
+                    "genes": int(qc.genes.iloc[0]),
+                    "permutations": int(qc.permutations.iloc[0]),
+                    "Zsummary_pres": float(z.loc[module, "Zsummary.pres"]) if "Zsummary.pres" in z else np.nan,
+                    "medianRank_pres": float(observed.loc[module, "medianRank.pres"]) if "medianRank.pres" in observed else np.nan,
+                    "status": status,
+                })
+    return pd.DataFrame(rows)
+
+
 def main():
     """Write only anonymized aggregate CSVs to the requested public result directory."""
     parser = argparse.ArgumentParser()
@@ -343,6 +386,7 @@ def main():
         "task35_interaction_summary.csv": build_task35_summary(args.private_root),
         "task36_domain_support_summary.csv": build_task36_summary(args.private_root),
         "task31_compartment_summary.csv": build_compartment_summary(args.private_root),
+        "module_preservation_summary.csv": build_preservation_summary(args.private_root),
     }
     if args.fixed_state_matrix:
         tables["fixed_state_support.csv"] = build_fixed_state_support(args.fixed_state_matrix)
