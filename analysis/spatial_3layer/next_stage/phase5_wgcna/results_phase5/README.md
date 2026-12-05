@@ -8,6 +8,7 @@ These tables and PNGs are aggregate outputs made from the private Phase 4/5 work
 - `network_size_sensitivity_summary.csv`, `network_size_alignment_summary.csv`: centered refits at 20/30 cells per metacell and alignment to the 25-cell baseline.
 - `metacell_summary.csv`: count coverage for 20/25/30-cell metacells, by lineage and fold.
 - `fixed_state_support.csv`: anonymous aggregate support for fixed Proliferation metacells and LOSO folds.
+- `fixed_proliferation_network_summary.csv`: training-only descriptive fixed-Proliferation network fit and explicit held-out support status.
 - `mode_alignment_summary.csv`: gene-set and fixed-score agreement between centered and uncentered networks.
 - `task31_compartment_summary.csv`: same-cell fixed-loading scores across retained/random, whole-cell, and nuclear matrices for all folds with non-grey modules: five malignant and six myeloid. Malignant Fold_01 has no non-grey module and is therefore not projected.
 - `task32_evidence_summary.csv`: cNMF, DE, and literature-resource availability with aggregate gene-overlap statistics.

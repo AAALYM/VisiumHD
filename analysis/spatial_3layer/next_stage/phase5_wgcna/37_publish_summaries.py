@@ -294,6 +294,70 @@ def build_compartment_summary(base: Path) -> pd.DataFrame:
     return pd.DataFrame(grouped)
 
 
+def build_fixed_proliferation_network_summary(base: Path) -> pd.DataFrame:
+    """Publish a cohort-level summary of the limited-support descriptive state network."""
+    # Keep the private holdout name and section identifiers out of the public summary.
+    root = base / "malignant_proliferation_three_patient_descriptive"
+    runs = sorted(root.glob("holdout_*_size25"))
+    if not runs:
+        return pd.DataFrame()
+    folder = runs[0]
+    design = read_csv(folder / "design.csv")
+    metadata = read_csv(folder / "metacell_metadata.local.csv")
+    if design.empty or metadata.empty:
+        return pd.DataFrame()
+
+    # Count training support without exporting any local section labels.
+    training = metadata[metadata.role.eq("train")]
+    heldout = metadata[metadata.role.eq("heldout")]
+    per_section = training.groupby("section_id", observed=True).size()
+    training_genes = read_csv(folder / "training_genes.csv")
+
+    # Read the centered and uncentered fits using the same public fields.
+    modes = {}
+    for mode in ("centered", "uncentered"):
+        network = folder / f"network_{mode}"
+        status = read_csv(network / "module_status.csv")
+        power = read_csv(network / "selected_power.csv")
+        network_design = read_csv(network / "network_design.csv")
+        modes[mode] = {
+            "status": status.status.iloc[0] if len(status) else "missing",
+            "modules": int(status.n_modules.iloc[0]) if len(status) else np.nan,
+            "grey_genes": int(status.n_grey.iloc[0]) if len(status) else np.nan,
+            "power": int(power.power.iloc[0]) if len(power) else np.nan,
+            "training_metacells": int(network_design.n_train.iloc[0]) if len(network_design) else np.nan,
+            "metacells_per_patient": int(network_design.n_per_patient.iloc[0]) if len(network_design) else np.nan,
+        }
+
+    # The 30-metacell heldout gate is specified in PHASE5_TASKS.md.
+    heldout_metacells = int(len(heldout))
+    validation_status = "BLOCKED_heldout_support" if heldout_metacells < 30 else "NOT_RUN"
+    return pd.DataFrame([{
+        "state": "Proliferation",
+        "analysis_scope": "descriptive_training_only",
+        "training_patients": int(training.section_id.nunique()),
+        "available_training_metacells": int(len(training)),
+        "available_metacells_per_training_patient_min": int(per_section.min()) if len(per_section) else np.nan,
+        "available_metacells_per_training_patient_median": float(per_section.median()) if len(per_section) else np.nan,
+        "available_metacells_per_training_patient_max": int(per_section.max()) if len(per_section) else np.nan,
+        "centered_training_metacells_used": modes["centered"]["training_metacells"],
+        "centered_metacells_used_per_patient": modes["centered"]["metacells_per_patient"],
+        "training_genes": int(len(training_genes)),
+        "centered_status": modes["centered"]["status"],
+        "centered_modules": modes["centered"]["modules"],
+        "centered_grey_genes": modes["centered"]["grey_genes"],
+        "centered_power": modes["centered"]["power"],
+        "uncentered_status": modes["uncentered"]["status"],
+        "uncentered_modules": modes["uncentered"]["modules"],
+        "uncentered_grey_genes": modes["uncentered"]["grey_genes"],
+        "uncentered_power": modes["uncentered"]["power"],
+        "uncentered_training_metacells_used": modes["uncentered"]["training_metacells"],
+        "uncentered_metacells_used_per_patient": modes["uncentered"]["metacells_per_patient"],
+        "heldout_metacells": heldout_metacells,
+        "heldout_validation_status": validation_status,
+    }])
+
+
 def build_fixed_state_support(matrix: Path) -> pd.DataFrame:
     """Report aggregate support for fixed Proliferation without publishing section labels."""
     obj = ad.read_h5ad(matrix, backed="r")
@@ -386,6 +450,7 @@ def main():
         "task35_interaction_summary.csv": build_task35_summary(args.private_root),
         "task36_domain_support_summary.csv": build_task36_summary(args.private_root),
         "task31_compartment_summary.csv": build_compartment_summary(args.private_root),
+        "fixed_proliferation_network_summary.csv": build_fixed_proliferation_network_summary(args.private_root),
         "module_preservation_summary.csv": build_preservation_summary(args.private_root),
     }
     if args.fixed_state_matrix:
