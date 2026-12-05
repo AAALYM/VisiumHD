@@ -261,18 +261,18 @@ def build_task36_summary(base: Path) -> pd.DataFrame:
 
 
 def build_compartment_summary(base: Path) -> pd.DataFrame:
-    """Combine patient-level same-cell score comparisons while dropping local section IDs."""
+    """Combine all-fold same-cell score comparisons while dropping local section IDs."""
     frames = []
     for lineage in ("malignant", "myeloid"):
-        folder = base / f"{lineage}_all" / "holdout_1C_size25"
-        for p in folder.glob("compartment_*.csv"):
-            d = read_csv(p)
-            if len(d):
-                d["lineage"] = lineage
-                d["fold"] = "Fold_03"
-                d["compartment"] = p.stem.removeprefix("compartment_")
-                d["heldout_flag"] = d.section_id.astype(str).eq(folder.name.split("_")[1])
-                frames.append(d)
+        for fold_no, folder in enumerate(list_folds(base, lineage), start=1):
+            for p in folder.glob("compartment_*.csv"):
+                d = read_csv(p)
+                if len(d):
+                    d["lineage"] = lineage
+                    d["fold"] = f"Fold_{fold_no:02d}"
+                    d["compartment"] = p.stem.removeprefix("compartment_")
+                    d["heldout_flag"] = d.section_id.astype(str).eq(folder.name.split("_")[1])
+                    frames.append(d)
     if not frames:
         return pd.DataFrame()
     all_rows = pd.concat(frames, ignore_index=True)
