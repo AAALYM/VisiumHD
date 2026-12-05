@@ -18,7 +18,7 @@
 
 ## 计算状态与限制
 
-- Task29、Task30、Task31 中网络模式、metacell 大小、区室投影比较及 Task32–35 已产出结果。
+- Task29、Task30、Task31 中网络模式、metacell 大小、所有有非灰模块的区室投影比较及 Task32–35 已产出结果。投影覆盖恶性 5/6 folds、髓系 6/6 folds；恶性 Fold_01 没有非灰模块，故不适用固定模块投影。
 - 官方文档指出大规模 module preservation 置换通常可需数小时。曾试过模块专属与邻接矩阵输入来解决长耗时，但前者对单一模块不适用，后者在本机 WGCNA 1.74 中触发包内 `weightsRef` 错误，均未作为结果。当前恢复完整表达矩阵接口、保留所有训练基因/灰背景，采用包原生并行并维持 200 次置换；WGCNA 并行模式按其自身规则生成置换随机种子，结果可复现但随机抽样序列不同于串行模式。真实结果未完成前状态仍为 `PENDING`。
 - 固定 Proliferation 状态的切片支持不足，无法形成合格 LOSO fold；按任务门槛标为 `BLOCKED`。
 - Task32 的 Phase4 DE fold 不完整，髓系 cNMF usage 缺失；没有 NicheNet 输出。缺项均保留为缺失状态。
