@@ -2,7 +2,7 @@
 
 ## 版本和兼容性
 
-- R 4.5.3，WGCNA 1.74，ggplot2 4.0.5；使用本机已存在的 `nichede-official` R 环境。
+- R 4.5.3，WGCNA 1.74，ggplot2 4.0.5；使用本机已有的 `analysis/spatial_3layer/run_r_seurat6.bat` 启动器，并通过 `R_LIBS=analysis/R-library/phase5` 加载现有 Phase 5 R 包，不新建环境。
 - Python 3.12，使用现有分析虚拟环境及已安装的 anndata、pandas、numpy、scipy、scikit-learn、pyarrow、statsmodels。
 - 正式数据计算前检查了脚本语法、依赖和关键输入形状，并运行小规模合成测试：metacell 计数守恒、构造的双表达程序能形成模块、投影方向和模块匹配均通过。合成测试不作为生物学结果。
 - 另用两个人工相关基因模块及灰背景，按同一 200 次置换表达矩阵流程验证 WGCNA preservation 返回 `Zsummary.pres` 与 `medianRank.pres` 所需表结构；该测试只验证代码接口，不作为生物学结果。
