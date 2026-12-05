@@ -23,8 +23,18 @@ foreach ($lineage in $lineages) {
         $foldName = "holdout_{0}_size25" -f $fold
         $foldRoot = Join-Path (Join-Path $PrivateRoot ("{0}_all" -f $lineage)) $foldName
         $network = Join-Path $foldRoot "network_centered"
-        if (-not (Test-Path -LiteralPath (Join-Path $network "loadings.csv"))) {
+        $statusPath = Join-Path $network "module_status.csv"
+        if (-not (Test-Path -LiteralPath $statusPath)) {
             Write-Output ("SKIP no frozen network: {0}/{1}" -f $lineage, $fold)
+            continue
+        }
+        $networkStatus = Import-Csv -LiteralPath $statusPath | Select-Object -First 1
+        if ([int]$networkStatus.n_modules -eq 0) {
+            Write-Output ("SKIP no non-grey modules: {0}/{1}" -f $lineage, $fold)
+            continue
+        }
+        if (-not (Test-Path -LiteralPath (Join-Path $network "loadings.csv"))) {
+            Write-Output ("SKIP no frozen loadings: {0}/{1}" -f $lineage, $fold)
             continue
         }
 
