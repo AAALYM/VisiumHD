@@ -78,3 +78,28 @@ p_size <- ggplot(size_sensitivity, aes(x = metacell_size, y = modules_excluding_
   theme_minimal(base_size = 11) +
   theme(panel.grid.minor = element_blank(), legend.position = "right", strip.text = element_text(face = "bold"))
 ggsave(file.path(figure_dir, "module_count_by_metacell_size.png"), p_size, width = 8, height = 5.5, dpi = 300)
+
+# --- Official permutation preservation results; unresolved folds remain absent ---
+# Zsummary and medianRank are the official WGCNA modulePreservation statistics.
+# No interpretive cutoff is introduced here; grey/gold controls are excluded by the publisher.
+preservation <- read.csv(file.path(result_dir, "module_preservation_summary.csv"), stringsAsFactors = FALSE)
+completed <- preservation[preservation$status == "ok" & is.finite(preservation$Zsummary_pres), ]
+if (nrow(completed) > 0) {
+  completed$fold <- factor(completed$fold, levels = sprintf("Fold_%02d", seq_len(6)))
+  completed$label <- paste(completed$module, paste0("n=", completed$module_size), sep = " | ")
+  resolved <- unique(preservation[preservation$status %in% c("ok", "no_non_grey_modules"), c("lineage", "fold")])
+  total <- nrow(unique(preservation[, c("lineage", "fold")]))
+  p_preservation <- ggplot(completed, aes(x = fold, y = Zsummary_pres)) +
+    geom_point(size = 2.5, colour = "#0072B2") +
+    geom_text(aes(label = label), vjust = -0.8, size = 3) +
+    facet_wrap(~lineage, ncol = 1, scales = "free_y") +
+    scale_x_discrete(drop = FALSE) +
+    scale_y_continuous(expand = expansion(mult = c(0.12, 0.25))) +
+    labs(title = "Held-out module preservation",
+         subtitle = sprintf("Resolved folds: %d/%d; pending folds have no plotted value", nrow(resolved), total),
+         x = NULL, y = "WGCNA Zsummary",
+         caption = "200 permutations; training network fixed before held-out evaluation") +
+    theme_minimal(base_size = 11) +
+    theme(panel.grid.minor = element_blank(), strip.text = element_text(face = "bold"))
+  ggsave(file.path(figure_dir, "module_preservation.png"), p_preservation, width = 9, height = 5.5, dpi = 300)
+}
