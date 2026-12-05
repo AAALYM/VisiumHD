@@ -42,3 +42,7 @@ Task36 六个 fold 均没有达到 D4/D6 匹配、纯度及每域至少 30 metac
 - [Metacell 大小敏感性](results_phase5/module_count_by_metacell_size.png)
 
 图件由现有 R venv 中的 ggplot2 输出；已目视检查图内文字和图例，无重叠。图件为汇总信息，不展示患者身份或细胞坐标。
+
+## Task 31 模块保留度首批结果
+
+恶性 Fold_03 完成 200 次置换。59 基因模块的 Zsummary 为 17.10，medianRank 为 1。参照和留出数据分别有 2,760 和 302 个 metacell。恶性 Fold_01 无非灰模块。其余 10 折等待计算结果。
