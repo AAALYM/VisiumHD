@@ -1,5 +1,7 @@
 # Module preservation: training metacells vs each independent heldout or compartment.
 suppressPackageStartupMessages(library(WGCNA))
+# Use WGCNA's native parallel backend for the same official permutation calculation.
+enableWGCNAThreads()
 a<-commandArgs(TRUE);stopifnot(length(a)>=3)
 root<-a[1];net<-a[2];out<-a[3]
 other<-if(length(a)>=4) a[4] else root
@@ -24,7 +26,7 @@ x<-x[,ok,drop=FALSE];ref<-ref[,ok,drop=FALSE]
 g<-colnames(ref);cols<-cols[g]
 set.seed(d$seed)
 multi<-list(training=list(data=ref),heldout=list(data=x))
-mp<-modulePreservation(multi,list(training=cols),referenceNetworks=1,nPermutations=200,networkType="signed",corFnc="bicor",corOptions="use='p', maxPOutliers=0.1",randomSeed=d$seed,verbose=2)
+mp<-modulePreservation(multi,list(training=cols),referenceNetworks=1,nPermutations=200,networkType="signed",corFnc="bicor",corOptions="use='p', maxPOutliers=0.1",randomSeed=d$seed,verbose=2,parallelCalculation=TRUE)
 z<-mp$preservation$Z[[1]][[2]]
 o<-mp$preservation$observed[[1]][[2]]
 write.csv(z,file.path(out,"preservation_Z.csv"));write.csv(o,file.path(out,"preservation_observed.csv"))

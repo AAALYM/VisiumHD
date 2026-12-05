@@ -20,6 +20,8 @@ The training module loadings, means, scales, and gene sets are frozen before hel
 
 Module alignment uses gene-set Jaccard overlap and one-to-one Hungarian matching between centered and uncentered networks. Patient-specific score agreement is computed on matched cell keys. The one-time compartment sensitivity projects the same frozen modules onto Phase 4 retain, random, whole-cell, and nuclear matrices and compares matched cell keys; it does not reselect genes or refit modules.
 
+The training-to-heldout module-preservation check calls the official WGCNA `modulePreservation` permutation procedure with the task-specified 200 permutations. WGCNA's native parallel calculation option is enabled to execute the same permutation procedure; it does not change the statistic or permutation count.
+
 Task 32 compares modules with Phase 4 cNMF programs, available same-fold leave-one-out DE, and the verified literature reference program table over the measurable gene universe. Overlap statistics are descriptive because these resources can share genes and data-selection history. The Phase 4 DEG export is not a complete six-fold contrast set, and the Phase 4 cNMF files do not contain a myeloid usage matrix; missing comparisons are reported as missing rather than imputed.
 
 Task 33 reuses the Phase 4 Task 24b model interface and compares M0–M4 using identical held-out rows within each fold. A separate model is fit for each training fold, and fold-specific module scores are not concatenated. The outputs are predictive associations and do not imply causal regulation.
