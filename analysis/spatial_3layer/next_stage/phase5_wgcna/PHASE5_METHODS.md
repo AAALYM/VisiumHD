@@ -18,7 +18,7 @@ The training module loadings, means, scales, and gene sets are frozen before hel
 
 ## Cross-validation and spatial association
 
-Module alignment uses gene-set Jaccard overlap and one-to-one Hungarian matching between centered and uncentered networks. Patient-specific score agreement is computed on matched cell keys. The one-time compartment sensitivity projects the same frozen modules onto Phase 4 retain, random, whole-cell, and nuclear matrices and compares matched cell keys; it does not reselect genes or refit modules.
+Module alignment uses gene-set Jaccard overlap and one-to-one Hungarian matching between centered and uncentered networks. Patient-specific score agreement is computed on matched cell keys. For each fold with at least one non-grey module, the same frozen loadings are projected onto all seven Phase 4 expression matrices (retain-any-4/6, random-any-2/4/6, whole-cell, and nuclear) and paired against canonical retain-any-2 scores by `(sample_id, cell_id, section_id)`. This projection does not reselect genes or refit modules. A fold with no non-grey module has no module score to project and is reported as not applicable.
 
 The training-to-heldout module-preservation check calls the official WGCNA `modulePreservation` expression-data procedure with the task-specified 200 permutations, full training-selected gene universe, and grey/unassigned background. The package documents that large permutation studies may take hours. Its native parallel option is used; WGCNA sets permutation seeds independently in parallel mode, so this is a reproducible 200-permutation run but its random draws need not match serial mode. The QC output records gene count, training/test metacell counts, and permutation count.
 
