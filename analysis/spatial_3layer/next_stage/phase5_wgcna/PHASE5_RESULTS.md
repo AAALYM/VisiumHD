@@ -1,0 +1,44 @@
+# Phase 5 实测结果
+
+本文件报告 Phase4 实际输入上已经完成的分析。所有患者/切片均以匿名 `Fold_01`–`Fold_06` 表示；本目录只有队列级汇总表和 PNG，不含细胞级数据、坐标、原始表达矩阵或 fold 对照表。
+
+## Task 29：Metacell
+
+恶性和髓系分别构建了按切片留一的非重叠 metacell，细胞数 20、25、30 三档均运行。6 个 fold 中每个 fold 的可计数细胞一致：恶性 154,938 个，髓系 40,950 个。25-cell 主分析覆盖率分别为 99.943% 和 99.756%；20/30-cell 敏感性覆盖率分别为恶性 99.963%/99.930%、髓系 99.829%/99.780%。剩余细胞为零计数或不能组成完整 metacell 的尾数，具体见 [`metacell_summary.csv`](results_phase5/metacell_summary.csv)。
+
+固定 Proliferation 状态共有 14,832 个细胞，分布于 6 个切片；每片计数范围 95–7,954。按任务规定的每片至少 30 个 metacell，只有 3/6 切片达到支持，故有效留一 fold 为 0，固定状态网络标记 `BLOCKED`；未降低门槛。
+
+## Task 30–31：WGCNA 与稳健性
+
+25-cell 主网络在恶性中心化数据中 5/6 fold 得到非灰模块（每个 1 个），1 fold 为全灰；不中心化版本为 3–6 个模块。髓系中心化网络每 fold 为 2–4 个模块，不中心化为 5–8 个。训练 fold 单独选软阈值，所选功率范围为 9–12。该差异说明中心化选择会显著改变模块数，故两种表达模式均公开汇报，主分析仍按方案使用中心化网络。
+
+20/30-cell 重建均已结束。与 25-cell 网络的一对一模块基因重叠（Jaccard）中位数：恶性 size20 为 0.685、size30 为 0.718；髓系分别为 0.657 和 0.609。中心化与不中心化网络的匹配模块 Jaccard 中位数约为恶性 0.19–0.28、髓系 0.27–0.42；可匹配模块的患者分层分数 Spearman 相关中位数约为恶性 0.83–0.86、髓系 0.77–0.91。模式选择对模块基因组成及分数尺度有实质影响。
+
+留出表达区室敏感性目前仅在匿名 Fold_03 上用冻结载荷投影完成，不是六 fold 复现。恶性模块留出分数相关为 retain-any-4 0.911、retain-any-6 0.756、random-any-2 0.926、random-any-4 0.864、random-any-6 0.729、whole 0.941、nuclear 0.668；髓系各模块跨区室相关中位数范围约 0.555–0.932。数值为相同细胞上的分数一致性，不代表区室独立重建网络等价。
+
+模块保留度置换计算已启动，但到结果整理时尚未生成输出表，故该项在本提交标为 `PENDING`，不作保留性结论。见 [`PHASE5_AUDIT.md`](PHASE5_AUDIT.md)。
+
+## Task 32：交叉证据
+
+已将恶性 WGCNA 模块与同 fold cNMF、可用的留一 DE 以及核验过的文献程序库对照。恶性 cNMF 六 fold 均可用；Phase4 DE 仅覆盖部分训练/留出对照。髓系没有可与模块对应的 cNMF usage 矩阵，故记为缺失。可用资源的模块重叠统计见 [`task32_evidence_summary.csv`](results_phase5/task32_evidence_summary.csv)。这些来源存在基因选择和数据历史重叠，属于描述性互证，不是独立验证。未检测到 NicheNet 输出。
+
+## Task 33：空间预测关联
+
+在有非灰恶性模块的 5 个 fold 中，用同一留出行比较 M0–M4；每 fold 的训练/测试规模保存在 [`task33_spatial_model_summary.csv`](results_phase5/task33_spatial_model_summary.csv)。模型加入项的增量 R² 多数接近零或为负；以组成结局且未调整状态为例，各扩展模型的跨 fold `delta_R²` 中位数：M1 −0.0116、M2 −0.0002、M3 −0.0063、M4 0.0004。当前结果不支持新增变量带来稳定预测提升，也不作因果解释。
+
+## Task 34–36：邻域耦合、候选证据与域拓扑
+
+Task34 对每个训练 fold 分别拟合 6 个切片的空间 block 模型，把严格接触和 50 μm 内非接触邻居分开。跨 fold 描述性中位系数显示，恶性 M1 接收端与髓系 M1 接触项为正，且报告的患者拟合中均为正；髓系 M2 发送项也多为正。切片数有限，系数不是 pooled 显著性或因果证据；所有细项见 [`task34_spatial_effects_summary.csv`](results_phase5/task34_spatial_effects_summary.csv)。
+
+Task35 汇总了 5 个模块–配体/受体候选。SPP1–CD44 与 PSAP–GPR37L1 各在 4 个 fold 重复出现，但配对 DE 受体 FDR 均约 1；因此它们只是待核验线索。缺少 NicheNet 靶基因/配体活性证据，详见 [`task35_interaction_summary.csv`](results_phase5/task35_interaction_summary.csv)。
+
+Task36 六个 fold 均没有达到 D4/D6 匹配、纯度及每域至少 30 metacell 的最低支持，全部为 `BLOCKED`，没有强行拟合或改用混合细胞替代。汇总见 [`task36_domain_support_summary.csv`](results_phase5/task36_domain_support_summary.csv)。
+
+## 图件
+
+- [网络模块数与状态](results_phase5/network_module_counts.png)
+- [Metacell 覆盖率](results_phase5/metacell_coverage.png)
+- [区室投影分数一致性](results_phase5/compartment_score_concordance.png)
+- [Metacell 大小敏感性](results_phase5/module_count_by_metacell_size.png)
+
+图件由现有 R venv 中的 ggplot2 输出；已目视检查图内文字和图例，无重叠。图件为汇总信息，不展示患者身份或细胞坐标。

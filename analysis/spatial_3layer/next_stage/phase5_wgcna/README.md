@@ -22,12 +22,12 @@ Python: anndata, pandas, numpy, scipy, scikit-learn, pyarrow, statsmodels; R: WG
 # 从本目录运行，每个谱系/状态/holdout/seed 独立目录
 python 29_metacells.py --matrix /local/phase4/mal/retain_any_2.h5ad --holdout 1A --out /local/wgcna/mal_1A --size 25
 Rscript 30_wgcna.R /local/wgcna/mal_1A /local/wgcna/mal_1A/net diagnose
-# 查看 soft_threshold.csv；下例 power=8 仅为命令示例，不是推荐结果
-Rscript 30_wgcna.R /local/wgcna/mal_1A /local/wgcna/mal_1A/net fit 8
+# fit 在训练折内按负斜率候选中最高 scale-free R² 选 power，并要求 mean connectivity >= 1
+Rscript 30_wgcna.R /local/wgcna/mal_1A /local/wgcna/mal_1A/net fit
 python 31_project_modules.py --matrix /local/phase4/mal/retain_any_2.h5ad --network /local/wgcna/mal_1A/net --out /local/wgcna/mal_1A/score
 Rscript 31b_preservation.R /local/wgcna/mal_1A /local/wgcna/mal_1A/net /local/wgcna/mal_1A/preserve
 # 复用 Phase4 同折预测
-python ../phase4/24b_state_models.py --features /local/phase4/features/contact_features.local.parquet --scores /local/wgcna/mal_1A/score/scores.local.parquet --holdout 1A --out /local/wgcna/mal_1A/contact_models
+python 33_state_models.py --features /local/phase4/features/contact_features.local.parquet --scores /local/wgcna/mal_1A/score/scores.local.parquet --holdout 1A --out /local/wgcna/mal_1A/contact_models
 python 32_crossvalidate.py --network /local/wgcna/mal_1A/net --spectra /local/phase4/cnmf/holdout_1A_seed_20261204_k10_spectra.csv --out /local/wgcna/mal_1A/cross
 # 可选 --de /local/selected_de.csv --programs /local/programs.csv --module-scores ... --cnmf-scores ...
 # 同折、同源髓系网络完成后:
@@ -38,7 +38,7 @@ python 35_hub_evidence.py --mal-network /local/wgcna/mal_1A/net --mye-network /l
 ```
 
 Fixed-state: add --state Proliferation to 29; for 31 pass full matrix (script restricts to trained state); repeat on Injury_Reactive, OPC_like as support permits. For lineage choose separate Phase4 malignant/myeloid matrices. Repeat folds for 1A,1B,1C,2A,2B,2C; if fold <30 training metacells per patient or holdout <30 metacells report coverage/blocked, do not substitute. For Task36 use 36_domain_topology.py on same metacell gene/metadata matrices; only compare same patients with >=30 eligible metacells/domain (domain purity >=.8, state fixed by construction); match by count/median depth with diagnostics; report descriptive effect using signed Pearson adjacency (a sensitivity metric distinct from bicor discovery).
-Run 31 projection on all compartments with common keys, compare paired scores via 31c_compartment_sensitivity.py. 31b can also take alternative metacell matrix using 29b_reaggregate.py with identical membership. Rank score scaling fixed by training. R scripts and Python starter scripts need local smoke tests; no real-data execution yet. Native hdWGCNA implementation, full formal cross-patient consensus network, and external dataset analysis are additional tasks, not claimed done.
+Run 31 projection on all compartments with common keys, compare paired scores via 31c_compartment_sensitivity.py. 31b can also take alternative metacell matrix using 29b_reaggregate.py with identical membership. Rank score scaling fixed by training. Phase 5 scripts were syntax-checked and tested on synthetic matrices before the real-data runs. Actual run coverage, results, and blockers are recorded in `PHASE5_RESULTS.md` and `PHASE5_AUDIT.md`; do not treat pending or BLOCKED items as completed. Native hdWGCNA package execution, a formal cross-patient consensus network, and external dataset analysis remain outside this phase unless explicitly added.
 
 ## Deliverables
-PHASE5_METHODS.md / PHASE5_RESULTS.md / PHASE5_AUDIT.md; methods, real coverage, patient effects, module preservation/DE/LR evidence, limitations, versions, training/heldout seeds and input SHA. Output results_phase5/ local only by default; public GitHub only anonymous aggregate tables, figures, scripts. No raw or cell-level counts/coords/IDs or private donor mapping. Failed tasks explicitly BLOCKED/FAILED. Submit to phase5-wgcna, never merge main until user review.
+PHASE5_METHODS.md / PHASE5_RESULTS.md / PHASE5_AUDIT.md; methods, real coverage, patient effects, module preservation/DE/LR evidence, limitations, versions, training/heldout seeds, and input provenance. No file hashes are generated. Output results_phase5/ local only by default; public GitHub only anonymous aggregate tables, figures, scripts. No raw or cell-level counts/coords/IDs or private donor mapping. Failed tasks explicitly BLOCKED/FAILED. Submit to phase5-wgcna, never merge main until user review.

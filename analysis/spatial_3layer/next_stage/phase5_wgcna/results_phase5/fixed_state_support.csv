@@ -1,0 +1,4 @@
+state,metacell_size,total_cells,sections,min_cells_per_section,max_cells_per_section,sections_meeting_30_metacells,valid_loso_folds,status
+Proliferation,20,14832,6,95,7954,3,0,BLOCKED
+Proliferation,25,14832,6,95,7954,3,0,BLOCKED
+Proliferation,30,14832,6,95,7954,3,0,BLOCKED

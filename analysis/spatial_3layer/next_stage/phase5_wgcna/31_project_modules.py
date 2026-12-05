@@ -17,11 +17,20 @@ def run(a):
     load=pd.read_csv(a.network/"loadings.csv")
     m=obj.obs[["sample_id","cell_id","section_id","domain","state_fine"]].copy()
     m["umi"]=dep
+    centered=bool(ds.patient_centered)
     for mod,g in load.groupby("module",sort=True):
         idx=obj.var_names.get_indexer(g.gene)
         if (idx<0).any():raise ValueError("fixed module genes missing; do not silently change score")
         w=g.loading.to_numpy()/g.sd.to_numpy()
-        value=np.asarray(z[:,idx]@w).ravel()-np.dot(g["mean"],w)
+        value=np.asarray(z[:,idx]@w).ravel()
+        # Reproduce training patient-centering without densifying the cell-by-gene matrix.
+        if centered:
+            section_ids=obj.obs.section_id.astype(str).to_numpy()
+            for sec in np.unique(section_ids):
+                rows=np.flatnonzero(section_ids==sec)
+                section_mean=np.asarray(z[rows][:,idx].mean(axis=0)).ravel()
+                value[rows]-=float(section_mean@w)
+        value-=np.dot(g["mean"],w)
         value[dep<=0]=np.nan
         m["MP_WGCNA_"+mod]=value
     a.out.mkdir(parents=True,exist_ok=False)
