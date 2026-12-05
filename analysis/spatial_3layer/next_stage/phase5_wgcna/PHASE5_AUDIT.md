@@ -18,7 +18,7 @@
 ## 计算状态与限制
 
 - Task29、Task30、Task31 中网络模式、metacell 大小、区室投影比较及 Task32–35 已产出结果。
-- WGCNA module preservation 使用官方 `modulePreservation` 及其原生并行选项、任务规定的 200 次置换；计算仍在运行，本轮审核时无输出文件，公开结果中没有写入伪造/近似数值。此项需计算结束后再补结果。
+- WGCNA module preservation 使用官方 `modulePreservation` 及其原生并行选项、任务规定的 200 次置换；计算进入置换 Z 统计后超过 30 分钟没有进度或结果文件，为释放资源已停止。此项仍为 `PENDING`，公开结果中没有写入伪造/近似数值；需要另行完成后再补结果。
 - 固定 Proliferation 状态的切片支持不足，无法形成合格 LOSO fold；按任务门槛标为 `BLOCKED`。
 - Task32 的 Phase4 DE fold 不完整，髓系 cNMF usage 缺失；没有 NicheNet 输出。缺项均保留为缺失状态。
 - Task36 D4/D6 每域匹配 metacell 支持为零，六 fold 全部 `BLOCKED`。
