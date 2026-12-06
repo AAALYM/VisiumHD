@@ -1,6 +1,6 @@
 lineage,fold,module,status,permutations,module_size,reference_metacells,heldout_metacells,genes,Zsummary_pres,medianRank_pres
 malignant,Fold_01,none,no_non_grey_modules,200.0,,,,,,
-malignant,Fold_02,not_ready,PENDING,,,,,,,
+malignant,Fold_02,turquoise,ok,200.0,66.0,1510.0,683.0,1760.0,10.5008016332188,1.0
 malignant,Fold_03,turquoise,ok,200.0,59.0,2760.0,302.0,1974.0,17.1042410453978,1.0
 malignant,Fold_04,not_ready,PENDING,,,,,,,
 malignant,Fold_05,not_ready,PENDING,,,,,,,
