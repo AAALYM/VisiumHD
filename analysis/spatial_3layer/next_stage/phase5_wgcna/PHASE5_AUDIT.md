@@ -45,18 +45,18 @@
 
 `38_phase5_figures.R` 从匿名汇总表绘制 `figures/module_preservation.png`，只画已完成的官方 Zsummary 结果，并在副标题报告已解决的 fold 数；没有非灰模块及尚未完成的 fold 不填零。保留度队列 12/12 完成后已重新运行该脚本，图件与汇总 CSV 一致。已在现有 R 环境运行并目视检查 PNG，文字与图形无重叠；同时生成该脚本的其余四张匿名诊断图。
 
-## 尚未满足的 Task31 验收项
+## Task31 稳健性验收项（已完成）
 
-README 另要求重复随机种子和测序深度敏感性。现有汇总不能证明这两项已完成；20/25/30-cell 网络比较及表达区室投影不能替代它们。两项仍待执行/核对，Task31 不得因保留度队列完成而直接标为全部完成。
+README 要求的重复随机种子与测序深度敏感性均已完成；20/25/30-cell 网络比较及表达区室投影不能替代它们，故单列验收。
 
-`31g_repeat_seed.ps1` 已通过 PowerShell 语法检查及真实目录的 `-PlanOnly` 参数试运行（12 折）。该调度脚本复用已测试的 metacell、R WGCNA、冻结投影和模块匹配脚本，按原 seed 加一生成计算重复（20261204 → 20261205），不是新的生物学阈值。可用 `-WaitForPreservation` 等待所有主保留度折解决后再串行运行，避免资源竞争。结果保存在私有 `seed_repeats/`；试运行通过不等于重复网络已经完成。深度敏感性仍待完成。
+`31g_repeat_seed.ps1` 已通过 PowerShell 语法检查及真实目录的 `-PlanOnly` 试运行（12 折）。该调度脚本复用已测试的 metacell、R WGCNA、冻结投影和模块匹配脚本，按原 seed 加一生成计算重复（20261204 → 20261205），不是新的生物学阈值。`-WaitForPreservation` 等待主保留度折全部解决后串行运行，避免资源竞争。12 折于 2026-12-06 13:15–13:49 完成；11 折 `ok`，恶性 Fold_01 因原网络无非灰模块记 `no_matched_modules`。结果保存在私有 `seed_repeats/`。
 
-`31h_depth_metacells.py` 使用现有 Scanpy 1.12.6 的官方 `pp.downsample_counts(replace=False)`；小型整数矩阵测试通过：高深度行降至目标，低深度行保持原计数，所有基因计数不增加。实际目标取训练切片 metacell 总 UMI 中位数的最小值，遵循对齐较浅批次覆盖的原则（[Bioconductor 说明](https://bioconductor.org/packages/release/bioc/vignettes/DropletUtils/inst/doc/DropletUtils.html)；[Scanpy API](https://scanpy.readthedocs.io/en/stable/api/generated/scanpy.pp.downsample_counts.html)）。此目标是显式的数据匹配选择，不称为文献推荐的固定数值。固定原 membership、训练基因集合及种子，留出数据不决定目标；这是 UMI 计数深度敏感性，不能等同读段测序深度模拟。正式全折计算尚待执行。
+`31h_depth_metacells.py` 使用现有 Scanpy 1.12.6 的官方 `pp.downsample_counts(replace=False)`；小型整数矩阵测试通过：高深度行降至目标，低深度行保持原计数，所有基因计数不增加。实际目标取训练切片 metacell 总 UMI 中位数的最小值（12 折为 8,484–18,764，中位数 9,669），遵循对齐较浅批次覆盖的原则（[Bioconductor 说明](https://bioconductor.org/packages/release/bioc/vignettes/DropletUtils/inst/doc/DropletUtils.html)；[Scanpy API](https://scanpy.readthedocs.io/en/stable/api/generated/scanpy.pp.downsample_counts.html)）。此目标是显式的数据匹配选择，不称为文献推荐的固定数值。固定原 membership、训练基因集合及种子，留出数据不决定目标；这是 UMI 计数深度敏感性，不能等同读段测序深度模拟。全折导出于 13:50–14:06 完成。
 
-`31i_depth_queue.ps1` 的 12 折真实目录 `-PlanOnly` 试运行通过，已用 `-WaitForSeedRepeat` 排队，等待重复种子分析后串行执行。它复用官方 R WGCNA 训练步骤和既有一对一模块基因匹配，输出到私有 `depth_sensitivity/`。排队状态不代表已得到深度敏感性结果。
+`31i_depth_queue.ps1` 顺序执行 12 折；网络拟合与模块对齐于 13:49–14:06 完成。需注意：原先排队的 PowerShell 进程在 `31j` 代码新增前启动，因此第一轮只产生 `depth_alignment/`，没有分数比较文件；随后用当前可续跑脚本重跑该队列，仅补跑缺失的 `31j`（14:11–14:14），未重做已有网络。
 
-`31j_depth_score_agreement.py` 进一步比较同一 metacell 的固定原模块降深度分数，以及相同降深度矩阵上的原模块/重建模块分数；各切片独立 Spearman 统计，不用留出相关翻转符号。语法检查及小矩阵患者内中心化/负载荷符号测试通过。当前等待中的 PowerShell 进程在此代码新增前已启动，网络结束后须重新执行可续跑的 `31i_depth_queue.ps1` 或单独运行 `31j`，补齐分数比较后才能验收。
+`31j_depth_score_agreement.py` 比较同一 metacell 的固定原模块降深度分数，以及相同降深度矩阵上的原模块/重建模块分数；各切片独立 Spearman 统计，不用留出相关翻转符号。12 折中 11 折写出比较，恶性 Fold_01 因无参照模块记 `no_reference_modules`。
 
-匿名发布脚本新增 `task31_repeat_seed_summary.csv` 与 `task31_depth_summary.csv`。当前各 12 行均为 `PENDING`；不将缺失相关或基因重叠填为零。正式输出后才汇总模块数、匹配 Jaccard 和训练/留出分数相关；不会发布 section_id、sample_id 或 cell_id。现阶段只有待运行状态表，不是稳健性结果。
+`37_publish_summaries.py` 的 `task31_repeat_seed_summary.csv` 与 `task31_depth_summary.csv` 现在均为实测值，不再有 `PENDING`，也没有把缺失模块填零：重复种子 11 折可比，模块基因 Jaccard 中位 0.771，分数相关训练 0.962–0.996、留出 0.926–0.993；深度敏感性 11 折可比，Jaccard 中位 0.457，固定载荷分数相关训练 0.978–0.995、留出 0.962–1.000，同矩阵重拟合后训练 0.941–0.997、留出 0.908–0.984。公开表仍不含 section_id、sample_id 或 cell_id。
 
 深度导出器另通过完整小规模合成流程测试：构造三个训练切片与一个明显更深的留出切片，从整数细胞计数、冻结 membership 聚合、官方无放回抽样直到 CSV 输出，目标仍只由训练切片决定，输出维持原 metacell 行及基因列。该测试只证明接口及留出隔离逻辑，不作为生物学结果。
