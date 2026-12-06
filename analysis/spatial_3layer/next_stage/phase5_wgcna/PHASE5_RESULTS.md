@@ -16,7 +16,7 @@
 
 留出表达区室敏感性已覆盖所有有非灰模块的 fold：恶性 5/6 fold、髓系 6/6 fold；恶性 Fold_01 是全灰网络，没有可投影模块，按网络结果跳过。对每个有模块的 fold，retain-any-4/6、random-any-2/4/6、whole、nuclear 七种矩阵均用冻结载荷投影，并与相同细胞的 retain-any-2 分数配对。公开表有 154 个匿名模块–fold–区室汇总行。留出切片 Spearman 相关按模块与 fold 汇总的中位数：恶性 retain-any-4/6 为 0.848/0.661、random-any-2/4/6 为 0.908/0.791/0.612、whole 0.899、nuclear 0.578；髓系对应为 0.867/0.705、0.898/0.788/0.610、0.917、0.640。分数相关只表示相同细胞上固定载荷的排序一致性，不代表区室独立重建网络等价。
 
-模块保留度按官方 WGCNA 表达矩阵接口进行 200 次置换。恶性六折已解决：1 折无非灰模块，5 折完成检验；髓系六折仍为 `PENDING`。没有用近似结果替代。固定 Proliferation 留出 metacell 数未达门槛，单独记为 `BLOCKED`。详见下方实测值及 [`PHASE5_AUDIT.md`](PHASE5_AUDIT.md)。
+模块保留度按官方 WGCNA 表达矩阵接口进行 200 次置换。恶性六折已解决：1 折无非灰模块，5 折完成检验；髓系首折完成，另外五折仍为 `PENDING`。没有用近似结果替代。固定 Proliferation 留出 metacell 数未达门槛，单独记为 `BLOCKED`。详见下方实测值及 [`PHASE5_AUDIT.md`](PHASE5_AUDIT.md)。
 
 ## Task 32：交叉证据
 
@@ -45,4 +45,6 @@ Task36 六个 fold 均没有达到 D4/D6 匹配、纯度及每域至少 30 metac
 
 ## Task 31 恶性模块保留度结果（髓系仍待完成）
 
-恶性 Fold_01 无非灰模块；其余五折均完成 200 次置换。Fold_02–06 的模块基因数依次为 66、59、110、88、54，Zsummary 依次为 10.50、17.10、11.27、12.26、20.82。各折 medianRank 均为 1，但每折只有一个非灰模块，不能据此比较多个生物学模块的优劣。完整样本规模与训练基因数见 [`module_preservation_summary.csv`](results_phase5/module_preservation_summary.csv)。这些指标描述训练网络在留出患者中的保留情况，不证明模块功能或因果机制。髓系六折继续运行，累计解决 6/12 折；[保留度图](results_phase5/figures/module_preservation.png) 标注实际已解决折数。
+恶性 Fold_01 无非灰模块；其余五折均完成 200 次置换。Fold_02–06 的模块基因数依次为 66、59、110、88、54，Zsummary 依次为 10.50、17.10、11.27、12.26、20.82。各折 medianRank 均为 1，但每折只有一个非灰模块，不能据此比较多个生物学模块的优劣。完整样本规模与训练基因数见 [`module_preservation_summary.csv`](results_phase5/module_preservation_summary.csv)。这些指标描述训练网络在留出患者中的保留情况，不证明模块功能或因果机制。
+
+髓系 Fold_01 的 106/151 基因模块完成 200 次置换，Zsummary 分别为 32.78/41.13。参照及留出分别为 395/374 个 metacell，训练基因 1,856。其余五折继续运行，累计解决 7/12 折；[保留度图](results_phase5/figures/module_preservation.png) 标注实际已解决折数。
