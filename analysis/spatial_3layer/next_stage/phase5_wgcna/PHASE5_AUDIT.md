@@ -52,3 +52,5 @@ README 另要求重复随机种子和测序深度敏感性。现有汇总不能�
 `31g_repeat_seed.ps1` 已通过 PowerShell 语法检查及真实目录的 `-PlanOnly` 参数试运行（12 折）。该调度脚本复用已测试的 metacell、R WGCNA、冻结投影和模块匹配脚本，按原 seed 加一生成计算重复（20261204 → 20261205），不是新的生物学阈值。可用 `-WaitForPreservation` 等待所有主保留度折解决后再串行运行，避免资源竞争。结果保存在私有 `seed_repeats/`；试运行通过不等于重复网络已经完成。深度敏感性仍待完成。
 
 `31h_depth_metacells.py` 使用现有 Scanpy 1.12.6 的官方 `pp.downsample_counts(replace=False)`；小型整数矩阵测试通过：高深度行降至目标，低深度行保持原计数，所有基因计数不增加。实际目标取训练切片 metacell 总 UMI 中位数的最小值，遵循对齐较浅批次覆盖的原则（[Bioconductor 说明](https://bioconductor.org/packages/release/bioc/vignettes/DropletUtils/inst/doc/DropletUtils.html)；[Scanpy API](https://scanpy.readthedocs.io/en/stable/api/generated/scanpy.pp.downsample_counts.html)）。此目标是显式的数据匹配选择，不称为文献推荐的固定数值。固定原 membership、训练基因集合及种子，留出数据不决定目标；这是 UMI 计数深度敏感性，不能等同读段测序深度模拟。正式全折计算尚待执行。
+
+`31i_depth_queue.ps1` 的 12 折真实目录 `-PlanOnly` 试运行通过，已用 `-WaitForSeedRepeat` 排队，等待重复种子分析后串行执行。它复用官方 R WGCNA 训练步骤和既有一对一模块基因匹配，输出到私有 `depth_sensitivity/`。排队状态不代表已得到深度敏感性结果。
