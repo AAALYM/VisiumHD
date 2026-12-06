@@ -465,6 +465,50 @@ def build_preservation_summary(base: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def build_robustness_summary(base: Path, kind: str) -> pd.DataFrame:
+    """Export only fold aggregates; unfinished analyses never become zero effects."""
+    rows = []
+    folder = "seed_repeats" if kind == "seed" else "depth_sensitivity"
+    alignment_name = "seed_alignment" if kind == "seed" else "depth_alignment"
+    for lineage in ("malignant", "myeloid"):
+        for fold_no, reference in enumerate(list_folds(base, lineage), start=1):
+            root = base / folder / lineage / reference.name
+            qc = read_csv(root / alignment_name / "alignment_qc.csv")
+            row = dict(lineage=lineage, fold=f"Fold_{fold_no:02d}", sensitivity=kind, status="PENDING")
+            if not qc.empty:
+                # Alignment QC includes valid all-grey outcomes, not just successful matches.
+                row.update(qc.iloc[0].to_dict())
+                row["status"] = "networks_aligned"
+                pairs = read_csv(root / alignment_name / "module_alignment.csv")
+                row["median_jaccard"] = float(pairs.jaccard.median()) if not pairs.empty else np.nan
+                design = read_csv(root / "design.csv")
+                if not design.empty:
+                    row["repeat_seed"] = int(design.seed.iloc[0])
+                if kind == "seed":
+                    scores = read_csv(root / alignment_name / "patient_score_agreement.local.csv")
+                    if not scores.empty and not design.empty:
+                        test = scores.section_id.astype(str).eq(str(design.holdout.iloc[0]))
+                        row["heldout_median_score_rho"] = float(scores.loc[test, "spearman_rho"].median())
+                        row["training_median_score_rho"] = float(scores.loc[~test, "spearman_rho"].median())
+                        row["status"] = "ok"
+                    elif int(qc.reference_modules.iloc[0]) == 0 or int(qc.alternative_modules.iloc[0]) == 0:
+                        row["status"] = "no_matched_modules"
+                else:
+                    depth = read_csv(root / "depth_design.csv")
+                    if not depth.empty:
+                        row["target_umi"] = int(depth.target_umi.iloc[0])
+                    scores = read_csv(root / "depth_score_agreement.local.csv")
+                    if not scores.empty:
+                        for comparison, group in scores.groupby("comparison"):
+                            for role in ("train", "heldout"):
+                                row[f"{comparison}_{role}_median_rho"] = float(group.loc[group.role.eq(role), "spearman_rho"].median())
+                        row["status"] = "ok"
+                    elif int(qc.reference_modules.iloc[0]) == 0:
+                        row["status"] = "no_reference_modules"
+            rows.append(row)
+    return pd.DataFrame(rows)
+
+
 def main():
     """Write only anonymized aggregate CSVs to the requested public result directory."""
     parser = argparse.ArgumentParser()
@@ -488,6 +532,8 @@ def main():
         "task31_compartment_summary.csv": build_compartment_summary(args.private_root),
         "fixed_proliferation_network_summary.csv": build_fixed_proliferation_network_summary(args.private_root),
         "module_preservation_summary.csv": build_preservation_summary(args.private_root),
+        "task31_repeat_seed_summary.csv": build_robustness_summary(args.private_root, "seed"),
+        "task31_depth_summary.csv": build_robustness_summary(args.private_root, "depth"),
     }
     if args.fixed_state_matrix:
         tables["fixed_state_support.csv"] = build_fixed_state_support(args.fixed_state_matrix)

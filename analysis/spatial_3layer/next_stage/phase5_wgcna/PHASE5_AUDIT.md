@@ -56,3 +56,5 @@ README 另要求重复随机种子和测序深度敏感性。现有汇总不能�
 `31i_depth_queue.ps1` 的 12 折真实目录 `-PlanOnly` 试运行通过，已用 `-WaitForSeedRepeat` 排队，等待重复种子分析后串行执行。它复用官方 R WGCNA 训练步骤和既有一对一模块基因匹配，输出到私有 `depth_sensitivity/`。排队状态不代表已得到深度敏感性结果。
 
 `31j_depth_score_agreement.py` 进一步比较同一 metacell 的固定原模块降深度分数，以及相同降深度矩阵上的原模块/重建模块分数；各切片独立 Spearman 统计，不用留出相关翻转符号。语法检查及小矩阵患者内中心化/负载荷符号测试通过。当前等待中的 PowerShell 进程在此代码新增前已启动，网络结束后须重新执行可续跑的 `31i_depth_queue.ps1` 或单独运行 `31j`，补齐分数比较后才能验收。
+
+匿名发布脚本新增 `task31_repeat_seed_summary.csv` 与 `task31_depth_summary.csv`。当前各 12 行均为 `PENDING`；不将缺失相关或基因重叠填为零。正式输出后才汇总模块数、匹配 Jaccard 和训练/留出分数相关；不会发布 section_id、sample_id 或 cell_id。现阶段只有待运行状态表，不是稳健性结果。
