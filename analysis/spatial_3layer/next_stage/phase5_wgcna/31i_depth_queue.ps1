@@ -59,5 +59,10 @@ foreach ($reference in $references) {
         & $PythonExe (Join-Path $PSScriptRoot '31d_align_modules.py') --reference-network (Join-Path $reference.FullName 'network_centered') --alternative-network $network --out $alignment
         if ($LASTEXITCODE -ne 0) { throw 'Depth module alignment failed.' }
     }
+    # Signed frozen scores distinguish count thinning from module refitting effects.
+    if (-not (Test-Path -LiteralPath (Join-Path $out 'depth_score_agreement.local.csv'))) {
+        & $PythonExe (Join-Path $PSScriptRoot '31j_depth_score_agreement.py') --reference $reference.FullName --depth $out
+        if ($LASTEXITCODE -ne 0) { throw 'Depth score comparison failed.' }
+    }
     Write-Output "Resolved UMI-depth network: $lineage/$($reference.Name)"
 }
