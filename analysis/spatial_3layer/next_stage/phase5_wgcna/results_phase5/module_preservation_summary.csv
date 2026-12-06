@@ -7,7 +7,8 @@ malignant,Fold_05,turquoise,ok,200.0,88.0,1510.0,552.0,2028.0,12.2603106490404,1
 malignant,Fold_06,turquoise,ok,200.0,54.0,1510.0,1056.0,1404.0,20.8184791030111,1.0
 myeloid,Fold_01,blue,ok,200.0,106.0,395.0,374.0,1856.0,32.7765818040281,2.0
 myeloid,Fold_01,turquoise,ok,200.0,151.0,395.0,374.0,1856.0,41.1262072782467,1.0
-myeloid,Fold_02,not_ready,PENDING,,,,,,,
+myeloid,Fold_02,blue,ok,200.0,59.0,395.0,144.0,1857.0,24.4572828127557,2.0
+myeloid,Fold_02,turquoise,ok,200.0,119.0,395.0,144.0,1857.0,37.7674039984436,1.0
 myeloid,Fold_03,not_ready,PENDING,,,,,,,
 myeloid,Fold_04,not_ready,PENDING,,,,,,,
 myeloid,Fold_05,not_ready,PENDING,,,,,,,
